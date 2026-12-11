@@ -252,3 +252,4 @@
   neighbourhood blur (flat sky dilutes), speed clusters (player ~0 fits a 'still' cluster), textured-only neighbourhood
   (tile aliasing + layer edges). Definition right, measurement level wrong -> next: track OBJECTS over >=1 s and compare
   each path with nearby objects' paths. Band speeds/palette probe: SuperTux FG 125 px/s, mountain parallax ~40-65 px/s.
+- 12-11 MOTION FIT (fit_motion.py = design doc 'Motion compression', which I had never built; subject was raw 0.1-s 'move to' lines): penguin 36.6 s, 363 pts -> eps 3: 90 bezier segs, 48% size, mean 5.6 px; eps 6: 71 segs, 38%, mean 6.5; eps 12: 43 segs, 23%, mean 9.6. Max 79-88 px = tracker jitter points. Plot 10-18 s: curve follows jumps (arcs) closely. Easing picked = linear everywhere so far (library shapes / |sin| arcs not yet tried).
