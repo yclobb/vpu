@@ -232,3 +232,9 @@
   title screen, map screens, level starts, the death/restart, ladder/lift sections. At 240p the labels are coarse.
   Pace words still per-chunk median (inconsistent). longvl had an infinite trim loop at small budgets (fixed).
   Lesson: for long video the timeline must carry SEGMENTS (scene changes, restarts, area changes) not objects.
+- 12-11 SCENE MARKERS (Lucas's idea; vl/scenes.py): "!scene change" at a picture jump (live, immediate);
+  "!scene return [x ms from change]" only if the picture comes back to the scene from JUST BEFORE the change (impact
+  frames, flashes, quick cut-aways) -- NOT returns to old scenes / respawns (my first version did that; corrected).
+  Speed: thumbnail+hist per frame, 30 fps: Slaughter 82 s in 5 s, SuperTux 8 min in 6 s (>15x real time -> livestream OK).
+  Verified by eye: 41.7 s white flash at orb (100 ms), 50.0 s portal flash (133 ms), 43.3 s red beat pulse (567 ms).
+  Slaughter drop 41-60 s = run of change/return pairs (the pulses); SuperTux = real transitions, almost no returns.
