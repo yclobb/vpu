@@ -238,3 +238,4 @@
   Speed: thumbnail+hist per frame, 30 fps: Slaughter 82 s in 5 s, SuperTux 8 min in 6 s (>15x real time -> livestream OK).
   Verified by eye: 41.7 s white flash at orb (100 ms), 50.0 s portal flash (133 ms), 43.3 s red beat pulse (567 ms).
   Slaughter drop 41-60 s = run of change/return pairs (the pulses); SuperTux = real transitions, almost no returns.
+- scenes.py final 12-11: return = back within 1 s to the settled pre-jump view (0.4 s before), within 4x the scene's own 0.4-s drift; open change doesn't block new ones. Verified by eye: all Slaughter returns <=1 s are flashes/pulses; SuperTux 0 false returns (3 fade->map false returns fixed).

@@ -14,25 +14,32 @@ def sig(f):
 def dist(a, b):        # layout difference (0..1) + colour-mix difference (0..1)
     return np.abs(a[0] - b[0]).mean() / 255 + 0.5 * np.abs(a[1] - b[1]).sum()
 
-def markers(frames_iter, fps, jump=3.0, floor=0.12, same=0.6, window=3.0, settle=0.5):
+def markers(frames_iter, fps, jump=3.0, floor=0.12, same=0.6, window=1.0, settle=0.5):
     """Lucas 12-11: '!scene change' the moment the picture jumps; '!scene return [x ms from change]' only when it then
     comes back to the scene from JUST BEFORE that change (impact frame, flash, quick cut-away), x = how long it was away.
     A change that doesn't come back within `window` s simply stands. Jumps while the picture hasn't settled for `settle` s
     belong to the same change (fades / wipes = one change)."""
     out, prev, diffs, pre, t_change, last_jump = [], None, [], None, None, -9
+    hist = []                                          # recent (t, sig): the 'before' scene = the settled view ~0.4 s before a jump
     for i, f in frames_iter:
-        t = i / fps; s = sig(f)
+        t = i / fps; s = sig(f); hist.append((t, s)); hist = hist[-int(2 * fps) - 2:]
         if prev is None: out.append((t, "!scene start")); prev = s; continue
         d = dist(s, prev); diffs.append(d); base = np.median(diffs[-int(5 * fps):]) if len(diffs) > 5 else d
         if pre is not None:                                            # a change is open: did we come back?
             back = dist(s, pre[1])
-            if back < max(same * dist(pre[2], pre[1]), floor / 2):      # much closer to the pre-change picture than the jump was
+            # back = the same scene, moved on only as much as it normally drifts in that time (a fade to a different screen
+            # is 25-500x the drift; a flash in a scrolling level 3-6x), and clearly closer than the jump was
+            if back < min(same * dist(pre[2], pre[1]), max(floor / 4, 4 * pre[3] * (1 + (t - t_change) / 0.4))):
                 out.append((t, f"!scene return [{(t - t_change) * 1000:.0f} ms from change]")); pre = None
                 last_jump = t; prev = s; continue                        # the jump back is part of the return, not a new change
             elif t - t_change > window: pre = None                       # it stayed changed: a real scene change
         if d > max(floor, jump * base):
-            if t - last_jump >= settle and pre is None:                  # a fresh jump on a settled picture = a new change
-                out.append((t, "!scene change")); t_change = t; pre = (t, prev, s)
+            if t - last_jump >= settle:                                 # a fresh jump on a settled picture = a new change
+                # (an open change that hasn't come back simply stands; the new jump opens its own)
+                before = next((sg for tt, sg in reversed(hist) if tt <= t - 0.4), prev)   # settled view, not a mid-fade frame
+                older = next((sg for tt, sg in reversed(hist) if tt <= t - 0.8), before)
+                drift = dist(older, before)                      # how much THIS scene normally changes in 0.4 s (scrolling)
+                out.append((t, "!scene change")); t_change = t; pre = (t, before, s, drift)
             last_jump = t
         prev = s
     return out
