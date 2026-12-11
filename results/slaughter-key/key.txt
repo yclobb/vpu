@@ -1,0 +1,17 @@
+1. 0.00% (accept 0.00%; black screen). Tiles 0.25, 0.50, 0.75 all 0.00%.
+2. Cube; dark red / black with red spikes and hazards. Tile 2.50 (1.48%).
+3. 8.21% (accept 8.0%-8.5%). Tile 10.00.
+4. A cross (white/grey, tombstone-like cross). Tiles 11.75-13.5 (accept "cross" or "crucifix"; "tombstone" acceptable).
+5. Grayscale / black, white and grey (monochrome). Tiles 21.75-28.75 (red returns at 29.75).
+6. "GET READY". Tiles 28.25-28.75 (small text right of centre).
+7. Wave (white zigzag trail). Tiles 30.00-32.25.
+8. A horned skull (demon/ram-horned skull), red outline. Tiles 37.75-38.50. Accept demon/horned skull/ram skull.
+9. Ball (checkered/spinning ball icon, cyan orbs around). Tiles 40.50-41.50 [unsure: could be a ball rather than UFO/spider; icon looks like a checkered ball].
+10. 2: first stretch ~42.0-46.0 s, second ~48.25-50.0 s (accept 2; 3 not accepted). Tiles 42.00-45.75, 48.25-50.00; between them small icon mode 46.25-47.75. [unsure about exact start of second stretch near 48.0 portal]
+11. Order: (b) grayscale section begins (~21.75), (d) GET READY (~28.25), (a) skull (~37.75), (c) ball mode (~40.0). Answer: b, d, a, c.
+12. 87.20% (accept 86.9%-87.5%). Tile 60.00.
+13. Cube (larger icon on ground, tumbling). Tiles 62.25-67.0. [unsure: could be robot/ball visually; looks like cube]
+14. ~71.75 s (accept 71.5-72.0; 99.92% at 71.5, 100.18% at 71.75). Tile 71.75.
+15. Attempts: 1, Jumps: 44, Time: 01:15. Tile 75.25-75.50 ("Level Verified!").
+
+Unsure answers: 3 (Q9, Q10, Q13)

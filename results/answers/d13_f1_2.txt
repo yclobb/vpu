@@ -1,0 +1,15 @@
+1. Green, a square cube (a green cube with a face is visible at 0-2 s). Conf 0.7.
+2. Jumping, helped by orbs and pads: curved trails through the air, with cyan, pink and yellow rings and orbs next to the character. Conf 0.5 (GUESS on the exact mechanism).
+3. About 3-4 s. By 4 s it looks like a small ship/UFO with a trail, and it clearly is by 5-6 s. Conf 0.35 (GUESS).
+4. 54%. Conf 0.95.
+5. About 14 s (13 s shows 97%, 14 s shows 100%). Conf 0.9.
+6. About 3.3 percent per second (46 points in 14 s, steady 3-4 points per second). Conf 0.85.
+7. No. Play continues for about 8 more seconds, until 22 s, the end of the clip. During that time it passes through new black-block sections and the final green end wall. Conf 0.85.
+8. Blue, with a darker blue tiled/paneled grid of rectangles. Conf 0.95.
+9. Left to right, i.e. the character travels rightward while the view scrolls. Conf 0.6.
+10. About 4-5 s, plus a neighbouring thin diagonal line near 6-7 s. The second stretch is at about 10 s (a big W zigzag). Conf 0.55.
+11. About 14 s, when the first solid black blocks appear. Conf 0.85.
+12. (c) zigzag white line corridors (about 4 s), then (b) solid black blocks (about 14 s), then (a) white boxes with an X (about 19 s). Conf 0.8.
+13. 0 deaths or restarts that I can see. The progress counter rises monotonically from 54% to 100% and the attempt timer keeps counting. Conf 0.7. The clip does not show the first 54%.
+14. At 21 s it is a green spiky ball/gear form with a trail, flying toward a glowing green wall on the right. At 22 s the character is no longer visible, with green beams converging on the wall. It flies into the green end wall/portal. Conf 0.5.
+15. Mostly no. The camera appears to stop scrolling: the black spike block sits at about the same screen position at 21 s and 22 s, and the green wall stays fixed at the right edge. The character keeps moving rightward into the wall, then disappears. Conf 0.5.

@@ -1,0 +1,15 @@
+1. 0.00% (conf 0.9; timeline line 0s)
+2. Cube mode (white cube icon on red floor); dominant theme red/black. conf 0.65
+3. GUESS ~5-6% (HUD was 1.06% at 2s, 18.43% at 21.5s; interpolated). conf 0.2
+4. A large white cross/shuriken-like icon, probably a tilted white cube/player icon (timeline: "large white cross shape tilted"). GUESS conf 0.3
+5. Dark, near-black/grayscale with faint green/grey-teal tint (not red). conf 0.5
+6. GUESS: "GET READY" (timeline only shows a white zigzag line, partial). conf 0.15
+7. Wave mode (white zigzag band). conf 0.6
+8. GUESS: a horned demon skull (red skull outline). conf 0.4
+9. Cube (white cube icon at 41s; frame shows a white icon with heart-like marking). conf 0.4
+10. GUESS 2 stretches (wave zigzags seen around 43-45 s and 48-50 s). conf 0.25
+11. GUESS order: (b) grayscale section, (d) GET READY, (a) red horned skull, (c) ball mode. conf 0.2
+12. About 87% (88.22% shown at 60.5 s; HUD at 60.0 s just below). conf 0.8
+13. Cube (white cube icon at 63.5 s). conf 0.5
+14. About 71-72 s (98.93% at 70.5 s). conf 0.6
+15. Not determinable from the given sources (timeline ends 74.5 s, last frame at 80 s is black). GUESS unknown. conf 0.0

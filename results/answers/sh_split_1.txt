@@ -1,0 +1,15 @@
+1. 0.00% (timeline line 0s "text 0.00%"). Conf 0.9
+2. Cube mode (white cube icon); red theme (red floor, spikes). Conf 0.8
+3. About 7% (frame: 1.06% at 2s, 18.43% at 21.5s, slow pace 3-14s). GUESS, conf 0.2
+4. A large white cross/plus-shaped object (shuriken-like spinning cross) per 12s "large white cross shape tilted". Conf 0.4
+5. Very dark/near-black with faint teal/green-grey tones (dark green/grey), not red. Conf 0.55
+6. Unknown; no text visible in my sources (only a white zigzag at 28.5s). GUESS: "GET READY". Conf 0.1
+7. Wave (white zigzag band at 30.5-31.5s). Conf 0.6
+8. A horned demon skull (red skull outline, spiky). Conf 0.5
+9. Cube (white cube icon with... at 41s). GUESS, conf 0.35
+10. 2 stretches (zigzag/wave at ~43-45s and again ~48-50s). GUESS, conf 0.3
+11. GUESS order: (b) grayscale section, (d) GET READY, (a) red horned skull, (c) ball mode. Conf 0.15
+12. About 88% (frame at 60.5s shows 88.22%). Conf 0.75
+13. Cube (white cube icon at 63.5s, rotating cube at 65.5s). Conf 0.5
+14. About 72 s (98.93% at 70.5s, so 100% a bit later). GUESS, conf 0.35
+15. Unknown; not visible in my sources. GUESS: attempts 1, jumps ~100, time ~1:20. Conf 0.05

@@ -1,0 +1,15 @@
+1. Green, a cube (square icon) at the start. Conf 0.9 ("green cube player icon", 0.0-0.5 s).
+2. By jumping, using the cyan/green/red/orange orbs and pads in mid-air (orbs seen at 1.5, 2.5, 3.0, 3.5 s); the subject's vertical position goes up and down. Conf 0.6 (partly GUESS on the jump mechanics).
+3. About 4.0 s: "orange orb with green ship player" at 4.0 s and "green ship player" at 5.0 s. Magenta ship/gravity portal rings are seen near the start (0.0-0.5 s), so a change could come earlier; the gear/ball at 2.5-3.0 s is unclear. Conf 0.4.
+4. 54% (orange '54%' text at 0.00 s). Conf 0.9.
+5. About 15.5 s ('100.00%' text at 15.5 s; '95.54%' at 12.5 s). Conf 0.75.
+6. About 3 percent per second (54% to 100% in ~15.5 s; 59.2% at 1.5 s to 95.5% at 12.5 s = ~3.3/s). Conf 0.8.
+7. No. The counter still reads 100% at 16.0-21.5 s, so play goes on about 6 s more (to ~21.5-22 s). Conf 0.75.
+8. Blue background throughout (blue shapes dominate; darker blue / blue ground band late). Conf 0.9.
+9. Rightward on screen (all camera pans are dx<0, so the view travels right; around 4-5 s there is also vertical movement, with a +159 vertical pan over 5-6 s). The file never mentions zigzag lines directly. GUESS, conf 0.4.
+10. The file gives no explicit description of zigzag lines. GUESS: the first at ~4-5 s (as the question says) and the second at ~7.5-8.5 s (green 'wave arrow' player seen at 7.5 and 8.5 s). Another candidate is ~10-11 s, where the camera's vertical pan oscillates. Conf 0.25.
+11. About 14-15 s. Black shapes first appear in numbers at 14-15 s (black 10) and dominate from 17 s on; a couple appear at 9-10 s, and 'black square with white outline' is seen at 13.5 s. Conf 0.55.
+12. Not in the file: no white boxes with an X are described. GUESS order: (c) zigzag corridors (~4-5 s), (a) X boxes, (b) solid black blocks (~14 s). Conf 0.2.
+13. About 1 death/restart. Progress jumps from 80% (8.0 s) to 52.4% (8.5 s) while the counter otherwise climbs steadily. The 'Attempt 1' text suggests no full restart, and the 'CPS'/checkpoint text suggests practice mode. Conf 0.55.
+14. A spiky green gear/ball-like form ("green spiky gear with green trail" at 20.5-21 s; it was a ufo/ship earlier). It ends by flying into a green glowing vertical edge with particles at the right side of the screen (~21-21.5 s), probably the level end/exit wall. Conf 0.45.
+15. No. The camera stops: after a big pan of -504 at 20.2-21.0 s it is almost still (-2,-2) from 21.0 s. The character is nearly stationary on screen (x ~8217 +-25) and only jitters up and down, drifting toward the green edge that appears at the screen's right edge (x=432). Conf 0.7.

@@ -1,0 +1,34 @@
+d13_C0_1.txt: 10.5/15 | 1,1,1,1,0,1,1,1,0,0.5,1,0,0,1,1
+d13_C0_2.txt: 10/15 | 1,1,1,1,0,1,1,1,0,0.5,1,0,0,1,0.5
+d13_C1_1.txt: 12/15 | 1,1,1,1,0,1,1,1,0.5,0.5,1,0,1,1,1
+d13_C1_2.txt: 12/15 | 1,1,1,1,0,1,1,1,0,0.5,1,0.5,1,1,1
+d13_C3_1.txt: 11/15 | 1,1,1,1,0,1,1,1,0,0.5,1,0,1,1,0.5
+d13_C3_2.txt: 11.5/15 | 1,1,1,1,0,1,1,1,0,0.5,1,0,1,1,1
+d13_f1_1.txt: 15/15 | 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+d13_f1_2.txt: 14/15 | 1,1,1,1,1,1,1,1,0,1,1,1,1,1,1
+stm_C0_1.txt: 13/15 | 1,1,1,1,1,1,1,1,1,0,0.5,1,1,1,0.5
+stm_C0_2.txt: 13/15 | 1,1,1,1,1,1,1,1,1,0,0.5,1,1,1,0.5
+
+LOST QUESTIONS
+d13_C0_1: q5 said 15.5s, outside 13-15 accept; q9 said right, not up; q10 second stretch 7.5-9 not ~10; q12 order c,a,b wrong; q13 said 1 restart, key 0.
+d13_C0_2: q5 15.5s outside accept; q9 right only, no upward; q10 second stretch ~8, not ~10; q12 order c,a,b wrong; q13 said 1 death; q15 said character nearly stationary, key says keeps moving.
+d13_C1_1: q5 15.5s outside accept; q9 right with slight up (half); q10 7-9.5 and 17-19, first stretch missed; q12 order a,c,b wrong.
+d13_C1_2: q5 15.5s outside accept; q9 right only; q10 second stretch 18.5 wrong; q12 c,b right but a unplaced (half).
+d13_C3_1: q5 15.5s outside accept; q9 right only; q10 7.5-9 not ~10; q12 c,a,b wrong; q15 camera right, character motion undescribed (half).
+d13_C3_2: q5 ~16s outside accept; q9 right only; q10 only ~9.5 matched, first missing; q12 a,c,b wrong.
+d13_f1_1: none lost.
+d13_f1_2: q9 left-to-right only, no upward component.
+stm_C0_1: q10 order D,C,A,B wrong vs C,A,D,B; q11 said 29.7s not 24.7s (location right); q15 penguin stays, never enters igloo/vanishes.
+stm_C0_2: q10 order D,C,A,B wrong vs C,A,D,B; q11 said 29.7s not 24.7s (location right); q15 penguin lingers, never enters igloo/vanishes.
+sh_long_1: 8.5/15 | 1,1,0,1,1,0,1,1,0,1,0,0,1,0.5,0
+  lost: Q3 guessed 8-12% too wide/vague; Q6 no text found; Q9 said cube not ball; Q11 order b,a,c,d wrong; Q12 ~89% not 87%; Q14 72-75 hedged range; Q15 no answer
+sh_long_2: 9/15 | 1,1,0,1,1,0,1,1,0,1,0,0,1,1,0
+  lost: Q3 0-10% range, no value; Q6 undetermined; Q9 cube not ball; Q11 order d,c,b,a wrong; Q12 ~88% outside accept; Q15 no answer
+sh_f10_1: 8.5/15 | 0,1,1,0,1,1,0,1,0,0,1,0.5,1,1,0
+  lost: Q1 ~0.3% not 0.00; Q4 said cube not cross; Q7 said cube not wave; Q9 said ship not ball; Q10 said 1 not 2; Q12 86.6 just outside accept; Q15 no answer
+sh_f10_2: 10/15 | 0,1,1,0,1,1,0,1,0,1,1,1,1,1,0
+  lost: Q1 ~0.3% not 0.00; Q4 said cube not cross; Q7 said cube not wave; Q9 said wave not ball; Q15 no answer
+sh_split_1.txt: 10.5/15 | 1,1,0,1,0.5,1,1,1,0,1,1,0,1,1,0 | lost: Q3 said 7% not 8.21%; Q5 near-black teal not grayscale (half); Q9 cube not ball; Q12 88% outside 86.9-87.5; Q15 stats wrong except attempts
+sh_split_2.txt: 10/15 | 1,1,0,0.5,0.5,1,1,1,0,1,1,1,1,1,0 | lost: Q3 5-6% not 8.21%; Q4 cross hedged with tilted cube; Q5 near-black teal not grayscale (half); Q9 cube not ball; Q15 undeterminable, no answer
+st8_f10_1.txt: 10/15 | 1:.5 2:.5 3:.5 4:.5 5:.5 6:1 7:.5 8:.5 9:1 10:.5 11:1 12:1 13:.5 14:.5 15:1 | lost: Q1 missed title screen; Q2 hedged 4-5; Q3 no igloo; Q4 missed black card; Q5 range 115-150 late; Q7 no time; Q8 hedged; Q10 second time wrong; Q13 direction hedged; Q14 vague setting
+st8_f10_2.txt: 11.5/15 | 1:.5 2:1 3:.5 4:1 5:0 6:1 7:1 8:.5 9:1 10:0 11:1 12:1 13:.5 14:1 15:1 | lost: Q1 missed title; Q3 no igloo; Q5 ~130s too late; Q8 hedged; Q10 unknown; Q13 direction wrong

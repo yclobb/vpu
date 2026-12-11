@@ -1,0 +1,15 @@
+1. Green, a cube (square) with a face/pattern. Conf 0.7 (there is also a magenta ship-like icon in a portal at top-left at 0s; GUESS it is not the player).
+2. By jumping/hopping using orbs, pads and portals (bouncing between orbs/rings); the trail shows arcs. Conf 0.5.
+3. Around 0.5-0.6 s (cube at 0.0, ship/flying form by 0.62). Conf 0.5 (GUESS on exact time).
+4. About 54%. Conf 0.9.
+5. About 14.6 s (99% at 13.6 s, 100% at 14.6 s; may be slightly earlier, ~14 s). Conf 0.7.
+6. About 3.2 %/s (54% to 100% in ~14.3 s). Conf 0.8.
+7. No. Play continues about 7-8 more seconds after 100% (to the end at ~22 s). Conf 0.8.
+8. Blue background with a tiled/rectangular panel pattern, glowing white-outlined obstacles. Conf 0.9.
+9. Downward and to the right (descending diagonally toward bottom-right, following the zigzag). Conf 0.5.
+10. One around ~4 s (clearly visible at 4.12 s). GUESS for the other: ~0.6 s (thin line) or ~6-7 s (diagonal/lightning-like line). Conf 0.3 for the second.
+11. About 13.5-14.5 s (first black blocks seen at 13.62 s, many by 14.62 s). Conf 0.7.
+12. (c) zigzag white line corridors (~4 s), then (b) solid black blocks (~13.6 s), then (a) white boxes with X (~16-18 s, seen clearly at 18.1 s). Conf 0.7.
+13. Zero (progress rises monotonically, no restart visible; the counter starts at 54%, so possibly a practice/checkpoint run). Conf 0.6.
+14. A UFO-like ship (red/white saucer) in the last second (cube at ~20 s); it flies into a bright green glowing light/wall (the level end) on the right. Conf 0.4 (GUESS on form).
+15. No, the camera stops scrolling (timeline says still in the last second); the character keeps moving right on its own and flies into the glowing green end wall at the right edge, while light rays/particles burst. Conf 0.6.

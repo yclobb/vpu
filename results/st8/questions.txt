@@ -1,0 +1,15 @@
+1. What is on screen at the very start of the video, and what kind of screen follows it a second or two later?
+2. How many levels does the player finish in the video (count the end-of-level results/stats screens)?
+3. What does the player reach at the end of the first level, and at roughly what time?
+4. Between levels, what two kinds of screens appear before the next level's gameplay begins?
+5. At roughly what time does gameplay of the second level begin?
+6. How does the sky/background look in the first level compared with the second level?
+7. How many times does the player die or get sent back during the video, and roughly when?
+8. After that death, where does the player continue from?
+9. What kind of animal is the player character, and what visible change happens to its appearance early in the first level?
+10. Large brown block staircases are passed shortly before the end of two different levels. Which levels (or roughly when)?
+11. Pop-up text boxes (tutorial-style messages) appear over the gameplay several times. Give the approximate time of two of them.
+12. In the fourth level, what does the player climb, and roughly when?
+13. Right after that climb, what does the player ride, and in which direction does the view move during it?
+14. How does the setting change in the last stretch of the fourth level (roughly the final 20 s before its end)?
+15. How does the video end?

@@ -1,0 +1,15 @@
+1. What kind of creature is the character the player controls?
+2. At the very start of the clip, where on the screen is the character, and which way does it move?
+3. During the first couple of seconds, does the view scroll? If it starts scrolling, roughly when, and in which direction?
+4. For most of the run (between about 3 s and 29 s), where does the character sit horizontally on the screen: left side, centre or right side?
+5. Describe the setting: what colour/material is the ground, and what is in the background?
+6. Large white boards on posts with picture "equations" or arrows are passed along the way. How many such picture boards appear in the clip (do not count the semi-transparent text panel near the end)?
+7. Around 12-14 s the character stands on top of a large object. What is it?
+8. Around 14 s the character jumps very high. Where on the screen does it get to, and when does it come back down to ground level?
+9. Around 18-20 s the character passes through an area of rock that looks different from the rest of the ground. What colour is that rock?
+10. Put these events in the order they happen: (A) the character runs through/past the dark rock area, (B) the character enters a building, (C) the character stands on top of the coin-filled crate, (D) the character stands on top of a tall ice pillar reached by a staircase of steps.
+11. In the second half of the clip a grey, round flying object appears. Roughly when does it first appear, and in which part of the screen?
+12. Near the end, how many tall, striped vertical poles does the character pass?
+13. What building is at the end of the level, and what does it look like?
+14. Near the end, a semi-transparent panel with rows of text appears in the sky. Roughly when does it appear?
+15. How does the clip end? Describe what the character and the view do in the last several seconds.

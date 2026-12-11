@@ -1,0 +1,17 @@
+Note: some tiles are black (dropped frames: 2.75, 6.00, 6.50, 9.50, 9.75, 11.50, 12.50, 13.00, 14.00, 15.50, 18.00); no answer relies on them.
+1. Scrolls right-to-left (player moves left to right, obstacles come from the right). Background blue (bright/mid blue with a block-tile pattern). Tiles: all.
+2. Start 44% (accept 43-45; tiles 0.00-0.25). End 75% (accept 74-76; tile 21.75).
+3. No death/restart: progress rises steadily 44% -> 75% with no reset to 0% or checkpoint jump. (Tiles 0.00, 8.00, 16.00, 21.75.) [unsure: black frames could hide a cut, but no reset visible]
+4. Around 9.5-10.0 s (accept 9.0-10.5): black blocks until 9.25 s, white glowing outlines from 10.0 s.
+5. Ship (small plane-like icon with trail flying near the ground, tiles 3.5-4.25). [unsure; accept "ship/UFO-like flying"]
+6. Wave (white zigzag diagonal trail); starts ~11.25 s (accept 11.0-11.5), still visible at 12.25 s and ~13.25 s; ends roughly 12.75-13.25 (accept 12.5-13.5). Tiles 11.25, 11.75, 12.0, 12.25.
+7. Ship becomes cube: at 4.25 a ship icon with flame; at 4.5 a spinning cube arcing off a yellow orb. Accept "ship to cube".
+8. A corridor/tunnel of white triangular spikes pointing up from the bottom and down from the top, with dark spinning saw/gear circles in between; player (ship) flies through. [unsure on precise player shape; spikes and saws clear] Tiles 10.25, 10.5, 10.75.
+9. The player passes through a portal (at 11.0 the player is inside a portal, ship with orb) and by 11.25 leaves a white zigzag wave trail: it switches to wave. Tiles 11.0, 11.25.
+10. 16.0 s: 66% (accept 65-67). 20.0 s: 72% (accept 71-73). Tiles 16.00, 20.00.
+11. Red/orange orbs (accept red or orange), two of them (one above, one below the path). Tiles 17.25, 17.5, 17.75. [unsure whether a third small orb is counted; accept 2]
+12. Green (green oval/ring portals; tiles 14.25, 14.5, 14.75 and 16.0-16.75).
+13. Magenta/pink (accept pink/purple) large triple-chevron arrow, a speed portal (changes speed). Tiles 12.0, 12.25 (and 12.75). Accept "speed portal/speed change".
+14. Gear/cog-shaped white sawblades (white gears), pairs of them at 18.25-18.5. Tiles 17.0, 17.5, 18.25, 18.5.
+15. A green pad/ring-shaped object (green ring/pad with black centre) at the player's feet; a pink/magenta chevron portal beside it (accept pink, magenta, purple with chevron stripes; at 21.75 it turns green chevron as the player passes). Tiles 20.75, 21.0, 21.25, 21.5. [unsure on exact object type; accept green pad/ring]
+Unsure count: 5 (Q5, Q8, Q11, Q15 partly, Q3 caveat).

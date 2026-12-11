@@ -1,0 +1,15 @@
+1. At 2s: a snowy overworld/level-select map (brown path with red nodes, snowy islands, dark blue water) with a small penguin on the path. A second or two later: GUESS a level-loading/transition screen or the first level. Frames can't show it. Confidence 0.3 (map at start 0.9).
+2. Cannot be counted from 10 sparse frames (no results screens visible). GUESS: about 4-5 levels, since the question refers to a "fourth level". Confidence 0.25.
+3. Not visible. GUESS: a goal/exit flag or end marker around 100 s, because the overworld map is back at 107 s. Confidence 0.2.
+4. GUESS: a level-complete stats/results screen, then the overworld map (seen at 107s and 473s) or a level intro/loading screen. Confidence 0.35 for map, 0.2 for the other.
+5. GUESS: shortly after the map at 107 s, so about 115-150 s; at 159 s gameplay is clearly under way on a bright blue-sky icy level. Confidence 0.35.
+6. Level 1 (54 s): pale snowy mountains in the background under a light sky, with an icy ground. Later levels (159 s onward): a bright saturated blue sky gradient with distant light-blue ice-block hills. GUESS that this is the first-versus-second contrast. Confidence 0.4.
+7. Not determinable from the frames. GUESS: at least 1 death. Confidence 0.1.
+8. Not determinable. GUESS: the last checkpoint, or the start of the level. Confidence 0.15.
+9. A penguin (Tux-like), wearing a red hat/cap from 54 s onward. GUESS: the red hat is the early visible change, probably a power-up (the penguin looks plain/black-and-white at 2 s on the map and has a red hat at 54 s). Confidence 0.5. Note the 54 s frame also shows a tutorial sign.
+10. Brown block staircases are visible at the left at 421 s (stacked brown crates/blocks next to a ladder area, near the end of level 4) and near 368 s (brown crates under a wooden shelter). Cannot tie them to specific levels. GUESS: about 100 s and about 420 s. Confidence 0.15.
+11. A tutorial sign/pop-up appears at about 54 s (penguin to bell/item picture) and at about 421 s (a sign showing a ladder/climb control). Confidence 0.5. These are signboards in the frames and I can't confirm they are pop-ups.
+12. GUESS: a ladder, at about 421 s (a ladder is visible and the penguin is near its top). Confidence 0.45.
+13. Not visible. GUESS: a moving platform, lift or vehicle after the climb, with the view scrolling horizontally (right) or vertically. Confidence 0.1.
+14. GUESS: a shift to a different setting (cave, night or dark theme) near 450-470 s. The 421 s frame shows ice and blue-green pipes. At 473 s the overworld map is back, so level 4 ends before 473 s. Confidence 0.1.
+15. The video ends on the overworld map (473 s) with the penguin on the path, as at the start, showing progress along the route. Confidence 0.8.

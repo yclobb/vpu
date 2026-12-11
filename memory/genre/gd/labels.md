@@ -1,0 +1,146 @@
+# labels seen in gd videos (vocabulary)
+- pink jump orb, glowing
+- black block with white outline
+- green jump orb ring
+- magenta arrow portal, glowing
+- player icon
+- hud text
+- white downward spike, black
+- red chevron speed portal with arrow
+- player ship entering purple portal
+- black slope block with white outline
+- yellow pad on block edge
+- yellow jump orb
+- black block and slope edge
+- black slope
+- background, light block edge
+- green arrow triangle, pad or portal
+- black spike and block with cyan icon edge
+- green arrow portal with cyan trail
+- black slope on blue block
+- magenta ship portal, black ring
+- background, block edge
+- player ship in purple portal
+- black gravity orb with white sparks
+- green ship portal, black ring
+- black gravity orb, white sparks
+- black dash orb, white sparks
+- black block and downward spike
+- black slope and block, pink particles
+- yellow ship portal glowing
+- black slope, cyan beam
+- background, faint spike
+- background, blue squares
+- black upward spike on block
+- black screen
+- orange jump orb, glowing
+- black block corner
+- black spike on slope, white outline
+- dark spike outline, orange dots
+- black slope with white outline
+- black downward spikes
+- background, light stripes
+- white four-point star outline
+- player ship near green portal, spike
+- black block and downward spikes
+- black spike on block, teal glow
+- red ship portal, black ring
+- white downward spikes
+- white upward spike
+- white downward spike
+- magenta portal with arrow
+- cyan ship portal with arrow
+- white downward spikes, player cube
+- yellow portal with white arrow
+- white outlined block shapes
+- white outlined blocks
+- white outlined block corner
+- white diagonal line, outlined blocks
+- white outlined blocks, spikes
+- faint spike, magenta portal edge
+- background, white spike tip
+- player ship, white spikes
+- player ship with green portal
+- player cube, white spike
+- background, cyan particles
+- white block outline
+- purple gravity-down arrow portal
+- yellow ship portal in bubble
+- white outlined block, spike
+- black slope with white edge
+- white outlined block, orange particles
+- faint downward spike
+- white block, pink pad
+- white outlined block, faint spike
+- white outlined block with spikes
+- red jump orb, glowing
+- orange arrow speed portal
+- white spike and outlined block
+- green speed arrow portal
+- green speed arrow portal, spike
+- white diamond shape
+- faint outlined block
+- white diagonal line, block
+- faint spike
+- background, outlined blocks
+- background, cyan lines
+- white spikes
+- white diagonal line
+- white upward spikes
+- white outlined block, downward spike
+- black slope and dark block
+- blocks, spike hanging below
+- blocks, pink pad below
+- blocks, black spike above
+- cyan particle, slope edge
+- black glow-outlined blocks
+- blocks, spike above, slope
+- block, spike above, slope
+- faint block, slope
+- blocks, slope edge
+- blocks, small spike above
+- blocks, spike above
+- pink-beige object, blocks
+- blocks, spikes above and below
+- purple portal, white gear
+- pink jump ring
+- green portal on block
+- block, green particles
+- blocks, spikes below
+- green jump orb
+- block, pink ring below
+- block, slope edge
+- faint block outline
+- yellow portal ring
+- block, spike below
+- block, spikes above
+- spinning dark sawblade
+- block, spike above
+- green portal, spinning
+- blocks
+- blocks row
+- orange pad, black spike
+- block row, spikes below
+- cyan orb, black spike
+- green and cyan portals
+- faint blocks
+- white diagonal beam, pink ring
+- white slope, grid
+- green pad on white slope
+- faint block outlines
+- white zigzag, spike below
+- white zigzag, black spikes
+- blocks, spikes above
+- white zigzag, black spike
+- background, small spike
+- background, cyan arc
+- faint block, grid
+- faint block, cyan glow
+- blocks, cyan particles
+- faint block, spikes below
+- yellow-white portal, white gear
+- spikes row hanging down
+- white v shape
+- white explosion particles, dark object
+- stacked blocks
+- stacked blocks, vertical

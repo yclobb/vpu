@@ -1,0 +1,15 @@
+1. What colour is the character the player controls, and what basic shape is it at the very start of the clip?
+2. In the first ~3 seconds, how does the character get across the open gaps between obstacles?
+3. At roughly what time does the character first change from that starting shape into a flying form?
+4. What percentage does the progress counter at the top of the screen show at the very start of the clip?
+5. At roughly what time does the progress counter first read 100%?
+6. Roughly how fast does the progress counter climb before it reaches 100% (percent per second)?
+7. After the counter hits 100%, does the level end right away? If not, about how much longer does play continue?
+8. What is the main background colour/setting of the level throughout the clip?
+9. Around 4-5 s the character travels along a corridor of white zigzag lines. Which way does it move on screen during that stretch?
+10. Zigzag white line paths appear in two separate stretches of the clip. Give the approximate time of each.
+11. At some point the obstacles change from white outlined blocks to solid black-filled blocks. Roughly when?
+12. Put these in the order they first appear: (a) white boxes with an X drawn through them, (b) solid black blocks, (c) zigzag white line corridors.
+13. How many times does the character die or does the attempt restart during the clip?
+14. What form is the character in during the final second or so, and what does it fly into at the end?
+15. In the last ~1 second, does the view keep scrolling along with the character? Describe what the camera and the character each do.

@@ -1,0 +1,15 @@
+1. Start (2s): an overworld/level-select map of a snowy island with a brown path and red/green level dots, penguin on it (conf 0.8). Next screen a second or two later is likely a level-intro/loading or title card then gameplay; frames can't show it (GUESS, 0.3).
+2. GUESS 4 finished (frames show 4 distinct levels' gameplay plus map screens at 107s and 473s; no results screens visible). conf 0.3
+3. Not directly visible; level 1 is snowy ground (54s); by ~107s the map is shown again, so the end is reached somewhere between ~54s and ~107s (likely a goal/end flag, GUESS). conf 0.2
+4. Overworld map screen (seen at 107s, 473s) and likely a level-intro/title text card (map shows level name at bottom, e.g. 2s and 107s). Results/stats screen is GUESS. conf 0.35
+5. Level 2 gameplay is already underway at 159s; begins roughly 120-150s (GUESS ~130s). conf 0.3
+6. Level 1 (54s): snowy blue-white sky with distant snowy mountains/clouds and a light horizon. Level 2 (159s): plain saturated blue gradient sky with no mountains, pale ice-brick stepped silhouettes behind. conf 0.6
+7. Cannot tell from 10 frames; no clear death visible. GUESS 1 around 211-264s (player position/powerup changes). conf 0.1
+8. Not determinable; GUESS from the last checkpoint/level start. conf 0.1
+9. Penguin (Tux, SuperTux). Early in level 1 (54s) it wears a red hat/helmet (fire-flower power-up), whereas on the map it is plain. conf 0.6
+10. Not visible in these frames; no brown block staircase seen. Brown blocks appear only as floating bricks (54s, 211s, 264s). GUESS unknown. conf 0.1
+11. Tutorial sign/billboard boxes: ~54s (penguin to bell-type diagram) and ~421s (ladder/climb diagram). conf 0.6
+12. A ladder, at roughly 421s (a tall ladder next to a billboard). conf 0.6
+13. Not visible. GUESS a moving platform/cart or snowboard-like ride, view moving right. conf 0.1
+14. Not visible; at 421s the level has ice-block caves/interior walls with teal pipes, ending near 473s. GUESS setting turns to ice cave/indoor. conf 0.15
+15. Ends on the overworld map screen (473s), the snowy island with penguin on the path. conf 0.7

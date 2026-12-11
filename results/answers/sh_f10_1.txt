@@ -1,0 +1,15 @@
+1. About 0-1% (first frame at 2.0 s shows 1.06%, so t=0.5 is ~0.3%). GUESS, conf 0.3.
+2. Cube mode (small cube icon on the ground); dark red/crimson theme. Conf 0.8.
+3. About 8% (8.75% at 10.7 s; interpolating back ~0.7 s gives ~8.2%). GUESS, conf 0.5.
+4. The player's cube icon, spinning in mid-air against black (a small cube icon is visible at 19.3 s). GUESS, conf 0.4.
+5. Grayscale / black, gray and white (monochrome); the 28.0 s frame is gray with no red. Conf 0.75.
+6. "GET READY" (faint gray text, visible at 28.0 s). Conf 0.8.
+7. GUESS: cube (cube at 28 s, but the 36.7 s frame shows a ship/ufo-like icon). Conf 0.3.
+8. GUESS: a demonic horned skull/demon face in red outline. Not clearly visible in the sampled frames. Conf 0.2.
+9. GUESS: ship (ship-like icon in a spike corridor at 36.7 s; wave seen by 45.3 s). Conf 0.3.
+10. GUESS: 1 (wave visible with white zigzag trail at 45.3 s; the other frames can't show more). Conf 0.2.
+11. GUESS: (b) grayscale, (d) GET READY, (a) horned skull, (c) ball mode. Order b, d, a, c. Ball mode isn't visible in the frames. Conf 0.25.
+12. About 86-87% (74.84% at 54.0 s, 91.90% at 62.7 s, ~1.96%/s, so ~86.6% at 60 s). Conf 0.6.
+13. GUESS: cube (cube icon at 62.7 s). Conf 0.45.
+14. About 71.6 s (99.46% at 71.3 s, ~0.28 s more at ~1.96%/s). Conf 0.5.
+15. Not determinable: the 80.0 s frame is black and no results screen is shown. Cannot answer. Conf 0.

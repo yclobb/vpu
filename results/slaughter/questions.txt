@@ -1,0 +1,15 @@
+1. At t = 0.5 s, what percentage does the HUD show?
+2. At t = 2.5 s, which game mode is the player in, and what is the dominant colour theme of the scene?
+3. What percentage does the HUD show at t = 10.0 s?
+4. Between t = 12 s and t = 13.5 s, a single object rotates on a mostly black screen. What object is it?
+5. Between t = 22 s and t = 28 s, what is the colour palette of the level (compared with the red scenes before and after)?
+6. What text appears on screen around t = 28.5 s?
+7. At t = 31.0 s, which game mode is the player in?
+8. Around t = 38 s, a large glowing red outline of a creature's head appears in the background. What is it (describe it)?
+9. At t = 41.0 s, which game mode is the player in?
+10. Between t = 40 s and t = 50 s, how many separate stretches of wave mode occur (entering wave, then leaving it, counts as one)?
+11. Put these four events in order, earliest first: (a) the large red horned skull appears, (b) the first grayscale/monochrome section begins, (c) the player plays in ball mode, (d) the "GET READY" text appears.
+12. What percentage does the HUD show at t = 60.0 s?
+13. At t = 64 s, which game mode is the player in?
+14. At about what time (in seconds) does the HUD first show 100% or more?
+15. The final results screen at the end of the video shows three statistics. What are the number of attempts, number of jumps and time?

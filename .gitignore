@@ -1,0 +1,7 @@
+footage/
+*.npz
+*.pkl
+*.pyc
+__pycache__/
+*.mp4
+*.webm

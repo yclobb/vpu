@@ -1,0 +1,4 @@
+# video — one folder per video; each has short-term/ (now) and long-term/ (what this video is like)
+name | go here when | keywords
+gd-2026-12-06/ | context for video gd-2026-12-06: | gd-2026-12-06, black, screen, hud, text, player, icon, green, ship, portal, ring, background, light, stripes, slope, white, downward, spikes, spike, outlined, blocks, block, pink, particles, orange, jump, orb, glowing, corner, diagonal, line, outline, magenta, arrow, red, chevron, speed, entering, purple, yellow
+gd-2026-11-25/ | context for video gd-2026-11-25: | gd-2026-11-25, black, glow-outlined, blocks, spike, above, block, hud, text, below, stacked, vertical, spikes, row, faint, outlines, pink, pad, slope, edge, outline, player, icon, spinning, dark, sawblade, green, cyan, portals, hanging, particle, small, pink-beige, object, purple, portal, white, gear, jump, ring

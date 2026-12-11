@@ -1,0 +1,15 @@
+1. 0.00% (conf 0.9; "text 0.00%" at 0s, the 0.5 s moment is within the still opening).
+2. Cube mode (white cube icon tilted in air, red floor and spikes); dominant colour red/dark red. Conf 0.85.
+3. Not shown in the timeline at 10 s. The last HUD value before it is 0.00% (0s) and the next is 17.60% (20.5s). GUESS: roughly 8-12% (interpolating), conf 0.2. Possibly the HUD wasn't captured.
+4. A large white cross shape, tilted (12s: "large white cross shape tilted"); at 11s a grey T-shaped glyph. Conf 0.6 that it is a cross/plus-shaped icon (possibly a rotating cross/X glyph).
+5. Grey / monochrome (grey floor, grey spikes, grey ceiling, dark grey slabs). Conf 0.9.
+6. No readable text is listed at 28.5 s. Only "white zigzag line" and faint grey diagonal lines. GUESS: none or unreadable, conf 0.2. The nearest text is the 17.60% HUD at 20.5 s.
+7. Wave mode (white zigzag band at 30.5 s, with red spikes). Conf 0.7.
+8. A red skull outline (large, partial), together with a red outlined monster mouth/teeth shape: a glowing red skull/demon face with teeth (38.5s). Conf 0.7.
+9. Cube mode (white cube icon with heart, 41 s). Conf 0.55. It could be a transition, since the wave appears from 43 s.
+10. GUESS: 2, conf 0.35. The wave is clearly visible 43-49 s (continuous: 43, 44, 45, 48, 49, with orbs and skull in between), then a ship/dog icon at 50 s and a skeleton figure at 51-52 s. Wave resumes at 54 s. Wave in 41-50 is probably a single stretch, so 1 is also plausible.
+11. (b) first grayscale section (22.5 s), then (a) large red horned skull (38.5 s; the skull outline at 37.5-38.5 s). (c) ball mode and (d) GET READY text are not evidenced in the timeline. GUESS: (b), (a), then (c), (d) unknown, conf 0.2. Alternatively (d) GET READY could be near the start (text at 0 s). Not supported by the timeline.
+12. 90.20% at 61.5 s is the nearest; 57.50% at 45 s and 72.86% at 53 s earlier. At 60.0 s, GUESS about 89%, conf 0.5.
+13. Cube mode (white cube icon on red platform at 62.5-65.5 s). Conf 0.7.
+14. Not shown. The last HUD is 98.93% at 70.5 s. GUESS: about 72-75 s (conf 0.3). The scene becomes grey/white end-screen-like from 71 s, the level likely completes around 71-72 s.
+15. Not supported by the timeline (no attempts, jumps or time text listed). The final scenes are grey backgrounds, white bars, grid and circle (71-75 s). No answer; conf 0.

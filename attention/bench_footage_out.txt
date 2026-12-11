@@ -1,0 +1,21 @@
+train episodes 39, test episodes 26, event threshold 23.2, events/frame train 35.7 of 360
+tuned KR-UCT: C=0.01 ell=0.7 decay=0.5 (train recall@16 0.342) 94s
+tuned sharing-off: C=0.01 decay=0.5 (train 0.283)
+tuned plain UCT: C=0.0 decay=0.0 (train 0.278)
+
+HELD-OUT level (Riptide 120), recall per frame:
+searcher                               B=8      B=16      B=32
+KR-UCT (sharing + head start)        0.191     0.325     0.508
+KR-UCT, sharing off                  0.160     0.276     0.432
+Plain UCT                            0.162     0.266     0.426
+Untuned KR-UCT (doc defaults)        0.144     0.247     0.407
+Greedy (hint)                        0.160     0.267     0.425
+Random                               0.023     0.050     0.095
+
+Paired vs KR-UCT on the same test episodes (points, mean +- SE):
+KR-UCT, sharing off                -3.1+-0.6   -4.9+-0.8   -7.7+-1.1
+Plain UCT                          -2.9+-0.6   -5.9+-0.9   -8.2+-1.2
+Untuned KR-UCT (doc defaults)      -4.7+-0.5   -7.8+-1.0  -10.2+-1.5
+Greedy (hint)                      -3.1+-0.6   -5.8+-0.9   -8.4+-1.2
+Random                            -16.8+-1.1  -27.5+-1.7  -41.3+-2.0
+(124s)

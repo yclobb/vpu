@@ -1,0 +1,15 @@
+1. Green; a cube (square icon). Conf 0.85.
+2. Not stated directly. GUESS: it jumps, using the cyan/green/yellow orbs and pads placed in the gaps. Conf 0.35.
+3. GUESS ~3.5-4 s (a green "gear" player at 3.0 s and a green ship player at 4.0 s and 5.0 s; a magenta portal ring is seen ahead at 0 s, 2.5 s and 3.0 s). Conf 0.35.
+4. 54% (orange "54%" text at 0.0 s). Conf 0.9.
+5. ~15.5 s ("100.00%" debug text at 15.5 s; 92% at 11.5 s). Conf 0.8.
+6. About 3 percent per second (54% at 0 s -> 100% at ~15.5 s; 57% at 1 s, 80% at 8 s, 92% at 11.5 s). Conf 0.8.
+7. No. 100% is still shown at 16-20.5 s, and the view only stops scrolling at ~21-22 s. About 5-6 s more play. Conf 0.75.
+8. Blue background (a lighter blue early, darker blue near the end, with a blue ground band late). Conf 0.8.
+9. To the right: the view pans left by ~360 px/s, so the scenery moves left and the character travels right, with a slight upward drift (pan y -40 at 4-5 s). The file does not mention zigzag lines. Conf 0.5.
+10. Not clearly supported. GUESS: ~7-9.5 s (thin white lines, wave arrow player) and ~17-19 s (white truss/zigzag ground at 18.5-19 s). Conf 0.2.
+11. ~14-15 s (black count rises from 2 at 9-10 s to 10 at 14-15 s and 14 at 17-18 s; "black outlined blocks" at 14.5 s). Conf 0.5.
+12. White boxes with an X are not mentioned, so their position is unknown. GUESS order: (a), (c), (b), with the file only supporting (c) before (b). Conf 0.2.
+13. GUESS 0. Progress rises steadily with no drop, so there is no sign of a restart. Conf 0.5.
+14. A green spiky gear/ball form (robot or spider-like) with a green trail; it ends up flying into a glowing green vertical edge with particles (the end wall) and a red/pink portal ring. Conf 0.4.
+15. No. The pan is about -2 px at 21-22 s, so the view stops. The camera stays still while the character moves across the screen toward the glowing green edge at the right (x ~432). Conf 0.6.

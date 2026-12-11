@@ -1,0 +1,13 @@
+
+## Auto-training run 2026-12-10 12:36  (selection: leave-one-LEVEL-out MRAI X3 <-> Riptide/Circacles at B=16; keep if gain > 2 SE)
+R0 R0 region hint (baseline): CV recall 0.353  (315s)
+  final test on the 07-24 level (never used to choose): recall 0.177 / 0.317 / 0.511 at B=8/16/32; greedy with the same prior 0.162 / 0.281 / 0.444; searcher lead +1.5+-0.2 / +3.6+-0.4 / +6.7+-0.6 pts
+  constants: C=0.0 ell=0.7 decay=0.5 N0=1.0 plan_depth=1
+R1 per-cell blurry hint: CV recall 0.488 vs champion 0.353: +13.5 +- 0.6 pts -> KEEP  (873s)
+  final test on the 07-24 level (never used to choose): recall 0.255 / 0.447 / 0.681 at B=8/16/32; greedy with the same prior 0.251 / 0.438 / 0.666; searcher lead +0.3+-0.2 / +0.8+-0.3 / +1.5+-0.5 pts
+  constants: C=0.1 ell=0.7 decay=0.5 N0=1.0 plan_depth=1
+R2 learned prior (logistic on low-res + past frame + position): CV recall 0.473 vs champion 0.488: -1.5 +- 0.3 pts -> reject  (1472s)
+R3 finer grid + head-start strength N0: CV recall 0.494 vs 0.488: +0.6 +- 0.3 pts -> KEEP  (2677s)
+  final test on the 07-24 level (never used to choose): recall 0.257 / 0.452 / 0.690 at B=8/16/32; greedy with the same prior 0.251 / 0.438 / 0.666; searcher lead +0.5+-0.1 / +1.3+-0.3 / +2.4+-0.4 pts
+  constants: C=0.02 ell=0.85 decay=0.3 N0=2.0 plan_depth=1
+Champion after this run: R3 finer grid + head-start strength N0  (3608s total)

@@ -1,0 +1,5 @@
+tuned lookahead+depth pressure: gamma=0.0 C=0.03
+paired vs plain lookahead (points, mean +- SE):
+B=8: +0.0 +- 0.3
+B=16: -0.0 +- 0.2
+B=32: -0.2 +- 0.2

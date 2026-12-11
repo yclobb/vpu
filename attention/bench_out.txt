@@ -1,0 +1,18 @@
+tuned KR-UCT (sharing + head start): C=0.03 ell=0.7 decay=0.5 gamma=0.7 lam=1.0  (2s)
+tuned KR-UCT, sharing off: C=0.03 ell=1.0 decay=0.5 gamma=0.7 lam=1.0  (2s)
+tuned Plain UCT (no sharing, no head start): C=0.03 ell=1.0 decay=0.0 gamma=0.7 lam=1.0  (3s)
+tuned KR-UCT + depth pressure: C=0.03 ell=0.7 decay=0.5 gamma=0.5 lam=1.0  (8s)
+tuned KR-UCT + z salience: C=0.03 ell=0.7 decay=0.5 gamma=0.7 lam=0.1  (34s)
+
+Test: 30 fresh seeds, recall per frame (mean +- SE)
+searcher                                               B=8            B=16            B=32
+KR-UCT (sharing + head start)               0.274 +- 0.008  0.495 +- 0.010  0.763 +- 0.009
+KR-UCT, sharing off                         0.261 +- 0.007  0.454 +- 0.009  0.682 +- 0.009
+Plain UCT (no sharing, no head start)       0.259 +- 0.006  0.447 +- 0.009  0.666 +- 0.010
+KR-UCT + depth pressure                     0.275 +- 0.007  0.501 +- 0.011  0.766 +- 0.009
+KR-UCT + z salience                         0.271 +- 0.007  0.490 +- 0.011  0.759 +- 0.009
+KR-UCT, plan depth 3 (MCTS lookahead)       0.278 +- 0.007  0.499 +- 0.011  0.768 +- 0.008
+Greedy (region hint)                        0.253 +- 0.006  0.445 +- 0.009  0.664 +- 0.009
+Random                                      0.058 +- 0.003  0.106 +- 0.004  0.224 +- 0.005
+
+(80s)

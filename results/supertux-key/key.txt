@@ -1,0 +1,31 @@
+ANSWER KEY (times = tile stamps on quizsheets q00-q09)
+
+1. A small black-and-white penguin. Accept: penguin. Proof: every tile, e.g. 0.00s, 13.00s.
+
+2. Far left edge of the screen, standing on the ground; it walks to the right. Accept: left side + moving right. Proof: 0.00s (x~40/480), 0.50s, 1.00s, 1.73s (x~200).
+
+3. No at first: the view is still for roughly the first 1.5-2 s while the penguin walks right across the screen; then it starts scrolling right (following the penguin) at about 1.8 s. Accept: static at first, scrolling right begins 1-3 s. Proof: sign at same place 0.00s-1.50s; sign shifted left at 2.00s, 2.23s, 2.50s.
+
+4. Left of centre (about 40% across, x~200 of 480), staying there while the scenery scrolls past. Accept: left side / left of centre. Not: centre-right. Proof: 3.73s, 6.23s, 9.23s, 13.00s, 17.23s, 22.23s, 27.23s (penguin x~200 each).
+
+5. Light cyan/ice-blue patterned ground (ice/snow), with white snowy mountains and a blue sky (occasional white clouds) behind. Accept: icy/snowy blue ground + snowy mountains/blue sky. Proof: any tile, e.g. 0.00s, 16.00s.
+
+6. 6 picture boards: (1) penguin+ball=penguin, visible 0.00s; (2) appears ~5.5s; (3) penguin+red item=penguin with red hat, appears ~9.0s; (4) penguin -> bell/penguin, appears ~13.5s; (5) appears ~19.2s; (6) red curved arrow to a staircase, appears ~21.2s. Accept: 6 (5 or 7 = near miss, not full credit). Proof: 0.00s, 5.73s, 9.50s, 14.00s, 19.73s, 21.50s.
+
+7. A large brown/wooden-framed crate (grid of blocks) filled with gold coins. Accept: coin crate/cage/box of coins, brown block grid. Proof: 12.23s (landing), 13.00s, 13.50s (standing on top).
+
+8. Up to the very top edge of the screen (partly at the top border) around 14.2-14.7 s; it falls back and is down at ground level by about 15.5 s. Accept: top of screen; back down ~15-16 s. Proof: 14.23s, 14.50s (top edge), 15.23s (mid-air), 15.50s (on ground).
+
+9. Dark grey / slate blue-grey stone (much darker than the light ice). Accept: dark grey, dark blue-grey, dark stone. Proof: 17.50s-20.73s (penguin inside the dark area at 19.23s-19.50s, beside it at 20.00s).
+
+10. C, A, D, B. Times: C ~13.0s; A ~19.2-20.0s; D ~28.0-28.5s; B ~34.7s. Proof: 13.00s, 19.50s, 28.00s, 34.50s->34.73s.
+
+11. First appears at about 24.7 s, at the top (top-right corner) of the screen; it then drifts/bobs in the upper part of the view until about 31 s. Accept: 23.7-25.7 s, top/upper part of screen. Proof: 24.73s (top-right corner), 25.00s, 26.50s, 28.73s, 31.23s.
+
+12. 2 poles. Accept: 2. Proof: 26.50s, 27.00s, 28.00s, 30.00s, 32.00s.
+
+13. An igloo made of light blue ice bricks, with a dark doorway. Accept: igloo / ice-block dome. Proof: first edge 29.00s, fully 29.73s onward.
+
+14. About 29.7 s (right after the penguin drops past the poles). Accept: 28.7-30.7 s. Proof: absent 29.50s, present 29.73s onward.
+
+15. The penguin walks right along the flat ground, more slowly than earlier, toward the igloo while the view slows and then stops scrolling; it reaches the igloo door around 34.2-34.5 s and disappears into it at about 34.7 s. The last ~2 s show the still, empty scene (igloo, two poles, coins, text panel) with no penguin. Accept: penguin enters igloo and vanishes ~33.7-35.7 s; view becomes still; scene ends empty. Proof: 30.00s-34.50s (penguin moving across the screen toward door), 34.73s-36.73s (penguin gone). [unsure] exact time the view stops scrolling: igloo stops shifting between ~31.5 s and 32.0 s; do not grade that time strictly.

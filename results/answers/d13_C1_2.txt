@@ -1,0 +1,15 @@
+1. Green, a cube (green cube player icon at 0.0-0.5s, subject s0 about square). Conf 0.85.
+2. By jumping, helped by cyan/green orbs (cyan orb entries at 1.5, 2.5, 3.0s) and portals; GUESS: jump/orb-hop over spike blocks. Conf 0.4.
+3. GUESS ~4.0s (first "green ship player" at 4.0s; 5.0s also ship). Could be as early as ~1s (ship/gravity portal near the player at 0-1s) but first explicit ship is 4.0. Conf 0.4.
+4. 54% (orange '54%' at 0.0s). Conf 0.9.
+5. ~15.5s ('100.00%' debug text at 15.5s; 100% at 16.0s). Conf 0.8.
+6. About 3 %/s ((100-54)/15.5 ~ 3.0; 57% at 1s, 80% at 8s ~3.3/s). Conf 0.75.
+7. No, not right away. Counter reads 100% from ~15.5s through ~21s and the clip runs to 22s, so ~6 more seconds (timer 31.9 -> ~37 s). Conf 0.7.
+8. Blue (bright blue background; darker blue/black near the end with blue ground band). Conf 0.85.
+9. GUESS: to the right (view pans right, negative x, the character stays at left of screen). The file has no explicit zigzag-line item at 4-5s (only white outlined blocks/spikes/slope). Conf 0.35.
+10. Not directly stated. GUESS: about 4-7s (thin white lines 6.5-7s) and about 18.5-19s ("white truss ground" at 18.5-19.0s). Conf 0.3.
+11. Roughly ~14s (black count jumps to 10 at 14-15s; black squares 13.5-14s); a few black seen as early as 9-10s (2) and sawblades from 2s. Conf 0.5.
+12. GUESS: (c) zigzag corridors first (~4-7s), then (b) black blocks (~14s). (a) X-boxes: no evidence in file, cannot place. Conf 0.3.
+13. GUESS 0. 'Attempt 1' is shown throughout (1.5-16s) and the timer keeps rising (17.9 -> 37 s), no restart evidenced. Conf 0.6. (Odd '52.40%' at 8.5s is likely a different readout.)
+14. GUESS: a green spiky gear/ball-like form (green spiky gear with trail 20.5-21.0s), earlier a ufo/ship at 15.5-16s. At the end it moves toward a green glowing vertical edge with particles (a wall/level-end), conf 0.4.
+15. No. Camera stops: view pan is (-2,-2) at 21-22s. The character keeps moving, rightward across the screen toward the green glowing edge at the right (x 210 at 21.0s, edge at 345-432). Conf 0.55.

@@ -1,0 +1,15 @@
+1. Which way does the level scroll, and what is the dominant background colour?
+2. What progress percentage is shown at the very start of the clip, and what is it at the very end (around 21.75 s)?
+3. Does the player die and restart at any point in the clip? Explain how you can tell.
+4. Around what time does the look of the obstacles change from solid black blocks and spikes to glowing white-outlined shapes?
+5. What game mode is the player in at about 4.0 s?
+6. What game mode is the player in between about 11.5 s and 12.25 s, and roughly when does that stretch start and end?
+7. Timing: between 4.25 s and 4.5 s, how does the player's mode change?
+8. Timing: between 10.25 s and 10.75 s, what large hazard pattern does the player fly into, and what is it made of?
+9. Timing: between 11.0 s and 11.25 s, what happens to the player's movement/trail?
+10. What progress percentage is shown at about 16.0 s, and at about 20.0 s?
+11. What colour are the orbs near the player's path at about 17.5 s, and how many are there?
+12. What colour are the oval portals seen around 14.25 s to 14.75 s and again around 16.0 s to 16.75 s?
+13. Around 12.0 s to 12.25 s a large coloured arrow-shaped object appears ahead of the player. What colour is it and what does it most likely do?
+14. What spinning white hazards (shape) are near the player between about 17.0 s and 19.75 s?
+15. In the final stretch (20.5 s to 21.5 s), what green object does the player interact with, and what colour is the chevron/arrow-shaped portal beside it?

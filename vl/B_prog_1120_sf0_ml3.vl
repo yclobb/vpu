@@ -1,0 +1,1066 @@
+box bg at (-50, -221) size 3181x571 fill #2566CE
+box o0 at (0, 119) size 480x171 fill #2B79F2
+box o1 at (2304, 65) size 416x183 fill #2B79F2
+box o2 at (2467, 65) size 377x183 fill #2B79F2
+box o3 at (405, 49) size 417x170 fill #2B79F2
+box o4 at (2549, 81) size 420x169 fill #2B79F2
+box o5 at (1063, 58) size 417x163 fill #2B79F2
+box o6 at (71, 66) size 398x167 fill #2B79F2
+box o7 at (1422, -14) size 416x148 fill #2B79F2
+box o8 at (574, 55) size 351x166 fill #2B79F2
+box o9 at (661, 62) size 379x148 fill #2B79F2
+box o10 at (1170, 9) size 365x158 fill #2B79F2
+box o11 at (2176, -29) size 473x116 fill #1F54A8
+box o12 at (1572, -119) size 292x157 fill #1F54A8
+box o13 at (1256, -44) size 246x180 fill #2B79F2
+box o14 at (1584, -11) size 328x146 fill #2B79F2
+box o15 at (1422, -126) size 350x117 fill #1F54A8
+box o16 at (1608, -134) size 405x105 fill #19427F
+box o17 at (1490, -146) size 398x102 fill #19427F
+box o18 at (1935, -29) size 288x117 fill #1F54A8
+box o19 at (1372, -141) size 368x96 fill #19427F
+box o20 at (1077, -54) size 292x116 fill #1F54A8
+box o21 at (346, 51) size 208x166 fill #2B79F2
+box o22 at (191, -54) size 345x98 fill #19427F
+box o23 at (1854, -37) size 345x97 fill #19427F
+box o24 at (961, -13) size 283x118 fill #1F54A8
+box o25 at (832, 80) size 231x130 fill #2B79F2
+box o26 at (746, -63) size 345x90 fill #19427F
+box o27 at (2053, -35) size 345x89 fill #19427F
+box o28 at (599, -64) size 345x86 fill #19427F
+box o29 at (2202, -35) size 345x86 fill #19427F
+box o30 at (2547, -35) size 345x83 fill #19427F
+box o31 at (605, -58) size 190x117 fill #1F54A8
+box o32 at (2281, -35) size 345x80 fill #19427F
+box o33 at (2311, 83) size 172x156 fill #2B79F2
+box o34 at (2461, 184) size 396x65 fill #2B79F2
+box o35 at (1719, 81) size 162x156 fill #2B79F2
+box o36 at (2468, 69) size 158x170 fill #2B79F2
+box o37 at (431, -67) size 372x61 fill #19427F
+box o38 at (2532, -30) size 235x116 fill #1F54A8
+box o39 at (135, 16) size 271x84 fill #19427F
+box o40 at (2178, 82) size 144x156 fill #2B79F2
+box o41 at (2765, -30) size 220x101 fill #1F54A8
+box o42 at (1918, 83) size 142x156 fill #2B79F2
+box o43 at (2689, -30) size 217x102 fill #1F54A8
+box o44 at (893, -57) size 173x116 fill #1F54A8
+box o45 at (2383, 83) size 144x155 fill #2B79F2
+box o46 at (2702, 83) size 128x155 fill #2B79F2
+box o47 at (605, 38) size 126x177 fill #2B79F2
+box o48 at (2116, 83) size 126x156 fill #2B79F2
+box o49 at (2397, -31) size 188x102 fill #1F54A8
+box o50 at (1578, -21) size 126x157 fill #2B79F2
+box o51 at (2270, -30) size 170x110 fill #1F54A8
+box o52 at (727, 57) size 116x154 fill #2B79F2
+box o53 at (895, -14) size 260x67 fill #E8EDF2 opacity 0
+box o54 at (326, 16) size 154x111 fill #1F54A8
+box o55 at (2379, -35) size 345x49 fill #19427F
+box o56 at (1660, -23) size 119x155 fill #2B79F2
+box o57 at (213, -19) size 166x99 fill #1F54A8
+box o58 at (845, 56) size 99x155 fill #2B79F2
+box o59 at (1948, -14) size 102x143 fill #2B79F2
+box o60 at (1139, 68) size 103x142 fill #2B79F2
+box o61 at (832, 137) size 122x111 fill #1F54A8
+box o62 at (2, 184) size 116x116 fill #1F54A8
+box o63 at (803, -55) size 113x116 fill #1F54A8
+box o64 at (223, 187) size 112x113 fill #1F54A8
+box o65 at (410, -58) size 123x112 fill #1F54A8
+box o66 at (2368, 14) size 100x110 fill #1F54A8
+box o67 at (745, -28) size 113x97 fill #E8EDF2
+box o68 at (385, -21) size 95x114 fill #1F54A8
+box o69 at (1038, 82) size 84x128 fill #2B79F2
+box o70 at (1029, 48) size 90x112 fill #E8EDF2 opacity 0
+box o71 at (806, 209) size 358x26 fill #2B79F2
+box o72 at (640, -15) size 129x72 fill #1F54A8
+box o73 at (323, -17) size 113x83 fill #E8EDF2
+box o74 at (1213, -36) size 82x106 fill #1F54A8
+box o75 at (903, 209) size 357x24 fill #2B79F2
+box o76 at (2774, 127) size 140x58 fill #8BB9E1
+box o77 at (2746, 128) size 141x56 fill #E8EDF2
+box o78 at (880, -15) size 112x68 fill #E8EDF2
+box o79 at (222, 81) size 112x67 fill #1F54A8
+box o80 at (880, -13) size 110x67 fill #8BB9E1
+box o81 at (433, -58) size 130x59 fill #1F54A8
+box o82 at (1143, -13) size 120x60 fill #19427F
+box o83 at (128, 123) size 84x84 fill #1F54A8
+box o84 at (129, 216) size 83x84 fill #1F54A8
+box o85 at (84, 66) size 129x49 fill #1F54A8
+box o86 at (992, -36) size 279x22 fill #2B79F2
+box o87 at (253, 56) size 113x55 fill #E8EDF2
+box o88 at (1870, 14) size 113x55 fill #E8EDF2
+box o89 at (222, 16) size 155x40 fill #19427F
+box o90 at (897, -36) size 279x22 fill #2B79F2
+box o91 at (2718, -13) size 83x72 fill #19427F
+box o92 at (1748, 94) size 178x33 fill #E8EDF2
+box o93 at (1792, -105) size 84x68 fill #19427F
+box o94 at (2165, 138) size 50x111 fill #1F54A8
+box o95 at (1080, 87) size 56x134 fill #1F54A8
+box o96 at (93, 17) size 86x65 fill #1F54A8
+box o97 at (738, 13) size 101x55 fill #1F54A8
+box o98 at (135, 16) size 81x57 fill #19427F
+box o99 at (847, 14) size 94x54 fill #1F54A8 opacity 0
+box o100 at (2493, 109) size 58x129 fill #2B79F2
+box o101 at (2465, 14) size 84x56 fill #E8EDF2
+box o102 at (2465, 100) size 85x55 fill #E8EDF2
+box o103 at (2858, 42) size 85x55 fill #E8EDF2
+box o104 at (2463, 102) size 86x55 fill #2B79F2
+box o105 at (1983, 170) size 56x79 fill #1F54A8
+box o106 at (996, 155) size 68x65 fill #1F54A8
+box o107 at (2819, 76) size 52x78 fill #2B79F2
+box o108 at (0, 66) size 84x52 fill #1F54A8
+box o109 at (2407, 83) size 97x43 fill #2B79F2
+box o110 at (2464, 105) size 86x51 fill #8BB9E1
+box o111 at (97, -3) size 66x64 fill #8BB9E1
+box o112 at (2858, 42) size 86x56 fill #8BB9E1
+box o113 at (1084, 85) size 31x125 fill #2B79F2
+box o114 at (794, 1) size 64x69 fill #8BB9E1
+box o115 at (1802, 238) size 354x11 fill #2B79F2
+box o116 at (1951, 238) size 351x11 fill #2B79F2
+box o117 at (1205, 209) size 114x39 fill #1F54A8
+box o118 at (2181, 238) size 350x11 fill #2B79F2
+box o119 at (888, -15) size 103x35 fill #19427F
+box o120 at (892, -13) size 63x52 fill #1F54A8
+box o121 at (2034, 43) size 60x61 fill #E8EDF2
+box o122 at (2039, 118) size 85x42 fill #E8EDF2
+box o123 at (1085, 216) size 109x32 fill #1F54A8
+box o124 at (965, 216) size 109x32 fill #1F54A8
+box o125 at (2042, 122) size 87x39 fill #8BB9E1
+box o126 at (395, 16) size 76x45 fill #19427F
+box o127 at (2041, 42) size 55x62 fill #8BB9E1
+box o128 at (845, 216) size 109x31 fill #1F54A8
+box o129 at (352, 16) size 84x39 fill #E8EDF2
+box o130 at (1097, -23) size 117x28 fill #19427F
+box o131 at (311, 56) size 55x56 fill #E8EDF2
+box o132 at (1138, 0) size 52x59 fill #8BB9E1
+box o133 at (179, -1) size 53x57 fill #5783BC
+box o134 at (704, 57) size 54x56 fill #0A1321
+box o135 at (2368, 57) size 54x56 fill #0A1321
+box o136 at (996, 108) size 61x49 fill #2B79F2
+box o137 at (1113, 58) size 53x64 fill #8BB9E1
+box o138 at (881, -13) size 48x62 fill #8BB9E1
+box o139 at (1909, 43) size 35x82 fill #2B79F2
+box o140 at (84, 2) size 54x52 fill #1F54A8
+box o141 at (1560, -42) size 61x45 fill #E8EDF2
+box o142 at (924, 13) size 72x40 fill #8BB9E1
+box o143 at (281, 85) size 70x34 fill #8BB9E1 opacity 0
+box o144 at (997, 109) size 59x46 fill #8BB9E1
+box o145 at (213, 16) size 52x50 fill #1F54A8
+box o146 at (1223, -88) size 57x48 fill #E8EDF2
+box o147 at (0, 124) size 51x50 fill #1F54A8
+box o148 at (998, 110) size 57x44 fill #E8EDF2
+box o149 at (65, 124) size 50x50 fill #1F54A8
+box o150 at (1953, -11) size 50x50 fill #1F54A8
+box o151 at (1577, 14) size 42x59 fill #2B79F2
+box o152 at (2383, 78) size 49x50 fill #1F54A8
+box o153 at (1200, 19) size 47x51 fill #0A1321
+box o154 at (394, -29) size 42x56 fill #8BB9E1
+box o155 at (1662, -134) size 280x8 fill #2B79F2
+box o156 at (1336, 210) size 74x33 fill #1F54A8
+box o157 at (575, 67) size 30x71 fill #8BB9E1
+box o158 at (2444, 78) size 50x42 fill #1F54A8
+box o159 at (595, 72) size 33x64 fill #2B79F2
+box o160 at (594, 10) size 59x33 fill #1F54A8
+box o161 at (1023, -13) size 92x22 fill #19427F opacity 0
+box o162 at (647, 30) size 53x42 fill #2B79F2
+box o163 at (576, -25) size 28x70 fill #8BB9E1
+box o164 at (576, 67) size 28x70 fill #E8EDF2
+box o165 at (551, -14) size 34x57 fill #1F54A8
+box o166 at (576, -24) size 28x69 fill #E8EDF2
+box o167 at (58, 30) size 43x44 fill #E8EDF2
+box o168 at (1918, 15) size 35x54 fill #1F54A8
+box o169 at (2475, 99) size 66x28 fill #8BB9E1
+box o170 at (562, 68) size 26x70 fill #2B79F2
+box o171 at (1584, 15) size 33x55 fill #E8EDF2
+box o172 at (367, 93) size 113x16 fill #2B79F2
+box o173 at (1946, 14) size 37x50 fill #8BB9E1
+box o174 at (632, 71) size 31x57 fill #8BB9E1
+box o175 at (519, 74) size 30x57 fill #8BB9E1
+box o176 at (1869, 13) size 30x56 fill #8BB9E1
+box o177 at (1560, -43) size 59x43 fill #8BB9E1
+box o178 at (1587, 14) size 32x55 fill #8BB9E1
+box o179 at (2492, 14) size 30x35 fill #8BB9E1
+box o180 at (135, -23) size 47x36 fill #E8EDF2
+box o181 at (880, -12) size 30x56 fill #5783BC
+box o182 at (2858, 70) size 56x29 fill #8BB9E1
+box o183 at (633, -14) size 28x56 fill #E8EDF2
+box o184 at (633, 71) size 28x55 fill #E8EDF2
+box o185 at (801, 42) size 56x28 fill #8BB9E1
+box o186 at (2240, 14) size 28x56 fill #E8EDF2
+box o187 at (216, 60) size 67x23 fill #0A1321
+box o188 at (520, -18) size 28x55 fill #E8EDF2
+box o189 at (520, 75) size 28x55 fill #E8EDF2
+box o190 at (1448, -69) size 28x55 fill #E8EDF2
+box o191 at (1870, 94) size 29x54 fill #E8EDF2
+box o192 at (1575, -13) size 27x57 fill #2B79F2
+box o193 at (377, -17) size 30x41 fill #1F54A8
+box o194 at (408, -21) size 29x51 fill #5783BC
+box o195 at (216, 60) size 69x22 fill #0A1321
+box o196 at (2828, 94) size 38x38 fill #E8EDF2
+box o197 at (278, 67) size 32x45 fill #E8EDF2
+box o198 at (1696, -46) size 38x35 fill #E8EDF2
+box o199 at (619, 70) size 27x34 fill #2B79F2
+box o200 at (2046, 116) size 52x43 fill #2B79F2
+box o201 at (271, 54) size 52x28 fill #1F54A8
+box o202 at (1242, -70) size 50x28 fill #5783BC
+box o203 at (319, 55) size 47x29 fill #8BB9E1
+box o204 at (403, 66) size 34x41 fill #8BB9E1
+box o205 at (736, 56) size 104x13 fill #2B79F2
+box o206 at (902, 215) size 40x33 fill #19427F
+box o207 at (324, 85) size 46x28 fill #8BB9E1
+box o208 at (549, -26) size 44x29 fill #1F54A8
+box o209 at (1138, 58) size 32x40 fill #8BB9E1
+box o210 at (746, -14) size 28x29 fill #5783BC
+box o211 at (2484, 43) size 44x28 fill #8BB9E1
+box o212 at (2291, 68) size 36x35 fill #E8EDF2
+box o213 at (2267, 87) size 30x41 fill #8BB9E1
+box o214 at (2268, 83) size 28x44 fill #E8EDF2
+box o215 at (160, 61) size 58x22 fill #0A1321
+box o216 at (737, 43) size 33x31 fill #1F54A8 opacity 0
+box o217 at (805, 14) size 30x40 fill #5783BC
+box o218 at (1391, -99) size 36x35 fill #0A1321
+box o219 at (655, 38) size 34x34 fill #8BB9E1
+box o220 at (397, 22) size 40x30 fill #5783BC
+box o221 at (1869, 93) size 31x33 fill #8BB9E1
+box o222 at (935, 16) size 41x28 fill #5783BC opacity 0
+box o223 at (1115, 76) size 23x50 fill #0A1321
+box o224 at (1251, 76) size 23x50 fill #0A1321
+box o225 at (2575, 68) size 34x34 fill #E8EDF2
+box o226 at (993, -14) size 28x40 fill #E8EDF2
+box o227 at (1139, 59) size 28x39 fill #E8EDF2
+box o228 at (1888, 55) size 37x32 fill #1F54A8
+box o229 at (1113, 76) size 24x46 fill #8BB9E1
+box o230 at (1253, 75) size 24x46 fill #E8EDF2
+box o231 at (1253, 76) size 24x46 fill #8BB9E1
+box o232 at (1868, 12) size 26x52 fill #2B79F2
+box o233 at (2575, 68) size 33x33 fill #8BB9E1
+box o234 at (659, 40) size 33x33 fill #E8EDF2
+box o235 at (325, -0) size 35x31 fill #8BB9E1
+box o236 at (1114, 75) size 24x46 fill #E8EDF2
+box o237 at (1225, 19) size 24x46 fill #E8EDF2
+box o238 at (574, 64) size 24x44 fill #2B79F2 opacity 0
+box o239 at (159, 19) size 47x23 fill #0A1321
+box o240 at (1198, 19) size 23x46 fill #E8EDF2
+box o241 at (1198, 20) size 24x44 fill #8BB9E1
+box o242 at (1254, 76) size 23x44 fill #2B79F2
+box o243 at (558, 27) size 32x32 fill #1F54A8
+box o244 at (2057, 42) size 32x32 fill #8BB9E1 opacity 0
+box o245 at (1226, 20) size 23x44 fill #8BB9E1
+box o246 at (2834, 96) size 29x34 fill #5783BC
+box o247 at (2467, 83) size 40x43 fill #2B79F2
+box o248 at (345, 103) size 32x31 fill #1F54A8
+box o249 at (223, -1) size 32x32 fill #0A1321
+box o250 at (1192, 69) size 32x32 fill #2B79F2
+box o251 at (2266, 100) size 33x30 fill #2B79F2
+box o252 at (2038, 70) size 32x30 fill #8BB9E1
+box o253 at (824, -43) size 34x29 fill #E8EDF2
+box o254 at (2064, 41) size 32x30 fill #8BB9E1
+box o255 at (518, 74) size 16x58 fill #2B79F2
+box o256 at (1136, 72) size 33x29 fill #2B79F2
+box o257 at (293, 11) size 28x34 fill #E8EDF2
+box o258 at (1580, -14) size 33x28 fill #8BB9E1
+box o259 at (1981, 126) size 38x24 fill #19427F
+box o260 at (2693, 62) size 23x38 fill #8BB9E1
+box o261 at (991, -16) size 30x30 fill #5783BC
+box o262 at (1950, 43) size 31x27 fill #8BB9E1
+box o263 at (1194, 69) size 30x30 fill #8BB9E1
+box o264 at (1197, 19) size 23x39 fill #5783BC
+box o265 at (492, 33) size 27x34 fill #E8EDF2
+box o266 at (520, -19) size 29x30 fill #8BB9E1
+box o267 at (1447, -42) size 30x29 fill #8BB9E1
+box o268 at (178, 39) size 33x26 fill #1F54A8
+box o269 at (1448, -64) size 15x50 fill #5783BC
+box o270 at (1698, -42) size 34x26 fill #8BB9E1
+box o271 at (1379, -57) size 29x29 fill #E8EDF2
+box o272 at (908, 13) size 30x28 fill #8BB9E1
+box o273 at (1868, 92) size 22x34 fill #2B79F2
+box o274 at (382, -21) size 18x45 fill #5783BC
+box o275 at (775, -44) size 55x15 fill #1F54A8
+box o276 at (1114, 4) size 20x39 fill #8BB9E1
+box o277 at (608, 81) size 21x39 fill #8BB9E1
+box o278 at (2552, 102) size 32x26 fill #1F54A8
+box o279 at (775, -42) size 56x15 fill #8BB9E1
+box o280 at (371, 28) size 29x28 fill #8BB9E1
+box o281 at (337, 85) size 28x27 fill #8BB9E1
+box o282 at (632, 70) size 29x28 fill #8BB9E1
+box o283 at (1167, -1) size 28x29 fill #0A1321
+box o284 at (1869, 15) size 15x54 fill #8BB9E1
+box o285 at (1869, 94) size 15x54 fill #8BB9E1
+box o286 at (661, 41) size 29x29 fill #2B79F2
+box o287 at (552, 81) size 21x39 fill #8BB9E1
+box o288 at (2238, 28) size 16x44 fill #8BB9E1
+box o289 at (155, 42) size 28x28 fill #E8EDF2
+box o290 at (633, 14) size 28x28 fill #8BB9E1
+box o291 at (1195, 70) size 28x28 fill #E8EDF2
+box o292 at (1564, 42) size 24x28 fill #8BB9E1
+box o293 at (1433, -104) size 27x27 fill #E8EDF2
+box o294 at (2662, 42) size 27x29 fill #8BB9E1
+box o295 at (493, 33) size 27x35 fill #5783BC
+box o296 at (520, 11) size 28x27 fill #8BB9E1
+box o297 at (577, 18) size 28x27 fill #8BB9E1
+box o298 at (519, -18) size 28x27 fill #8BB9E1 opacity 0
+box o299 at (2662, 42) size 27x28 fill #E8EDF2
+box o300 at (252, 84) size 29x26 fill #8BB9E1
+box o301 at (1738, -32) size 24x31 fill #1F54A8
+box o302 at (609, 82) size 20x37 fill #E8EDF2
+box o303 at (1092, 47) size 20x37 fill #8BB9E1
+box o304 at (1056, 58) size 29x23 fill #8BB9E1
+box o305 at (324, 0) size 27x27 fill #5783BC
+box o306 at (774, 14) size 27x27 fill #8BB9E1
+box o307 at (991, 14) size 27x28 fill #8BB9E1
+box o308 at (1885, 43) size 27x27 fill #2B79F2
+box o309 at (2522, 127) size 26x27 fill #5783BC
+box o310 at (2241, 43) size 21x28 fill #8BB9E1
+box o311 at (2508, 98) size 27x27 fill #2B79F2
+box o312 at (2044, 117) size 54x12 fill #8BB9E1
+box o313 at (553, 82) size 20x35 fill #E8EDF2
+box o314 at (745, -14) size 28x33 fill #8BB9E1
+box o315 at (64, 35) size 30x24 fill #E8EDF2
+box o316 at (2324, 238) size 68x10 fill #1F54A8
+box o317 at (1377, -55) size 26x26 fill #2B79F2
+box o318 at (2652, 239) size 67x10 fill #1F54A8
+box o319 at (521, -17) size 28x24 fill #5783BC
+box o320 at (1617, -42) size 25x26 fill #8BB9E1
+box o321 at (387, 49) size 13x49 fill #1F54A8
+box o322 at (1058, 113) size 44x25 fill #1F54A8
+box o323 at (1946, 43) size 22x26 fill #8BB9E1
+box o324 at (2409, 239) size 65x10 fill #1F54A8
+box o325 at (399, -23) size 11x54 fill #8BB9E1
+box o326 at (801, 67) size 23x32 fill #E8EDF2
+box o327 at (2467, 239) size 64x10 fill #1F54A8
+box o328 at (806, 67) size 21x31 fill #5783BC
+box o329 at (2036, 116) size 36x14 fill #2B79F2 opacity 0
+box o330 at (2713, 64) size 15x42 fill #0A1321
+box o331 at (303, 59) size 27x23 fill #0A1321
+box o332 at (938, -6) size 37x22 fill #19427F opacity 0
+box o333 at (2295, 70) size 29x28 fill #5783BC
+box o334 at (2577, 70) size 29x21 fill #2B79F2
+box o335 at (2525, 239) size 61x10 fill #1F54A8
+box o336 at (2156, 68) size 21x28 fill #E8EDF2
+box o337 at (409, 1) size 25x24 fill #19427F
+box o338 at (1732, 45) size 24x25 fill #8BB9E1
+box o339 at (2049, 94) size 25x24 fill #5783BC
+box o340 at (1532, 42) size 32x18 fill #E8EDF2
+box o341 at (1078, 209) size 292x2 fill #8BB9E1
+box o342 at (588, 209) size 291x2 fill #8BB9E1
+box o343 at (691, 209) size 291x2 fill #8BB9E1
+box o344 at (2652, 87) size 43x13 fill #2B79F2
+box o345 at (1982, 238) size 290x2 fill #8BB9E1
+box o346 at (2072, 238) size 290x2 fill #8BB9E1
+box o347 at (2182, 238) size 290x2 fill #8BB9E1
+box o348 at (2300, 238) size 290x2 fill #8BB9E1
+box o349 at (2395, 237) size 290x2 fill #8BB9E1
+box o350 at (2493, 238) size 289x2 fill #8BB9E1
+box o351 at (2041, 73) size 24x24 fill #5783BC
+box o352 at (1383, -53) size 24x22 fill #8BB9E1
+box o353 at (1352, -82) size 24x23 fill #E8EDF2
+box o354 at (805, 71) size 19x28 fill #0A1321
+box o355 at (561, 51) size 76x7 fill #1F54A8
+box o356 at (131, 47) size 23x23 fill #0A1321
+box o357 at (409, -26) size 24x23 fill #19427F
+box o358 at (1353, -82) size 23x23 fill #8BB9E1
+box o359 at (310, 11) size 16x33 fill #E8EDF2
+box o360 at (999, 109) size 30x17 fill #8BB9E1
+box o361 at (1138, 58) size 28x17 fill #8BB9E1
+box o362 at (664, 45) size 23x22 fill #8BB9E1
+box o363 at (1111, 56) size 32x27 fill #1F54A8
+box o364 at (2581, 73) size 23x22 fill #8BB9E1
+box o365 at (1584, 14) size 18x30 fill #2B79F2
+box o366 at (967, -15) size 250x2 fill #8BB9E1
+box o367 at (2915, 77) size 29x17 fill #0A1321
+box o368 at (1650, -127) size 243x2 fill #8BB9E1
+box o369 at (410, -26) size 22x22 fill #0A1321
+box o370 at (1732, 45) size 22x22 fill #E8EDF2
+box o371 at (552, -8) size 20x23 fill #8BB9E1
+box o372 at (829, 0) size 29x16 fill #8BB9E1
+box o373 at (201, 69) size 14x33 fill #19427F
+box o374 at (1383, -53) size 28x28 fill #1F54A8
+box o375 at (608, -8) size 20x22 fill #8BB9E1
+box o376 at (937, 14) size 27x18 fill #19427F
+box o377 at (730, 96) size 25x18 fill #2B79F2
+box o378 at (1437, -101) size 21x22 fill #8BB9E1
+box o379 at (173, 68) size 28x16 fill #19427F
+box o380 at (1283, -64) size 21x21 fill #E8EDF2
+box o381 at (1789, 68) size 20x23 fill #E8EDF2
+box o382 at (828, -44) size 29x15 fill #5783BC
+box o383 at (831, -41) size 25x17 fill #0A1321
+box o384 at (2523, 129) size 25x17 fill #1F54A8
+box o385 at (1928, 15) size 27x15 fill #8BB9E1
+box o386 at (2237, 25) size 13x26 fill #8BB9E1
+box o387 at (69, 51) size 24x17 fill #8BB9E1
+box o388 at (1452, -64) size 24x17 fill #19427F
+box o389 at (505, 58) size 11x37 fill #0A1321 opacity 0
+box o390 at (578, -9) size 25x16 fill #0A1321
+box o391 at (553, -8) size 20x20 fill #E8EDF2
+box o392 at (634, -13) size 25x16 fill #0A1321
+box o393 at (609, -8) size 20x20 fill #E8EDF2
+box o394 at (775, -13) size 25x16 fill #0A1321
+box o395 at (994, -13) size 25x17 fill #0A1321
+box o396 at (1420, -65) size 20x20 fill #8BB9E1
+box o397 at (1925, 87) size 20x20 fill #0A1321
+box o398 at (2242, 16) size 25x16 fill #0A1321
+box o399 at (2467, 16) size 25x16 fill #0A1321
+box o400 at (2495, 16) size 25x16 fill #0A1321
+box o401 at (2523, 16) size 25x16 fill #0A1321
+box o402 at (324, -15) size 57x7 fill #5783BC
+box o403 at (663, 50) size 23x19 fill #5783BC
+box o404 at (668, 54) size 22x17 fill #2B79F2
+box o405 at (743, 79) size 16x26 fill #2B79F2
+box o406 at (522, -16) size 25x16 fill #0A1321
+box o407 at (1532, 42) size 27x17 fill #8BB9E1
+box o408 at (1590, 44) size 26x20 fill #8BB9E1
+box o409 at (353, 2) size 25x16 fill #0A1321
+box o410 at (910, 15) size 25x16 fill #0A1321
+box o411 at (747, -13) size 25x16 fill #0A1321
+box o412 at (1617, -41) size 34x13 fill #8BB9E1 opacity 0
+box o413 at (223, 80) size 28x14 fill #1F54A8
+box o414 at (802, -14) size 29x13 fill #5783BC
+box o415 at (2327, 87) size 47x8 fill #2B79F2
+box o416 at (156, 44) size 25x15 fill #0A1321
+box o417 at (156, 53) size 25x15 fill #19427F
+box o418 at (410, 2) size 24x15 fill #0A1321
+box o419 at (409, 12) size 25x15 fill #19427F opacity 0
+box o420 at (803, 15) size 25x15 fill #0A1321
+box o421 at (1450, -41) size 25x15 fill #0A1321
+box o422 at (2069, 44) size 25x15 fill #0A1321
+box o423 at (2464, 119) size 16x26 fill #8BB9E1
+box o424 at (2860, 44) size 25x15 fill #0A1321
+box o425 at (2916, 44) size 25x15 fill #0A1321
+box o426 at (2303, 87) size 22x19 fill #5783BC opacity 0
+box o427 at (2266, 82) size 19x18 fill #8BB9E1
+box o428 at (553, 81) size 20x19 fill #8BB9E1
+box o429 at (2885, 69) size 52x8 fill #2B79F2
+box o430 at (413, 76) size 19x20 fill #5783BC
+box o431 at (831, 15) size 25x15 fill #0A1321
+box o432 at (1956, 16) size 25x15 fill #0A1321
+box o433 at (1139, 83) size 27x14 fill #8BB9E1
+box o434 at (2747, 168) size 26x14 fill #8BB9E1
+box o435 at (2888, 44) size 25x14 fill #0A1321
+box o436 at (412, 75) size 19x19 fill #E8EDF2 opacity 0
+box o437 at (187, 41) size 20x18 fill #5783BC
+box o438 at (413, 75) size 20x19 fill #8BB9E1
+box o439 at (2295, 70) size 15x24 fill #8BB9E1
+box o440 at (2037, 69) size 25x15 fill #8BB9E1
+box o441 at (526, 13) size 17x21 fill #19427F
+box o442 at (233, 16) size 23x16 fill #0A1321
+box o443 at (379, 0) size 13x27 fill #8BB9E1
+box o444 at (578, 108) size 26x14 fill #8BB9E1
+box o445 at (831, 24) size 25x14 fill #19427F
+box o446 at (1167, 86) size 25x13 fill #2B79F2
+box o447 at (1281, -88) size 25x14 fill #19427F
+box o448 at (1225, -88) size 24x14 fill #19427F
+box o449 at (1562, -40) size 25x14 fill #0A1321
+box o450 at (1590, -40) size 25x14 fill #0A1321
+box o451 at (2242, 25) size 25x14 fill #19427F
+box o452 at (2888, 53) size 25x14 fill #19427F
+box o453 at (2041, 75) size 19x23 fill #8BB9E1
+box o454 at (1064, 41) size 26x20 fill #1F54A8
+box o455 at (162, 63) size 19x18 fill #E8EDF2
+box o456 at (187, 18) size 19x18 fill #8BB9E1
+box o457 at (1561, 44) size 16x18 fill #8BB9E1 opacity 0
+box o458 at (1196, 84) size 26x13 fill #8BB9E1
+box o459 at (2068, 145) size 26x11 fill #8BB9E1
+box o460 at (2522, 141) size 26x13 fill #8BB9E1
+box o461 at (1140, 72) size 25x14 fill #0A1321
+box o462 at (1590, -32) size 25x14 fill #19427F
+box o463 at (2523, 25) size 25x14 fill #19427F
+box o464 at (2917, 53) size 25x14 fill #19427F
+box o465 at (1197, 72) size 25x14 fill #0A1321
+box o466 at (495, 45) size 11x30 fill #0A1321
+box o467 at (254, 98) size 30x12 fill #2B79F2
+box o468 at (1252, 105) size 20x16 fill #19427F
+box o469 at (283, 85) size 25x14 fill #0A1321
+box o470 at (339, 85) size 25x13 fill #0A1321
+box o471 at (522, 104) size 25x13 fill #0A1321
+box o472 at (521, 117) size 26x12 fill #8BB9E1
+box o473 at (578, -2) size 25x14 fill #19427F
+box o474 at (635, 100) size 25x13 fill #0A1321
+box o475 at (634, 113) size 26x12 fill #8BB9E1
+box o476 at (803, 24) size 25x14 fill #19427F
+box o477 at (831, -31) size 25x13 fill #19427F
+box o478 at (910, 25) size 25x13 fill #19427F
+box o479 at (1000, 128) size 25x13 fill #0A1321
+box o480 at (1028, 128) size 25x13 fill #0A1321
+box o481 at (1562, -32) size 25x13 fill #19427F
+box o482 at (1590, 44) size 25x13 fill #0A1321
+box o483 at (1872, 24) size 25x13 fill #19427F
+box o484 at (1872, 16) size 25x13 fill #0A1321
+box o485 at (2041, 129) size 25x13 fill #0A1321
+box o486 at (2097, 133) size 25x13 fill #0A1321
+box o487 at (2270, 101) size 25x13 fill #0A1321
+box o488 at (2467, 129) size 25x13 fill #0A1321
+box o489 at (2495, 129) size 25x13 fill #0A1321
+box o490 at (2523, 129) size 25x13 fill #0A1321
+box o491 at (2748, 157) size 25x13 fill #0A1321
+box o492 at (2776, 157) size 25x13 fill #0A1321
+box o493 at (2804, 157) size 25x13 fill #0A1321
+box o494 at (2832, 157) size 25x13 fill #0A1321
+box o495 at (2860, 157) size 25x13 fill #0A1321
+box o496 at (1066, 69) size 17x14 fill #8BB9E1
+box o497 at (1563, 47) size 23x19 fill #1F54A8
+box o498 at (747, -2) size 25x12 fill #19427F
+box o499 at (2523, 138) size 25x12 fill #19427F
+box o500 at (2860, 54) size 25x12 fill #19427F
+box o501 at (324, 98) size 13x21 fill #8BB9E1
+box o502 at (1000, 210) size 31x10 fill #19427F
+box o503 at (2176, 239) size 31x10 fill #19427F
+box o504 at (2402, 71) size 22x14 fill #2B79F2
+box o505 at (578, 96) size 25x12 fill #0A1321
+box o506 at (994, -2) size 25x12 fill #19427F
+box o507 at (2494, 139) size 28x11 fill #8BB9E1
+box o508 at (283, 94) size 25x12 fill #19427F
+box o509 at (353, 12) size 25x12 fill #19427F
+box o510 at (522, -6) size 25x12 fill #19427F
+box o511 at (505, 58) size 15x20 fill #0A1321
+box o512 at (578, 105) size 25x12 fill #19427F
+box o513 at (634, -2) size 25x12 fill #19427F
+box o514 at (775, -2) size 25x12 fill #19427F
+box o515 at (1140, 79) size 25x12 fill #19427F
+box o516 at (1450, -32) size 24x12 fill #19427F
+box o517 at (1956, 26) size 25x12 fill #19427F
+box o518 at (2069, 54) size 25x12 fill #19427F
+box o519 at (2069, 131) size 25x12 fill #0A1321
+box o520 at (2467, 26) size 25x12 fill #19427F
+box o521 at (2495, 26) size 25x12 fill #19427F
+box o522 at (2748, 166) size 25x12 fill #19427F
+box o523 at (2776, 166) size 25x12 fill #19427F
+box o524 at (2860, 166) size 25x12 fill #19427F
+box o525 at (999, 142) size 26x12 fill #8BB9E1
+box o526 at (2269, 114) size 26x12 fill #8BB9E1
+box o527 at (2638, 82) size 19x16 fill #8BB9E1
+box o528 at (664, 44) size 22x12 fill #2B79F2
+box o529 at (2295, 94) size 30x10 fill #5783BC
+box o530 at (505, 34) size 15x20 fill #0A1321
+box o531 at (187, 21) size 17x17 fill #19427F
+box o532 at (554, 13) size 17x17 fill #E8EDF2
+box o533 at (610, 13) size 17x17 fill #E8EDF2
+box o534 at (1734, 47) size 17x18 fill #5783BC
+box o535 at (188, 42) size 18x16 fill #E8EDF2
+box o536 at (181, 66) size 18x16 fill #E8EDF2
+box o537 at (2639, 82) size 18x16 fill #E8EDF2
+box o538 at (2804, 165) size 25x12 fill #19427F
+box o539 at (282, 99) size 26x11 fill #8BB9E1
+box o540 at (2296, 70) size 22x13 fill #5783BC
+box o541 at (2712, 78) size 15x19 fill #5783BC
+box o542 at (2713, 63) size 15x19 fill #0A1321
+box o543 at (2713, 86) size 15x19 fill #0A1321
+box o544 at (634, 110) size 25x12 fill #19427F
+box o545 at (1117, 106) size 18x16 fill #19427F
+box o546 at (1702, -31) size 28x10 fill #8BB9E1
+box o547 at (339, 95) size 25x11 fill #19427F
+box o548 at (522, 113) size 25x11 fill #19427F
+box o549 at (1028, 136) size 25x11 fill #19427F
+box o550 at (1197, 79) size 25x11 fill #19427F
+box o551 at (1872, 131) size 25x11 fill #19427F
+box o552 at (2041, 138) size 25x11 fill #19427F
+box o553 at (2270, 110) size 25x11 fill #19427F
+box o554 at (2071, 136) size 26x12 fill #8BB9E1
+box o555 at (233, 66) size 18x15 fill #E8EDF2
+box o556 at (348, 298) size 132x2 fill #1F54A8
+box o557 at (1281, -91) size 24x11 fill #0A1321
+box o558 at (1253, -85) size 24x11 fill #19427F
+box o559 at (2523, 30) size 24x11 fill #1F54A8
+box o560 at (2097, 142) size 25x10 fill #19427F
+box o561 at (1737, 49) size 16x16 fill #8BB9E1
+box o562 at (387, 34) size 14x18 fill #0A1321
+box o563 at (921, 209) size 252x1 fill #E8EDF2
+box o564 at (1286, -64) size 14x17 fill #0A1321
+box o565 at (522, -1) size 25x10 fill #1F54A8
+box o566 at (1000, 138) size 25x10 fill #19427F
+box o567 at (1590, 53) size 25x12 fill #19427F
+box o568 at (2097, 147) size 25x10 fill #5783BC
+box o569 at (2495, 138) size 25x10 fill #19427F
+box o570 at (2467, 138) size 25x10 fill #19427F
+box o571 at (2832, 166) size 25x10 fill #19427F
+box o572 at (922, 210) size 249x1 fill #8BB9E1
+box o573 at (358, 35) size 15x16 fill #8BB9E1
+box o574 at (2387, 77) size 16x16 fill #E8EDF2
+box o575 at (135, -9) size 13x19 fill #0A1321
+box o576 at (1561, 42) size 13x18 fill #8BB9E1
+box o577 at (1455, -66) size 14x17 fill #0A1321
+box o578 at (254, 66) size 16x15 fill #E8EDF2
+box o579 at (369, 66) size 8x30 fill #19427F
+box o580 at (199, 66) size 15x16 fill #E8EDF2
+box o581 at (414, 77) size 16x15 fill #5783BC opacity 0
+box o582 at (271, 65) size 15x16 fill #E8EDF2
+box o583 at (724, 76) size 15x16 fill #E8EDF2
+box o584 at (745, 56) size 41x5 fill #1F54A8
+box o585 at (1253, -88) size 24x10 fill #0A1321
+box o586 at (1422, -62) size 16x15 fill #E8EDF2
+box o587 at (203, 39) size 17x13 fill #1F54A8
+box o588 at (527, 17) size 14x17 fill #0A1321
+box o589 at (584, 25) size 14x17 fill #0A1321
+box o590 at (640, 20) size 14x17 fill #0A1321
+box o591 at (1000, 20) size 14x18 fill #0A1321
+box o592 at (2501, 49) size 14x17 fill #0A1321
+box o593 at (837, 49) size 14x17 fill #0A1321
+box o594 at (2247, 50) size 14x17 fill #0A1321
+box o595 at (2669, 49) size 14x17 fill #0A1321
+box o596 at (306, 11) size 18x19 fill #1F54A8
+box o597 at (2480, 149) size 56x6 fill #8BB9E1
+box o598 at (272, 66) size 15x15 fill #E8EDF2
+box o599 at (217, 66) size 15x15 fill #E8EDF2
+box o600 at (135, 50) size 15x15 fill #19427F
+box o601 at (156, -21) size 25x9 fill #0A1321
+box o602 at (163, 22) size 15x15 fill #19427F
+box o603 at (410, -17) size 16x14 fill #0A1321
+box o604 at (1224, -57) size 27x9 fill #0A1321
+box o605 at (2157, 72) size 9x27 fill #0A1321
+box o606 at (2912, 77) size 14x16 fill #8BB9E1
+box o607 at (2074, 78) size 13x16 fill #0A1321
+box o608 at (2866, 78) size 13x16 fill #0A1321
+box o609 at (318, 101) size 11x20 fill #E8EDF2
+box o610 at (1988, 15) size 8x34 fill #19427F
+box o611 at (304, 63) size 12x18 fill #E8EDF2
+box o612 at (410, 16) size 24x9 fill #19427F
+box o613 at (1956, 30) size 24x9 fill #1F54A8
+box o614 at (584, 71) size 14x16 fill #0A1321
+box o615 at (640, 74) size 14x16 fill #0A1321
+box o616 at (403, 67) size 19x15 fill #E8EDF2
+box o617 at (1596, 18) size 13x16 fill #0A1321
+box o618 at (2810, 131) size 13x16 fill #0A1321
+box o619 at (744, 83) size 11x19 fill #2B79F2
+box o620 at (217, 66) size 13x15 fill #E8EDF2 opacity 0
+box o621 at (528, 78) size 13x16 fill #0A1321
+box o622 at (2501, 103) size 13x16 fill #0A1321
+box o623 at (2866, 131) size 13x15 fill #0A1321
+box o624 at (495, 59) size 12x18 fill #5783BC
+box o625 at (996, 32) size 21x9 fill #1F54A8
+box o626 at (1730, 38) size 18x11 fill #8BB9E1 opacity 0
+box o627 at (255, 87) size 25x8 fill #19427F
+box o628 at (325, -9) size 25x8 fill #0A1321
+box o629 at (353, -9) size 25x8 fill #0A1321
+box o630 at (578, -19) size 25x8 fill #0A1321
+box o631 at (775, -23) size 25x8 fill #0A1321
+box o632 at (803, 5) size 25x8 fill #0A1321
+box o633 at (813, 67) size 11x16 fill #8BB9E1
+box o634 at (803, -23) size 25x8 fill #0A1321
+box o635 at (1951, 83) size 82x3 fill #1F54A8
+box o636 at (1625, -34) size 18x12 fill #5783BC
+box o637 at (218, 77) size 28x7 fill #19427F
+box o638 at (1877, 51) size 14x14 fill #0A1321 opacity 0
+box o639 at (1877, 97) size 14x14 fill #0A1321
+box o640 at (819, 69) size 13x16 fill #19427F
+box o641 at (1074, 70) size 14x13 fill #5783BC
+box o642 at (1962, 51) size 13x14 fill #0A1321
+box o643 at (416, 79) size 14x12 fill #8BB9E1 opacity 0
+box o644 at (1726, 42) size 12x16 fill #8BB9E1
+box o645 at (414, 79) size 13x13 fill #8BB9E1
+box o646 at (403, 86) size 15x19 fill #E8EDF2
+box o647 at (386, 131) size 94x2 fill #1F54A8
+box o648 at (1792, 72) size 8x24 fill #0A1321
+box o649 at (554, -6) size 17x11 fill #0A1321
+box o650 at (610, -7) size 17x11 fill #0A1321
+box o651 at (1402, -89) size 13x13 fill #19427F
+box o652 at (1562, 62) size 21x10 fill #2B79F2
+box o653 at (2074, 130) size 23x7 fill #1F54A8
+box o654 at (1678, -18) size 12x14 fill #5783BC opacity 0
+box o655 at (1505, -8) size 22x8 fill #0A1321
+box o656 at (572, 102) size 5x36 fill #2B79F2
+box o657 at (506, 53) size 12x15 fill #8BB9E1
+box o658 at (1741, 40) size 17x14 fill #E8EDF2 opacity 0
+box o659 at (255, 84) size 25x7 fill #0A1321
+box o660 at (578, -23) size 25x7 fill #19427F
+box o661 at (605, 102) size 5x35 fill #2B79F2
+box o662 at (803, 2) size 25x7 fill #19427F
+box o663 at (803, -26) size 25x7 fill #19427F
+box o664 at (1534, 43) size 25x7 fill #0A1321
+box o665 at (1872, 122) size 25x10 fill #0A1321
+box o666 at (1900, 31) size 25x7 fill #19427F
+box o667 at (1900, 35) size 25x7 fill #0A1321
+box o668 at (1928, 35) size 25x7 fill #0A1321
+box o669 at (1729, 63) size 17x12 fill #E8EDF2 opacity 0
+box o670 at (1726, 42) size 14x13 fill #E8EDF2 opacity 0
+box o671 at (1750, 54) size 14x17 fill #E8EDF2 opacity 0
+box o672 at (1672, 125) size 169x1 fill #E8EDF2
+box o673 at (178, 38) size 12x14 fill #1F54A8
+box o674 at (522, 120) size 24x7 fill #1F54A8
+box o675 at (1591, 60) size 24x7 fill #1F54A8
+box o676 at (1928, 31) size 25x7 fill #19427F
+box o677 at (1872, 138) size 24x7 fill #1F54A8
+box o678 at (2331, 78) size 29x4 fill #1F54A8
+box o679 at (2643, 85) size 37x4 fill #1F54A8
+box o680 at (2861, 62) size 23x7 fill #1F54A8
+box o681 at (2861, 172) size 24x7 fill #1F54A8
+box o682 at (819, 69) size 14x12 fill #0A1321 opacity 0
+box o683 at (1222, -67) size 15x11 fill #0A1321
+box o684 at (1563, -24) size 23x7 fill #1F54A8
+box o685 at (1872, 32) size 23x7 fill #1F54A8
+box o686 at (2749, 173) size 23x7 fill #1F54A8
+box o687 at (2843, 98) size 16x10 fill #8BB9E1
+box o688 at (1621, -41) size 22x8 fill #8BB9E1
+box o689 at (2164, 69) size 11x14 fill #0A1321
+box o690 at (1202, 50) size 13x12 fill #19427F
+box o691 at (1231, 50) size 13x12 fill #19427F
+box o692 at (1520, -1) size 14x11 fill #0A1321 opacity 0
+box o693 at (1799, 86) size 11x14 fill #0A1321 opacity 0
+box o694 at (2164, 87) size 11x14 fill #0A1321 opacity 0
+box o695 at (2169, 87) size 11x14 fill #0A1321
+box o696 at (610, 101) size 17x9 fill #0A1321
+box o697 at (900, 5) size 9x17 fill #19427F
+box o698 at (956, 13) size 17x9 fill #19427F
+box o699 at (2100, 148) size 23x6 fill #1F54A8
+box o700 at (325, -12) size 25x6 fill #19427F
+box o701 at (353, -12) size 25x6 fill #19427F
+box o702 at (578, 124) size 25x6 fill #0A1321
+box o703 at (578, 128) size 25x6 fill #19427F
+box o704 at (775, -26) size 25x6 fill #19427F
+box o705 at (1534, 47) size 25x6 fill #19427F
+box o706 at (2532, 78) size 40x3 fill #1F54A8
+box o707 at (80, 66) size 5x29 fill #19427F
+box o708 at (316, 73) size 16x9 fill #19427F
+box o709 at (340, 101) size 24x6 fill #1F54A8
+box o710 at (283, 101) size 24x6 fill #1F54A8
+box o711 at (635, 116) size 24x6 fill #1F54A8
+box o712 at (579, 113) size 24x6 fill #1F54A8
+box o713 at (1141, 88) size 24x6 fill #1F54A8
+box o714 at (1085, 60) size 9x16 fill #0A1321
+box o715 at (1197, 88) size 24x6 fill #1F54A8
+box o716 at (1591, -24) size 23x6 fill #1F54A8
+box o717 at (2022, 131) size 24x6 fill #1F54A8
+box o718 at (2270, 117) size 24x6 fill #1F54A8
+box o719 at (2467, 145) size 24x6 fill #1F54A8
+box o720 at (2524, 145) size 23x6 fill #1F54A8
+box o721 at (1503, -1) size 13x11 fill #0A1321
+box o722 at (1799, 69) size 11x13 fill #0A1321
+box o723 at (2932, 75) size 13x11 fill #0A1321
+box o724 at (610, 1) size 17x9 fill #19427F
+box o725 at (304, 19) size 7x18 fill #8BB9E1
+box o726 at (2913, 75) size 14x10 fill #0A1321
+box o727 at (435, -26) size 2x56 fill #5783BC
+box o728 at (832, 33) size 23x6 fill #1F54A8
+box o729 at (616, 51) size 35x5 fill #1F54A8
+box o730 at (1000, 144) size 23x6 fill #1F54A8
+box o731 at (1029, 144) size 23x6 fill #1F54A8
+box o732 at (1451, -23) size 23x6 fill #1F54A8
+box o733 at (2070, 62) size 23x6 fill #1F54A8
+box o734 at (2069, 147) size 23x6 fill #1F54A8
+box o735 at (2496, 145) size 23x6 fill #1F54A8
+box o736 at (2805, 173) size 23x6 fill #1F54A8
+box o737 at (2777, 174) size 23x6 fill #1F54A8
+box o738 at (2833, 174) size 23x6 fill #1F54A8
+box o739 at (554, 1) size 17x9 fill #19427F
+box o740 at (554, 101) size 17x8 fill #0A1321
+box o741 at (1707, -29) size 17x8 fill #0A1321
+box o742 at (1702, -42) size 17x9 fill #E8EDF2
+box o743 at (2844, 118) size 15x9 fill #8BB9E1
+box o744 at (775, -29) size 54x2 fill #8BB9E1
+box o745 at (1716, -126) size 133x1 fill #E8EDF2
+box o746 at (913, 38) size 18x8 fill #1F54A8
+box o747 at (2285, 85) size 10x13 fill #2B79F2
+box o748 at (2831, 107) size 11x11 fill #2B79F2
+box o749 at (1453, -52) size 18x8 fill #19427F
+box o750 at (2075, 137) size 13x10 fill #0A1321
+box o751 at (73, 64) size 16x8 fill #0A1321
+box o752 at (1700, -22) size 21x9 fill #E8EDF2
+box o753 at (1619, -32) size 10x12 fill #8BB9E1
+box o754 at (819, 69) size 8x16 fill #0A1321
+box o755 at (385, 31) size 18x7 fill #19427F
+box o756 at (596, 60) size 15x8 fill #5783BC
+box o757 at (1284, -68) size 18x7 fill #19427F
+box o758 at (2667, 46) size 18x7 fill #19427F
+box o759 at (2705, 90) size 9x14 fill #0A1321
+box o760 at (1142, 4) size 25x5 fill #1F54A8
+box o761 at (2889, 62) size 22x6 fill #1F54A8
+box o762 at (432, 49) size 14x8 fill #1F54A8
+box o763 at (610, 108) size 17x8 fill #19427F
+box o764 at (2245, 46) size 18x7 fill #19427F
+box o765 at (789, 52) size 10x9 fill #5783BC
+box o766 at (2644, 67) size 10x10 fill #5783BC
+box o767 at (526, 91) size 17x7 fill #19427F
+box o768 at (554, 108) size 17x7 fill #19427F
+box o769 at (525, 13) size 18x7 fill #19427F
+box o770 at (582, 21) size 18x7 fill #19427F
+box o771 at (638, 17) size 18x7 fill #19427F
+box o772 at (835, 45) size 17x7 fill #19427F
+box o773 at (998, 17) size 18x7 fill #19427F
+box o774 at (1064, 54) size 17x7 fill #0A1321
+box o775 at (1707, -29) size 17x8 fill #19427F
+box o776 at (2073, 74) size 17x7 fill #19427F
+box o777 at (2499, 116) size 17x7 fill #19427F
+box o778 at (2499, 46) size 17x7 fill #19427F
+box o779 at (2864, 144) size 17x7 fill #19427F
+box o780 at (2864, 75) size 17x7 fill #19427F
+box o781 at (430, 96) size 48x3 fill #1F54A8
+box o782 at (738, 56) size 23x4 fill #1F54A8 opacity 0
+box o783 at (804, 34) size 23x7 fill #1F54A8
+box o784 at (1561, -44) size 57x2 fill #8BB9E1
+box o785 at (117, 150) size 1x113 fill #1F54A8
+box o786 at (1231, -63) size 15x8 fill #5783BC
+box o787 at (1196, 92) size 25x4 fill #8BB9E1
+box o788 at (334, 153) size 1x110 fill #1F54A8
+box o789 at (754, 15) size 10x11 fill #19427F
+box o790 at (2518, 84) size 55x2 fill #1F54A8
+box o791 at (582, 85) size 17x6 fill #19427F
+box o792 at (638, 88) size 17x6 fill #19427F
+box o793 at (2705, 68) size 9x12 fill #0A1321
+box o794 at (325, -15) size 53x2 fill #8BB9E1
+box o795 at (1594, 32) size 17x7 fill #19427F
+box o796 at (1634, -21) size 14x7 fill #2B79F2
+box o797 at (2808, 145) size 17x6 fill #19427F
+box o798 at (1505, -8) size 14x8 fill #19427F
+box o799 at (355, 16) size 10x10 fill #0A1321
+box o800 at (1569, 54) size 12x8 fill #2B79F2
+box o801 at (1800, 82) size 9x12 fill #8BB9E1
+box o802 at (1964, 45) size 9x10 fill #0A1321
+box o803 at (1624, -32) size 14x7 fill #8BB9E1
+box o804 at (194, 70) size 8x12 fill #1F54A8
+box o805 at (834, 44) size 19x6 fill #1F54A8
+box o806 at (1900, 30) size 24x4 fill #1F54A8
+box o807 at (1879, 45) size 9x10 fill #0A1321
+box o808 at (186, 46) size 6x14 fill #19427F
+box o809 at (1928, 30) size 24x4 fill #1F54A8
+box o810 at (1586, -11) size 19x6 fill #1F54A8
+box o811 at (2099, 127) size 23x4 fill #8BB9E1
+box o812 at (135, -21) size 18x9 fill #0A1321
+box o813 at (1879, 108) size 10x9 fill #0A1321
+box o814 at (713, 40) size 10x8 fill #5783BC
+box o815 at (896, 14) size 11x8 fill #19427F
+box o816 at (1803, 129) size 64x1 fill #1F54A8
+box o817 at (2337, 85) size 36x2 fill #1F54A8
+box o818 at (604, -24) size 2x42 fill #5783BC
+box o819 at (1535, 51) size 24x4 fill #1F54A8
+box o820 at (1575, 45) size 12x7 fill #2B79F2
+box o821 at (2466, 13) size 78x1 fill #5783BC
+box o822 at (946, 13) size 9x9 fill #19427F
+box o823 at (937, 13) size 8x9 fill #19427F
+box o824 at (193, 46) size 8x10 fill #0A1321
+box o825 at (291, 69) size 8x10 fill #0A1321
+box o826 at (211, 183) size 1x80 fill #1F54A8
+box o827 at (223, 13) size 8x11 fill #19427F
+box o828 at (614, 18) size 8x10 fill #0A1321
+box o829 at (755, 18) size 8x10 fill #0A1321
+box o830 at (1221, -64) size 10x8 fill #0A1321
+box o831 at (2475, 47) size 8x10 fill #0A1321
+box o832 at (2532, 47) size 8x10 fill #0A1321
+box o833 at (1666, -19) size 38x2 fill #1F54A8
+box o834 at (318, 86) size 11x7 fill #0A1321
+box o835 at (1147, 60) size 11x7 fill #0A1321
+box o836 at (578, -14) size 25x3 fill #0A1321
+box o837 at (1037, 8) size 24x8 fill #19427F opacity 0
+box o838 at (558, 18) size 8x9 fill #0A1321
+box o839 at (558, 84) size 8x9 fill #0A1321
+box o840 at (698, 56) size 33x3 fill #1F54A8
+box o841 at (1219, 38) size 8x8 fill #1F54A8
+box o842 at (1404, -86) size 8x8 fill #E8EDF2
+box o843 at (1571, -9) size 8x9 fill #0A1321
+box o844 at (1908, 47) size 8x9 fill #0A1321
+box o845 at (2274, 85) size 8x9 fill #0A1321
+box o846 at (2644, 84) size 8x9 fill #0A1321
+box o847 at (2620, 84) size 24x3 fill #1F54A8
+box o848 at (579, 133) size 24x3 fill #1F54A8
+box o849 at (1095, 84) size 34x2 fill #1F54A8
+box o850 at (411, 16) size 22x3 fill #0A1321
+box o851 at (388, 19) size 11x6 fill #0A1321
+box o852 at (538, 55) size 9x8 fill #5783BC
+box o853 at (810, 45) size 11x6 fill #0A1321
+box o854 at (917, 45) size 11x6 fill #0A1321
+box o855 at (1563, 43) size 11x6 fill #2B79F2 opacity 0
+box o856 at (1564, 63) size 11x6 fill #2B79F2
+box o857 at (235, 10) size 8x8 fill #E8EDF2
+box o858 at (615, 85) size 8x9 fill #0A1321
+box o859 at (890, -14) size 8x8 fill #0A1321
+box o860 at (890, -4) size 8x8 fill #0A1321
+box o861 at (946, 24) size 8x8 fill #0A1321
+box o862 at (1008, 112) size 8x9 fill #0A1321
+box o863 at (2532, 113) size 8x9 fill #0A1321
+box o864 at (604, -24) size 2x42 fill #8BB9E1
+box o865 at (1564, 45) size 11x6 fill #2B79F2
+box o866 at (2476, 113) size 7x9 fill #0A1321
+box o867 at (2841, 141) size 7x9 fill #0A1321
+box o868 at (386, 95) size 28x2 fill #1F54A8
+box o869 at (334, 31) size 2x31 fill #19427F
+box o870 at (1530, 34) size 58x1 fill #1F54A8
+box o871 at (1118, 19) size 2x30 fill #19427F
+box o872 at (664, 104) size 57x1 fill #1F54A8
+box o873 at (938, 24) size 7x8 fill #0A1321
+box o874 at (324, -15) size 54x1 fill #5783BC
+box o875 at (2544, 85) size 27x2 fill #1F54A8
+box o876 at (323, -1) size 26x2 fill #5783BC
+box o877 at (1169, 84) size 24x2 fill #1F54A8
+camera at 0.00s 0.40s linear { pan (-0, 1) }
+camera at 0.40s 0.20s linear { pan (0, 32) }
+camera at 0.60s 0.30s linear { pan (-0, 9) }
+camera at 0.90s 0.10s linear { pan (0, 17) }
+camera at 1.00s 0.20s linear { pan (-56, 11) }
+camera at 1.20s 0.20s linear { pan (-58, -0) }
+camera at 1.40s 0.20s linear { pan (-60, 14) }
+camera at 1.60s 0.40s linear { pan (-122, -0) }
+camera at 2.00s 0.10s linear { pan (-21, -0) }
+camera at 2.10s 1.10s linear { pan (-325, -5) }
+camera at 3.20s 0.10s linear { pan (-19, -4) }
+camera at 3.30s 0.10s linear { pan (-38, -15) }
+camera at 3.40s 0.20s linear { pan (-63, -8) }
+camera at 3.60s 0.50s linear { pan (-140, 0) }
+camera at 4.10s 0.30s linear { pan (-88, 26) }
+camera at 4.40s 0.10s linear { pan (-21, 2) }
+camera at 4.50s 0.10s linear { pan (-29, -0) }
+camera at 4.60s 0.20s linear { pan (-68, 53) }
+camera at 4.80s 0.10s linear { pan (-30, 2) }
+camera at 4.90s 0.20s linear { pan (-60, 19) }
+camera at 5.10s 0.20s linear { pan (-58, 3) }
+camera at 5.30s 0.10s linear { pan (-29, 11) }
+camera at 5.40s 0.10s linear { pan (-29, 3) }
+camera at 5.50s 0.20s linear { pan (-50, -1) }
+camera at 5.70s 0.30s linear { pan (-86, -17) }
+camera at 6.00s 0.20s linear { pan (-64, -3) }
+camera at 6.20s 0.10s linear { pan (-24, 0) }
+camera at 6.30s 0.30s linear { pan (-90, -4) }
+camera at 6.60s 0.10s linear { pan (-30, -27) }
+camera at 6.70s 0.10s linear { pan (-29, -43) }
+camera at 6.80s 0.10s linear { pan (-30, -23) }
+camera at 6.90s 0.10s linear { pan (-20, -2) }
+camera at 7.00s 1.10s linear { pan (-329, 0) }
+camera at 8.10s 0.10s linear { pan (-19, -0) }
+camera at 8.20s 0.40s linear { pan (-118, 0) }
+camera at 8.60s 0.10s linear { pan (-39, 0) }
+camera at 8.70s 0.20s linear { pan (-56, 0) }
+camera at 8.90s 0.10s linear { pan (-39, 0) }
+camera at 9.00s 0.90s linear { pan (-263, -2) }
+anim o37 at 2.00s linear { move to (439, -67) 0.10s then move to (440, -66) 0.20s }
+anim o39 at 0.30s linear { move to (135, 15) 0.10s then move to (135, -17) 0.20s then move to (135, -26) 0.30s }
+anim o39 at 0.95s { fade out 0.01s }
+anim o44 at 2.90s linear { move to (886, -56) 0.10s then move to (882, -64) 0.10s then move to (893, -54) 0.10s then move to (889, -51) 0.10s }
+anim o53 at 3.60s linear { move to (894, -14) 0.20s then move to (907, -14) 0.10s }
+anim o53 at 3.59s { fade in 0.01s }
+anim o53 at 3.95s { fade out 0.01s }
+anim o58 at 2.40s linear { move to (846, 57) 0.10s then move to (845, 45) 0.10s then move to (845, 56) 0.10s then move to (845, 51) 0.10s }
+anim o58 at 2.85s { fade out 0.01s }
+anim o70 at 4.10s linear { move to (1048, 37) 0.10s then move to (1056, 12) 0.10s then move to (1056, -8) 0.10s then move to (1064, -7) 0.20s }
+anim o70 at 4.09s { fade in 0.01s }
+anim o73 at 0.60s linear { move to (323, -28) 0.40s then move to (324, -28) 0.90s then move to (351, -27) 0.10s then move to (380, -17) 0.10s then move to (381, -17) 0.10s }
+anim o76 at 9.10s linear { move to (2747, 127) 0.10s then move to (2747, 127) 0.40s }
+anim o76 at 9.65s { fade out 0.01s }
+anim o77 at 9.20s linear { move to (2746, 127) 0.70s }
+anim o78 at 2.90s linear { move to (880, -15) 0.50s then move to (872, -16) 0.10s }
+anim o78 at 3.55s { fade out 0.01s }
+anim o79 at 0.00s linear { move to (217, 80) 0.40s then move to (224, 88) 0.10s then move to (224, 88) 0.50s }
+anim o79 at 1.05s { fade out 0.01s }
+anim o81 at 2.30s linear { move to (448, -15) 0.10s then move to (434, -14) 0.10s then move to (493, -14) 0.20s }
+anim o83 at 0.00s linear { move to (128, 122) 0.40s then move to (128, 94) 0.20s then move to (129, 81) 0.40s }
+anim o83 at 1.05s { fade out 0.01s }
+anim o99 at 3.60s linear { move to (842, 14) 0.30s }
+anim o99 at 3.59s { fade in 0.01s }
+anim o108 at 0.00s linear { move to (0, 65) 0.40s then move to (1, 33) 0.20s then move to (0, 24) 0.30s then move to (0, 7) 0.10s }
+anim o126 at 0.00s linear { move to (395, 16) 0.20s then move to (386, 16) 0.10s then move to (395, 15) 0.10s then move to (404, 1) 0.10s then move to (438, -17) 0.10s then move to (438, -26) 0.30s }
+anim o129 at 0.00s linear { move to (352, 15) 0.40s then move to (352, 1) 0.10s }
+anim o129 at 0.55s { fade out 0.01s }
+anim o143 at 1.20s linear { move to (251, 85) 0.10s then move to (249, 81) 0.10s then move to (272, 84) 0.20s then move to (297, 77) 0.20s then move to (312, 56) 0.20s }
+anim o143 at 1.19s { fade in 0.01s }
+anim o146 at 4.70s linear { move to (1242, -99) 0.10s then move to (1273, -99) 0.10s then move to (1250, -88) 0.20s then move to (1279, -91) 0.10s }
+anim o146 at 5.25s { fade out 0.01s }
+anim o147 at 0.00s linear { move to (0, 123) 0.40s then move to (1, 94) 0.20s then move to (0, 86) 0.30s then move to (2, 71) 0.10s }
+anim o149 at 0.00s linear { move to (65, 123) 0.40s then move to (65, 94) 0.20s then move to (65, 86) 0.30s then move to (66, 71) 0.10s then move to (56, 74) 0.20s }
+anim o161 at 3.60s linear { move to (1023, -13) 0.40s }
+anim o161 at 3.59s { fade in 0.01s }
+anim o161 at 4.05s { fade out 0.01s }
+anim o187 at 0.00s linear { move to (216, 60) 0.30s then move to (160, 60) 0.10s then move to (160, 60) 0.10s }
+anim o187 at 0.55s { fade out 0.01s }
+anim o200 at 6.70s linear { move to (2036, 116) 0.30s then move to (2037, 116) 0.30s }
+anim o200 at 7.35s { fade out 0.01s }
+anim o207 at 0.00s linear { move to (325, 84) 0.40s then move to (310, 84) 0.10s then move to (324, 85) 0.10s then move to (310, 84) 0.10s then move to (310, 84) 0.10s then move to (324, 85) 0.10s then move to (310, 84) 0.10s then move to (318, 55) 0.20s then move to (324, 56) 0.40s then move to (318, 55) 0.20s }
+anim o207 at 1.85s { fade out 0.01s }
+anim o216 at 2.20s linear { move to (750, 16) 0.20s then move to (776, 16) 0.10s then move to (763, 31) 0.10s then move to (789, 31) 0.10s }
+anim o216 at 2.19s { fade in 0.01s }
+anim o216 at 2.75s { fade out 0.01s }
+anim o222 at 3.50s linear { move to (939, 15) 0.10s then move to (947, 33) 0.10s then move to (942, 37) 0.10s then move to (925, 28) 0.10s }
+anim o222 at 3.49s { fade in 0.01s }
+anim o222 at 3.95s { fade out 0.01s }
+anim o238 at 2.10s linear { move to (563, 67) 0.10s then move to (563, 71) 0.10s then move to (553, 80) 0.10s then move to (564, 71) 0.20s then move to (559, 55) 0.10s }
+anim o238 at 2.09s { fade in 0.01s }
+anim o238 at 2.75s { fade out 0.01s }
+anim o244 at 7.30s linear { move to (2060, 71) 0.20s then move to (2040, 72) 0.10s then move to (2038, 65) 0.10s then move to (2052, 44) 0.20s }
+anim o244 at 7.29s { fade in 0.01s }
+anim o248 at 0.00s linear { move to (345, 102) 0.40s then move to (345, 73) 0.20s then move to (345, 65) 0.30s then move to (345, 50) 0.10s }
+anim o248 at 1.05s { fade out 0.01s }
+anim o298 at 2.10s linear { move to (520, -17) 0.10s then move to (520, 11) 0.20s then move to (521, 12) 0.20s }
+anim o298 at 2.09s { fade in 0.01s }
+anim o298 at 2.65s { fade out 0.01s }
+anim o329 at 7.60s linear { move to (2051, 117) 0.30s then move to (2072, 74) 0.20s }
+anim o329 at 7.59s { fade in 0.01s }
+anim o332 at 3.20s linear { move to (956, -2) 0.10s then move to (936, 11) 0.10s then move to (937, 13) 0.20s then move to (936, -13) 0.10s then move to (962, -13) 0.10s }
+anim o332 at 3.19s { fade in 0.01s }
+anim o332 at 3.85s { fade out 0.01s }
+anim o370 at 5.50s linear { move to (1733, 47) 0.90s then move to (1757, 39) 0.10s then move to (1749, 35) 0.10s }
+anim o370 at 6.65s { fade out 0.01s }
+anim o389 at 1.30s linear { move to (495, 39) 0.10s then move to (495, 40) 0.60s then move to (505, 35) 0.10s then move to (505, 35) 0.10s }
+anim o389 at 1.29s { fade in 0.01s }
+anim o389 at 2.25s { fade out 0.01s }
+anim o412 at 5.20s linear { move to (1590, -30) 0.20s then move to (1577, -14) 0.10s then move to (1575, -14) 0.20s }
+anim o412 at 5.19s { fade in 0.01s }
+anim o412 at 5.75s { fade out 0.01s }
+anim o419 at 1.30s linear { move to (409, 13) 0.80s then move to (409, 2) 0.20s then move to (438, -15) 0.10s then move to (456, -14) 0.10s }
+anim o419 at 1.29s { fade in 0.01s }
+anim o426 at 7.60s linear { move to (2316, 78) 0.20s then move to (2311, 71) 0.10s then move to (2291, 66) 0.20s then move to (2292, 66) 0.10s then move to (2278, 63) 0.10s then move to (2277, 73) 0.10s }
+anim o426 at 7.59s { fade in 0.01s }
+anim o426 at 8.45s { fade out 0.01s }
+anim o436 at 0.50s linear { move to (412, 75) 0.90s then move to (412, 69) 0.20s then move to (412, 74) 0.20s then move to (409, 71) 0.10s then move to (427, 65) 0.10s then move to (431, 70) 0.10s }
+anim o436 at 0.49s { fade in 0.01s }
+anim o436 at 2.15s { fade out 0.01s }
+anim o457 at 5.50s linear { move to (1575, 44) 0.20s then move to (1575, 42) 0.20s then move to (1570, 52) 0.10s then move to (1590, 56) 0.10s then move to (1590, 52) 0.10s }
+anim o457 at 5.49s { fade in 0.01s }
+anim o457 at 6.25s { fade out 0.01s }
+anim o536 at 0.00s linear { move to (181, 65) 0.50s then move to (188, 42) 0.10s then move to (188, 42) 0.60s then move to (188, 20) 0.10s }
+anim o536 at 1.35s { fade out 0.01s }
+anim o580 at 0.00s linear { move to (199, 65) 0.50s then move to (181, 66) 0.10s then move to (181, 66) 0.60s then move to (188, 42) 0.10s then move to (188, 42) 0.10s }
+anim o580 at 1.45s { fade out 0.01s }
+anim o581 at 0.50s linear { move to (414, 77) 0.90s then move to (408, 58) 0.20s then move to (414, 76) 0.20s then move to (413, 61) 0.10s then move to (433, 48) 0.20s }
+anim o581 at 0.49s { fade in 0.01s }
+anim o581 at 2.15s { fade out 0.01s }
+anim o598 at 0.00s linear { move to (272, 66) 1.30s then move to (254, 66) 0.10s then move to (254, 65) 0.40s }
+anim o599 at 0.00s linear { move to (217, 65) 0.50s then move to (199, 66) 0.10s then move to (199, 66) 0.60s then move to (180, 66) 0.10s then move to (181, 65) 0.30s }
+anim o620 at 0.60s linear { move to (217, 66) 0.60s then move to (198, 66) 0.10s then move to (199, 65) 0.30s }
+anim o620 at 0.59s { fade in 0.01s }
+anim o626 at 5.50s linear { move to (1724, 42) 0.20s then move to (1731, 66) 0.10s then move to (1740, 60) 0.10s }
+anim o626 at 5.49s { fade in 0.01s }
+anim o626 at 5.95s { fade out 0.01s }
+anim o638 at 6.10s linear { move to (1877, 51) 0.70s then move to (1881, 68) 0.10s then move to (1899, 72) 0.10s }
+anim o638 at 6.09s { fade in 0.01s }
+anim o638 at 7.05s { fade out 0.01s }
+anim o643 at 1.20s linear { move to (416, 76) 0.40s then move to (410, 65) 0.20s then move to (416, 63) 0.10s }
+anim o643 at 1.19s { fade in 0.01s }
+anim o643 at 1.95s { fade out 0.01s }
+anim o654 at 6.20s linear { move to (1701, -22) 0.10s then move to (1716, -3) 0.10s then move to (1696, -18) 0.20s }
+anim o654 at 6.19s { fade in 0.01s }
+anim o654 at 6.65s { fade out 0.01s }
+anim o658 at 5.70s linear { move to (1728, 40) 0.30s then move to (1733, 70) 0.50s then move to (1744, 62) 0.10s then move to (1736, 48) 0.10s }
+anim o658 at 5.69s { fade in 0.01s }
+anim o658 at 6.75s { fade out 0.01s }
+anim o665 at 6.00s linear { move to (1879, 107) 0.10s then move to (1880, 107) 0.10s then move to (1879, 107) 0.30s then move to (1871, 122) 0.10s then move to (1872, 122) 0.70s }
+anim o669 at 5.70s linear { move to (1734, 68) 0.10s then move to (1754, 49) 0.30s then move to (1746, 40) 0.20s then move to (1726, 33) 0.20s then move to (1722, 34) 0.10s }
+anim o669 at 5.69s { fade in 0.01s }
+anim o669 at 6.65s { fade out 0.01s }
+anim o670 at 5.70s linear { move to (1732, 67) 0.40s then move to (1753, 51) 0.30s }
+anim o670 at 5.69s { fade in 0.01s }
+anim o670 at 6.45s { fade out 0.01s }
+anim o671 at 5.70s linear { move to (1755, 46) 0.10s then move to (1750, 42) 0.10s then move to (1727, 40) 0.40s then move to (1720, 46) 0.20s then move to (1721, 57) 0.10s }
+anim o671 at 5.69s { fade in 0.01s }
+anim o671 at 6.65s { fade out 0.01s }
+anim o679 at 8.50s linear { move to (2625, 78) 0.10s then move to (2660, 77) 0.10s then move to (2648, 77) 0.20s then move to (2644, 77) 0.20s }
+anim o679 at 9.15s { fade out 0.01s }
+anim o682 at 2.90s linear { move to (820, 69) 0.20s then move to (810, 89) 0.10s then move to (810, 89) 0.40s }
+anim o682 at 2.89s { fade in 0.01s }
+anim o682 at 3.65s { fade out 0.01s }
+anim o692 at 4.80s linear { move to (1521, -1) 0.90s then move to (1502, -1) 0.20s then move to (1503, -1) 0.10s }
+anim o692 at 4.79s { fade in 0.01s }
+anim o692 at 6.05s { fade out 0.01s }
+anim o693 at 5.80s linear { move to (1799, 89) 0.80s then move to (1799, 69) 0.20s then move to (1791, 72) 0.10s then move to (1792, 73) 0.10s }
+anim o693 at 5.79s { fade in 0.01s }
+anim o693 at 7.05s { fade out 0.01s }
+anim o694 at 7.10s linear { move to (2169, 87) 0.80s then move to (2169, 69) 0.20s then move to (2169, 69) 0.20s }
+anim o694 at 7.09s { fade in 0.01s }
+anim o694 at 8.35s { fade out 0.01s }
+anim o717 at 6.50s linear { move to (2024, 136) 0.10s then move to (2041, 145) 0.10s then move to (2045, 143) 1.20s }
+anim o781 at 0.70s linear { move to (428, 97) 0.10s then move to (434, 93) 0.10s then move to (437, 77) 0.10s then move to (437, 67) 0.20s then move to (463, 67) 0.10s }
+anim o781 at 1.35s { fade out 0.01s }
+anim o782 at 2.30s linear { move to (777, 57) 0.20s then move to (804, 57) 0.10s then move to (833, 36) 0.40s then move to (822, 47) 0.10s then move to (832, 34) 0.10s }
+anim o782 at 2.29s { fade in 0.01s }
+anim o782 at 3.25s { fade out 0.01s }
+anim o799 at 0.00s linear { move to (354, 15) 0.40s then move to (360, 37) 0.10s then move to (359, 37) 1.10s }
+anim o799 at 1.65s { fade out 0.01s }
+anim o805 at 2.40s linear { move to (822, 47) 0.10s then move to (820, 47) 0.10s then move to (804, 33) 0.10s then move to (804, 34) 0.10s }
+anim o805 at 2.85s { fade out 0.01s }
+anim o837 at 4.10s linear { move to (1065, 3) 0.10s then move to (1095, -20) 0.10s then move to (1101, -12) 0.10s }
+anim o837 at 4.09s { fade in 0.01s }
+anim o837 at 4.45s { fade out 0.01s }
+anim o855 at 4.90s linear { move to (1563, 45) 0.80s then move to (1577, 45) 0.10s then move to (1576, 45) 0.40s then move to (1561, 43) 0.10s }
+anim o855 at 4.89s { fade in 0.01s }

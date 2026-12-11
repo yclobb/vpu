@@ -1,0 +1,15 @@
+1. Green (lime green); a cube/square block. Accept green + cube/square. Tiles 0.00-0.50.
+2. By jumping/bouncing off glowing orbs/rings in mid-air (pink, yellow, cyan, green orbs), touching one after another. Accept "jump orbs", "bouncing off circles/rings". Tiles 0.25-2.75.
+3. ~3 s (it becomes a small flying ship/UFO-like vehicle). Accept 2-4 s. Tiles 2.75 (cube at big cyan orb/portal) vs 3.00-3.75 (flying). [unsure] exact moment of transform.
+4. 54%. Accept 53-55%. Tile 0.00.
+5. ~14 s. Accept 13-15 s. Tiles 13.75 (99%), 14.00 (100%).
+6. About 3.3% per second (54% -> 100% over ~14 s). Accept 2.5-4.5 %/s. Tiles 0.00 (54%), 5.00 (70%), 10.00 (87%), 14.00 (100%).
+7. No; it keeps playing at 100% for about another 7-8 s, ending ~21.5 s. Accept "no" + 5-9 s. Tiles 14.00-21.50.
+8. Blue background with a pattern of darker/lighter blue rectangular panels (tile/grid pattern). Accept blue / blue blocks/grid. All tiles.
+9. Upward, climbing diagonally up and to the right (from low on screen to the top). Accept up / up-right. Tiles 4.25 (low), 4.50, 4.75, 5.00 (near top).
+10. First ~4-5 s; second ~9.5-10.5 s. Accept each +-1 s. Tiles 4.00-4.75 and 9.50-10.50 (also a sloped line 6.00-7.25 does not count; accept if mentioned alongside).
+11. ~13.5-14 s. Accept 12.5-15 s. Tiles 13.50/13.75 (first black blocks), 14.00+ (mostly black).
+12. c (zigzag, ~4 s) -> b (black blocks, ~13.5-14 s) -> a (X boxes/crates, ~18.25 s). Tiles 4.00, 13.75, 18.25-19.25.
+13. Zero; no deaths/restarts (single continuous run that completes). Tiles: percent rises monotonically 0.00-14.00, no reset; ends with completion 21.50.
+14. A green spiky ball (ball/gear/wheel form); it flies right into a glowing green wall/end line at the right edge, which bursts into a green flash (level complete). Accept ball/spiky ball/gear + green wall/finish line/end. Tiles 20.50-22.00. [unsure] whether the spiky form is a ball vs another mode; accept any round spiky shape.
+15. No. The camera stops (the spike and red ring stay at the same screen positions) while the character keeps moving right on its own into the green end wall. Tiles 21.00, 21.25, 21.50, 22.00 (spike fixed at x~50 px of each tile).

@@ -1,0 +1,15 @@
+1. A penguin (Tux-like), seen as "penguin" throughout. Confidence 0.9.
+2. At the far left edge of the screen (about x=0, y~143, standing on an ice ledge), moving right (subject x rises from 24 onward). Confidence 0.7.
+3. No scrolling at first (pace ~0 for 0-2 s). Scrolling starts at about 1.7 s, with the view travelling right (pan dx negative, ~120 px/s). Confidence 0.85.
+4. Left side / left third (screen x ~160 of 480; "penguin" is repeatedly seen at x~160). Confidence 0.8.
+5. Icy/snowy: ice ground, ice walls and ledges, snow mounds, with a snowy sky background (sky, clouds, snow background). Some dark stone parts. Confidence 0.8.
+6. About 6 boards: (1) penguin+snowball=big penguin (~0-4 s), (2) dpad+penguin (~6.6-9 s), (3) penguin+item=red-hat penguin (~10-12.6 s), (4) penguin+spikes->bell (~13.8-17 s), (5) crate+dpad, penguin carrying crate (~19.7-21 s), (6) jump arrow to stacked crates/signpost (~21-23 s). Confidence 0.5 (could be 5-7).
+7. A wooden crate (a crate box filled with coins, with a stack of crates; the penguin stands on crates over coins at ~13.2 s). Confidence 0.7.
+8. GUESS: it rises from about 13.9 s to a peak near the very top of the screen / above the usual height (world y ~ -62 vs ground ~174), stays high until ~15 s, and is back at ground level (y~174) at about 15.5 s. Confidence 0.35.
+9. Dark stone: dark grey (dark stone wall with coins, ~17-20 s). Confidence 0.6.
+10. D (tall ice pillar, ~10 s) -> C (coin crate, ~13 s) -> A (dark rock area, ~17-20 s) -> B (building/igloo, ~29-31 s). Confidence 0.5; D is the least certain (ice stairs also appear at 26-30 s, which would put D after A and before B).
+11. First appears at about 29.7 s (seen again at 31.2 s), in the upper left of the screen (e.g. (51,27) and (0,25)); a grey spiky ball enemy. Confidence 0.6.
+12. GUESS: 2 (checkered goal poles seen at ~27.7-28.7 s as a pair of "poles"). Confidence 0.3.
+13. An igloo: a snow/ice dome mound (seen from ~29.2 s, with level-stats text over it). Confidence 0.75.
+14. At about 29.7 s (level-end stats text over the goal poles and igloo, still visible to ~31.7 s). Confidence 0.8.
+15. The view stops scrolling at about 31.5 s (camera nearly still for the last ~5-6 s). The penguin has reached the goal poles/igloo and stays roughly in place (small jitter near world x~3256-3268, screen ~(167,107)), with the stats text displayed. Confidence 0.7.

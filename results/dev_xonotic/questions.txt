@@ -1,0 +1,15 @@
+1. From what point of view is the clip shown (first person, third person, top-down)?
+2. Is the first part of the clip set outdoors or indoors, and what natural features are visible (ground, water, plants)?
+3. In the first second, which way does the view turn: left or right?
+4. Roughly when (in seconds) does the player take a large hit that drops health by more than 10 points at once? Give the first such moment.
+5. How does the player's health number change over the first 8 seconds: rising, falling slowly, or staying constant? Give the approximate starting value.
+6. What happens to the armor number (the second number next to health) between about 8 s and 10 s?
+7. What is the lowest health value shown in the clip, and roughly when is it first reached?
+8. What does the health do from about 15 s to the end, and what is the final value?
+9. Does the player switch weapons during the clip? If so, roughly how many different weapons do you see in hand (count by look/colour)?
+10. At about what time does the player's score in the top-right scoreboard go up, and from what to what?
+11. How many players are listed on the scoreboard in the top-right corner (including the player)?
+12. Does the player die or respawn at any point in the clip?
+13. At about what time does the player move from the sunny outdoor courtyard into a dark indoor area, and later (around 20-21 s) what can be seen through the large windows?
+14. Does the countdown clock at the top centre count up or down, and roughly what does it show at the start and at the end?
+15. How does the clip end: what is the view doing in the last second, and is the player fighting at that point?

@@ -1,0 +1,6 @@
+1120 static_fades=True min_life=3: fg_iou 0.436 fg_err 35.0 words/s 1883
+1120 static_fades=False min_life=3: fg_iou 0.436 fg_err 35.0 words/s 1100
+1120 static_fades=False min_life=4: fg_iou 0.412 fg_err 37.4 words/s 915
+1113 static_fades=True min_life=3: fg_iou 0.289 fg_err 34.5 words/s 2562
+1113 static_fades=False min_life=3: fg_iou 0.289 fg_err 34.5 words/s 1492
+1113 static_fades=False min_life=4: fg_iou 0.294 fg_err 34.7 words/s 1319

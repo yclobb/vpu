@@ -1,0 +1,9 @@
+
+## Round 4 2026-12-10 13:07: champion prior = cell
+    fold hold-out mrai: mix=0.0 C=0.1 ell=0.7 decay=0.5
+    fold hold-out riptide: mix=0.0 C=0.1 ell=0.7 decay=0.0
+    fold hold-out mrai: mix=0.5 C=0.1 ell=0.7 decay=0.5
+    fold hold-out riptide: mix=0.5 C=0.03 ell=0.7 decay=0.5
+R4 camera-carried memory (cell prior): CV recall 0.503 vs 0.488: +1.6 +- 0.4 pts -> KEEP  (1494s)
+  final test on the 07-24 level: recall 0.258 / 0.458 / 0.702 at B=8/16/32; lead over greedy +0.7+-0.2 / +1.9+-0.3 / +3.6+-0.5 pts
+  constants: mix=1.0 C=0.1 ell=0.7 decay=0.5

@@ -1,0 +1,15 @@
+1. Green, a square/cube (green cube with a trail) (0.6; a magenta ship-like icon at 0 s is likely a portal, GUESS-ish).
+2. By jumping, using jump orbs/pads (cyan/yellow orbs, pink pad) and portals while the cube hops over/between the white block clusters (0.5).
+3. About 3 s (small ship-like form at 3 s, clearly flying by 4 s) (0.55).
+4. 54% at 0.00 s (0.9).
+5. About 14 s (13 s shows 97%, 14 s shows 100%) (0.9).
+6. About 3.3 percent per second (54 to 100 in ~14 s, roughly +3 per s) (0.85).
+7. No. Play continues about 8 more seconds (100% from ~14 s until the clip ends ~22 s, finishing at the end wall) (0.8).
+8. Blue background with a pattern of darker/lighter blue rectangular panels; neon-glow style, particles and light streaks (0.9).
+9. Moves forward/right through the level (the lines scroll leftward past it); the lines go up-right in a zigzag while the character stays on the left of the screen (0.55).
+10. About 4-7 s (zigzag lines at 4, 5, 6, 7 s) and about 10 s (the "W" zigzag at 10 s) (0.7).
+11. About 14 s (first solid black blocks at 14 s; they continue to the end) (0.85).
+12. Order: (c) zigzag white line corridors (~4 s), then (b) solid black blocks (~14 s), then (a) white boxes with an X (~19 s) (0.8).
+13. 0 times; the counter rises steadily with no reset to a low value (0.7).
+14. A spiky green ball/gear-like shape (ball form; UFO/ship earlier ~20 s is GUESS); it flies right into a glowing green wall/light at the right edge (the level end) (0.5).
+15. The camera stops scrolling: the black block/spike and red portal stay almost put from 21 s to 22 s. The character moves rightward across the fixed view into the green glowing end wall, and green beams converge on it at 22 s (0.6).

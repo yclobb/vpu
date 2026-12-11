@@ -1,0 +1,94 @@
+Text timeline of a video, one line per second (seconds from the start).
+'view' = which way the camera travels through the scene and how fast; 'new' = things seen for the first time that second.
+Pace lines give scroll speed per stretch.
+pace 0-1s: unclear (dark, blank or no matchable detail)
+pace 1-3s: medium (~126 px/s)
+pace 3-14s: slow (~50 px/s)
+pace 14-18s: fast (~213 px/s)
+pace 18-21s: unclear (dark, blank or no matchable detail)
+pace 20-22s: unclear (dark, blank or no matchable detail)
+pace 22-28s: medium (~210 px/s)
+pace 28-30s: medium (~210 px/s)
+pace 30-36s: fast (~405 px/s)
+pace 36-38s: camera nearly still (~2 px/s)
+pace 38-42s: fast (~373 px/s)
+pace 41-50s: medium (~483 px/s)
+pace 50-54s: medium (~323 px/s)
+pace 54-62s: medium (~483 px/s)
+pace 62-68s: medium (~211 px/s)
+pace 68-72s: medium (~120 px/s)
+pace 72-76s: camera nearly still (~1 px/s)
+0s: view still | new: text 0.00%
+1s: view still | new: white geometry-dash cube icon (tilted) above red floor, dark; red floor edge, dark red wall (partial)
+2s: view still | new: white cube tilted in air, red spikes below and above, red fl
+3s: view still | new: red floor with left-pointing arrow spikes and dots; dark red saw outline, red downward spikes, red blocks with d
+4s: view still | new: red downward spikes on red block, red vertical streaks, upwa
+5s: view still
+6s: view still
+7s: view still | new: large white cube icon tilted, red upward spike; red upward spike on red floor (partial)
+8s: view still | new: white cube, orange/yellow circle orb, red block with downwar; dark red floor (partial), teal faint lines
+9s: view still | new: white cube at right on red floor, red downward spikes on cei
+10s: view still | new: red block with dot and downward spike, saw outline; white cube at left, red floor, dark red wall
+11s: view still | new: grey T-shaped glyph (partial)
+12s: view still | new: large white cross shape tilted
+13s: view still
+14s: view still | new: white cube outline (partial), purple/yellow circle partial, ; dark scene with faint small gear outline (partial)
+15s: view still | new: yellow-green orb, dark grey, purple shape partial; dark grey scaffold blocks, white pad
+16s: view right (slow) | new: white spiky ship icon, large; purple portal, yellow-green portal, dark red patch, spikes
+17s: view still | new: white cube tilted top left, dark grey wall with faint text; dark grey stepped blocks outline
+18s: view still | new: small white cube icon (partial), dark; dark grey faint shapes
+19s: view still
+20.5s: view still | new: text 17.60%
+21.5s: view still | new: faint dark blue patch (partial); grey floor with grey upward spikes, faint vertical streaks
+22.5s: view right (medium) | new: grey floor with grey upward spike (partial); large white cube tilted, grey block
+23.5s: view right (medium) | new: grey floor with vertical streaks, dark saw outline (partial); dark grey slab (partial)
+24.5s: view right (medium) | new: grey ceiling with row of downward spikes, saw outline (parti
+25.5s: view still | new: dark, faint dots; grey floor, faint white line-art outline above (partial)
+26.5s: view still
+27.5s: view right (slow) | new: grey floor with small white cube (partial), faint streaks; large grey left-pointing spikes
+28.5s: view still | new: white zigzag line (partial); faint grey diagonal lines (partial)
+29.5s: view still | new: faint dark green/grey floor and spikes (partial); faint grey shape (partial)
+30.5s: view still | new: white zigzag band, red upward and downward spikes, red platf; red glow, red outlined box (partial)
+31.5s: view still | new: dark red faint diagonal (partial); red diagonal outlines, white shape at top (partial)
+32.5s: view still | new: white upward chevron, red block top (partial); dark red platform with dots (partial)
+33.5s: view right (slow) | new: white diagonal band, small white cube (partial), red platfor
+34.5s: view still | new: red box outline with downward spike, red spiky platform
+35.5s: view still | new: white spiky ship icon, large yellow, green and blue transluc
+36.5s: view still | new: dark red faint spikes, grey cube (partial) top right
+37.5s: view still | new: red downward and upward spikes, magenta circle orb, red skul
+38.5s: view still | new: red skull outline (large, partial); red outlined monster mouth/teeth shape (partial)
+39.5s: view up (slow) | new: red spiky platforms, red downward spike, white spiky ship ic; dark red block edge (partial)
+41s: view right (medium) | new: white cube icon with heart, dark red background, circles (pa; text 48.29%
+42s: view right (fast) | new: red background, white spike, light blue circle (partial)
+43s: view right (fast) | new: white zigzag wave with sawtooth edge, red/pink glow; text 52.45%, red blocks, black spikes
+44s: view right (fast) | new: white wave, yellow/orange gear-like object, ring; grey diagonal wave line, black background
+45s: view right (fast) | new: white wave, blue and pink orbs, red background; text 57.50%, red block (partial)
+46s: view right (fast) | new: pink orb with skull, orange and pink circles, black spiky ba
+47s: view right (fast) | new: skull emblem, red neon spikes, pink glow, arrows; black thorny vines, red/pink background
+48s: view right (fast) | new: white arrow/wave, red pentagram, black skulls, green glow
+49s: view right (fast) | new: white wave V with arrow, green circle, thin line; dark red background, red glow dots, dark spike
+50s: view up-right (fast) | new: white pixel dog/ship icon, black background
+51s: view right (medium) | new: white skeleton figure on red lines
+52s: view right (medium) | new: white robot/skeleton figure, red background (partial); orange-brown blurred background, circles
+53s: view right (slow) | new: pink/purple background, white ship icon; text 72.86%, dark purple (partial)
+54s: view up-right (fast) | new: white diagonal wave with arrow, red neon spikes; yellow/orange orb, red neon pattern, dark spikes
+55s: view down-right (medium) | new: white wave V, red neon blocks and spikes, gears; orange background, black spiky objects, gear
+56s: view right (fast) | new: white arrow, orange orbs, black star, red spikes; white arrow, orange orb, red neon background, thorns
+57s: view right (fast) | new: white wave, cyan/green orb with icon, red gear; dark thorny background, cyan orb partial, red gear
+58s: view down-right (fast) | new: red neon triangles, orange glow, eye symbol; black spikes, dark background, white line at top
+59s: view right (fast) | new: white zigzag wave, red neon blocks, arrows; white wave, black thorns (partial)
+60s: view right (fast) | new: white wave peak, red background; red neon spikes, black thorn gears
+61.5s: view still | new: red spikes pattern, red blocks; red and dark red blocks, black thorns, red spikes; text 90.20%, dark
+62.5s: view down (slow) | new: white cube icon on red platform, red spikes; red spikes hanging, white cube partial, red spikes below
+63.5s: view down-right (slow) | new: white cube icon rotated, dark red background, red spike
+64.5s: view still | new: text 93.60%, dark red neon spikes; white cube on red floor, red spike above
+65.5s: view still | new: white cube rotating, red spikes, dark swirl
+66.5s: view up (fast) | new: black background, white cube partial (bottom)
+67.5s: view up (fast) | new: large white cube icon with triangle; cyan orb, dark
+68.5s: view down (slow)
+69.5s: view up (fast) | new: pink glow, dark grey background (partial); grey background, red outline lines
+70.5s: view still | new: text 98.93%, thin lines; white-to-black vertical gradient edge
+71.5s: view still | new: grey background, white diagonal bar, outlined text-like red ; grey circle outline, white gradient edge, grid
+72.5s: view still | new: grey shape, white edge; grey diagonal band, white stripe
+73.5s: view still | new: grey circle, white diagonal bars, grid; grey semicircle, white dashes
+74.5s: view up (medium) | new: white circle, grey line at top; two white thin horizontal lines, white circle partial

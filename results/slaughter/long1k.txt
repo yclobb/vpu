@@ -1,0 +1,94 @@
+Text timeline of a video, one line per second (seconds from the start).
+'view' = which way the camera travels through the scene and how fast; 'new' = things seen for the first time that second.
+Pace lines give scroll speed per stretch.
+pace 0-1s: unclear (dark, blank or no matchable detail)
+pace 1-3s: medium (~126 px/s)
+pace 3-14s: slow (~50 px/s)
+pace 14-18s: fast (~213 px/s)
+pace 18-21s: unclear (dark, blank or no matchable detail)
+pace 20-22s: unclear (dark, blank or no matchable detail)
+pace 22-28s: medium (~210 px/s)
+pace 28-30s: medium (~210 px/s)
+pace 30-36s: fast (~405 px/s)
+pace 36-38s: camera nearly still (~2 px/s)
+pace 38-42s: fast (~373 px/s)
+pace 41-50s: medium (~483 px/s)
+pace 50-54s: medium (~323 px/s)
+pace 54-62s: medium (~483 px/s)
+pace 62-68s: medium (~211 px/s)
+pace 68-72s: medium (~120 px/s)
+pace 72-76s: camera nearly still (~1 px/s)
+0s: view still | new: text 0.00%
+1s: view still | new: white geometry-dash 
+2s: view still | new: white cube tilted in
+3s: view still | new: red floor with left-pointing a
+4s: view still | new: red downward spikes 
+5s: view still
+6s: view still
+7s: view still | new: large white cube icon tilt
+8s: view still | new: white cube, orange/y
+9s: view still | new: white cube at right 
+10s: view still | new: red block with dot and downwar
+11s: view still | new: grey T-shaped glyph (partial)
+12s: view still | new: large white cross shape tilted
+13s: view still
+14s: view still | new: white cube outline (
+15s: view still | new: yellow-green orb, dark grey, 
+16s: view right (slow) | new: white sp
+17s: view still | new: white cube tilted 
+18s: view still | new: small white cube 
+19s: view still
+20.5s: view still | new: text 17.60%
+21.5s: view still | new: faint dark 
+22.5s: view right (medium) | new: gre
+23.5s: view right (medium) | new: 
+24.5s: view right (medium) | new: 
+25.5s: view still | new: dark, faint dots
+26.5s: view still
+27.5s: view right (slow) | new: grey floor with s
+28.5s: view still | new: white zigzag line (partial)
+29.5s: view still | new: faint dark green/grey floor 
+30.5s: view still | new: white zigzag band, r
+31.5s: view still | new: dark red fain
+32.5s: view still | new: white upward chevron, red
+33.5s: view right (slow) | new: white diagonal band,
+34.5s: view still | new: red box outline
+35.5s: view still | new: white spiky ship ico
+36.5s: view still | new: dark red fai
+37.5s: view still | new: red downward and upw
+38.5s: view still | new: red skull outl
+39.5s: view up (slow) | new: red spiky platforms,
+41s: view right (medium) | new: white cube icon with
+42s: view right (fast) | new: red background, 
+43s: view right (fast) | new: white zigza
+44s: view right (fast) | new: white wa
+45s: view right (fast) | new: white 
+46s: view right (fast) | new: pink orb with skull,
+47s: view right (fast) | new: skull em
+48s: view right (fast) | new: white arrow/wave,
+49s: view right (fast) | new: white wa
+50s: view up-right (fast) | new: whi
+51s: view right (medium) | new: white skeleton
+52s: view right (medium) | new: white robot/s
+53s: view right (slow) | new: pink/purple backgro
+54s: view up-right (fast) | new: white d
+55s: view down-right (medium) | new: white w
+56s: view right (fast) | new: white ar
+57s: view right (fast) | new: white 
+58s: view down-right (fast) | new: red
+59s: view right (fast) | new: white zigzag wave, red
+60s: view right (fast) | new: white wave 
+61.5s: view still | new: red spikes
+62.5s: view down (slow) | new: whi
+63.5s: view down-right (slow) | new: white cube icon
+64.5s: view still | new: text 93.60%, 
+65.5s: view still | new: white cube rotating, re
+66.5s: view up (fast) | new: black background, white c
+67.5s: view up (fast) | new: large white cub
+68.5s: view down (slow)
+69.5s: view up (fast) | new: pink glow, dark grey 
+70.5s: view still | new: text 98.93%, thin lines
+71.5s: view still | new: grey background, whi
+72.5s: view still | new: grey shape, white edge
+73.5s: view still | new: grey circle, white
+74.5s: view up (medium) | new: white circ

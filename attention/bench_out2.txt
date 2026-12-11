@@ -1,0 +1,27 @@
+tuned KR-UCT (sharing + head start): C=0.03 ell=0.5 decay=0.5 gamma=0.7 lam=1.0  (12s)
+tuned KR-UCT, sharing off: C=0.03 ell=1.0 decay=0.5 gamma=0.7 lam=1.0  (14s)
+tuned Plain UCT (no sharing, no head start): C=0.0 ell=1.0 decay=0.0 gamma=0.7 lam=1.0  (15s)
+tuned KR-UCT + depth pressure: C=0.1 ell=0.5 decay=0.5 gamma=0.25 lam=1.0  (17s)
+tuned KR-UCT + z salience: C=0.03 ell=0.5 decay=0.5 gamma=0.7 lam=0.03  (20s)
+
+Test: 30 fresh seeds, recall per frame (mean +- SE)
+searcher                                               B=8            B=16            B=32
+KR-UCT (sharing + head start)               0.274 +- 0.008  0.485 +- 0.010  0.742 +- 0.008
+KR-UCT, sharing off                         0.261 +- 0.007  0.454 +- 0.009  0.682 +- 0.009
+Plain UCT (no sharing, no head start)       0.259 +- 0.006  0.447 +- 0.009  0.666 +- 0.010
+KR-UCT + depth pressure                     0.270 +- 0.008  0.488 +- 0.010  0.745 +- 0.008
+KR-UCT + z salience                         0.273 +- 0.008  0.487 +- 0.010  0.742 +- 0.009
+KR-UCT, plan depth 3 (MCTS lookahead)       0.273 +- 0.008  0.491 +- 0.010  0.745 +- 0.008
+Greedy (region hint)                        0.253 +- 0.006  0.445 +- 0.009  0.664 +- 0.009
+Random                                      0.058 +- 0.003  0.106 +- 0.004  0.224 +- 0.005
+
+Paired difference vs KR-UCT on the same seeds (points of recall, mean +- SE):
+KR-UCT, sharing off                            -1.3 +- 0.5     -3.2 +- 0.6     -6.0 +- 0.5
+Plain UCT (no sharing, no head start)          -1.5 +- 0.6     -3.9 +- 0.6     -7.6 +- 0.6
+KR-UCT + depth pressure                        -0.4 +- 0.2     +0.3 +- 0.2     +0.3 +- 0.2
+KR-UCT + z salience                            -0.1 +- 0.3     +0.1 +- 0.2     -0.1 +- 0.2
+KR-UCT, plan depth 3 (MCTS lookahead)          -0.1 +- 0.4     +0.6 +- 0.2     +0.2 +- 0.3
+Greedy (region hint)                           -2.1 +- 0.6     -4.0 +- 0.7     -7.8 +- 0.5
+Random                                        -21.6 +- 0.8    -38.0 +- 1.1    -51.8 +- 1.0
+
+(60s)

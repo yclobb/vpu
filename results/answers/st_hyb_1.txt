@@ -1,0 +1,15 @@
+1. A penguin (Tux-style), black/white. Conf 0.9.
+2. Far left of the screen, on the ground; moves slightly down/left then right (starts running right). Conf 0.6.
+3. Camera still for ~0-2 s, then starts scrolling to the right at about 2 s. Conf 0.75.
+4. Right of centre / roughly centre-right (about 2/3 across, x~185 of ~280 tile), kept steady. Conf 0.55.
+5. Ground: light-blue ice/crystal-patterned with snow on top. Background: snowy white mountains, blue sky, clouds. Conf 0.95.
+6. About 6 picture boards (penguin+ball, cross+penguin, penguin+red hat, penguin-arrow-bell, penguin-cross-penguin w/ crate, jump-arc to crate stack). Conf 0.65.
+7. A big wooden crate/box filled with gold coins. Conf 0.8.
+8. Goes up to the very top edge of the screen at ~14.4 s; back at ground level about 15.4-16 s (~1-2 s later). Conf 0.6.
+9. Dark blue-grey / teal-slate cobblestone rock. Conf 0.85.
+10. C, A, D, B (coin crate, dark rock, ice pillar with steps, then the building/igloo). Conf 0.8.
+11. First appears ~25 s (maybe ~23 s as a brown one earlier), in the upper right part of the screen; grey one stays upper area. Conf 0.55.
+12. Two (checkered/striped poles). Conf 0.75.
+13. An igloo: dome of ice/snow bricks in light blue with a small arched door. Conf 0.9.
+14. About 29-30 s (visible through ~31 s). Conf 0.8.
+15. View stops scrolling at ~32 s; the penguin runs right toward the igloo and goes in (apparently enters it/ level ends), the screen goes black at the end (36.85 s tile black). Conf 0.5 (GUESS on the exact ending).

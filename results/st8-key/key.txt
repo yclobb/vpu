@@ -1,0 +1,18 @@
+KEY (answer | accept | proving tiles)
+Timeline: 0 title | 2-4 map | 5-6 intro card | L1 7-98, stats 99-105 | 106-107 map, 108 card | L2 109-180, stats 181-187 | 188-190 map (iris wipe), 191 card | L3 192-302 (death 227-230, restart 231), stats 303-309 | 310-311 map (iris), 312 card | L4 313-458, stats 459-465 | 466-475 map (end).
+
+1. Title/main menu (game logo over a snowy ice scene), then the overworld map (snowy island with paths). | title + map | 0, 2-4
+2. 4 levels. | exactly 4 | stats panels 99, 181, 303, 459
+3. An igloo (with a results panel showing up). ~97-99 s. | igloo; 85-115 s | 95-99
+4. The overworld map, then a black level-intro card (level name + small info). | both needed (map + black title card) | 106-108, 188-191, 310-312
+5. ~109-110 s. | 95-125 s | 108 card, 109 fade-in, 110
+6. L1: pale, washed-out light sky with large snowy mountains; L2: saturated deep-blue sky with an ice-block skyline/castle silhouettes. | pale/whitish vs deep/saturated blue (any clear contrast of that kind) | 10-90 vs 110-180
+7. Once, ~227 s: falls into a pit, screen fades and goes black. | 1 death; 212-242 s | 226-230
+8. The start of the same (third) level. | start of same level / beginning of level 3 | 192 vs 231 (same opening layout)
+9. A penguin; it gets a red helmet/hat after a power-up (a sign shows penguin + flower = red penguin). | penguin + red hat/helmet; time 25-50 s [unsure: exact moment of change ~33-40 s] | 30-31 plain, 40 red
+10. End of level 1 (~82-98 s) and end of level 3 (~290-302 s). | both; each +-15 s | 82-99, 291-302
+11. Any two of: ~64 s, ~85 s, ~363 s, ~387 s, ~410-412 s. | each within +-15 s of one of these | 64-65, 85, 363-364, 387, 410-412
+12. A ladder, ~403-422 s. | ladder; 390-425 s | 403-422
+13. Platforms that move up and down along vertical poles (lift/elevator); the view moves vertically (up, then back down). | moving pole platforms + vertical scrolling | 424-444
+14. It moves into an enclosed, cave/indoor-like ice area with dark rock pillars and only a thin strip of sky at the top. | enclosed/cave/indoor + pillars | 445-458
+15. After the fourth level's results at the igloo, back on the overworld map (map view shifts/pans across the island); no new level is started. | ends on world map | 466-475 [unsure: whether the map pans or the player marker moves]

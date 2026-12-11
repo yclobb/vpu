@@ -1,0 +1,15 @@
+1. Green; a cube (obj 2 "green cube player icon", subject s0 about square). Conf 0.75.
+2. Not stated directly. Cyan/green orbs, yellow pads and portals appear along the route, so probably jumping/using orbs. GUESS, conf 0.3.
+3. Ship form first seen ~4.0-5.0 s ("orange orb with green ship player" @4.0 s, "green ship player" @5.0 s); a ship portal is also at 0 s. ~4 s, conf 0.4. (Ufo/wave forms follow at ~7.5-9.5 s.)
+4. About 54% (orange '54%' text at 0.0 s). Conf 0.85.
+5. About 15.5 s (text '100.00% 31.929' at 15.5 s; orange '100%' at 16.5 s). Conf 0.7.
+6. About 3% per second (54% at 0 s to 100% at ~15.5 s = ~46 pts / 15.5 s; checks: 57% @1 s, 80% @8 s, 92% @11.5 s). Conf 0.7.
+7. No. The counter still reads 100% through 21.5 s, with debug text '100.00%' at 16-20.5 s, so play goes on at least ~6 s more (to ~22 s, clip end). Conf 0.7.
+8. Blue background throughout (dark blue/black at times, e.g. 18-20 s), with white outlined blocks. Conf 0.8.
+9. The file has no zigzag lines. The view pans negative x every second, meaning the view travels right, so the character moves left to right. GUESS (partly supported), conf 0.5.
+10. Not clearly supported. Candidates are thin white line/wave-player stretches at ~6.5-9.5 s (wave arrow player at 7.5-8.5 s), and maybe a later one (~13.5-14.5 s or ~18.5-19 s 'white truss ground'). GUESS: ~4-5 s and ~7.5-9 s; conf 0.15.
+11. Solid black blocks appear from ~14 s ("large white outlined black block" @14.0 s, black blocks with spikes @14.5 s, black count rises 14-22 s). Black sawblades appear earlier (~2 s, ~9 s), but blocks are ~14 s. Conf 0.6.
+12. X boxes are not in the file. Black blocks first appear ~14 s. Zigzag corridors are not described either (GUESS ~4-9 s). Best guess: (c) zigzag, then (a) X boxes, then (b) black blocks. Conf 0.2.
+13. The file shows no visible death. Progress rises continuously 54% to 100%, and no restart is described. Attempt text ('Attempt 1') stays the same. GUESS 0, conf 0.5. (Counter readings like 52.40% @8.5 s are probably best-run overlay text, not a restart.)
+14. Final seconds: a green spiky gear/ball form with a green trail (@20.5-21 s), after ufo/ship forms at ~15.5-16 s. It flies into a green glowing vertical edge with particles (end wall/level exit, world x ~8609) at ~21-21.5 s. Conf 0.5.
+15. No. Camera pan is ~(-2,-2) px at 21-22 s, essentially stopped, after ~-592 px/s at 20-21 s. So the view stops scrolling while the character reaches the glowing edge; the character's own movement is not described. Conf 0.6.

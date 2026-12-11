@@ -1,0 +1,15 @@
+1. 0.00% (timeline line 0s: text 0.00%). Confidence 0.95.
+2. Cube mode (white tilted cube icon in air); dominant colour red (red floor, spikes, dark red wall). Confidence 0.85.
+3. Not shown at 10 s; last HUD reading is 0.00% at 0 s, next is 17.60% at 20.5 s. GUESS: about 0-10% (likely single digits). Confidence 0.2.
+4. A large white cross shape (tilted, rotating), listed at 12 s. Confidence 0.5 (GUESS that it is a cross; no finer identification in timeline).
+5. Grey/monochrome (grey floor, grey spikes, dark grey blocks, white cube). Confidence 0.9.
+6. Timeline shows no readable text at 28.5 s (only a white zigzag line and faint grey diagonal lines). GUESS: cannot determine; possibly "GET READY" or similar. Confidence 0.1.
+7. Wave mode (white zigzag band with red spikes). Confidence 0.75.
+8. A red skull outline with a red outlined monster mouth/teeth shape: a big demon/monster face (skull-like head with teeth), glowing red. Confidence 0.65.
+9. Cube mode (white cube icon with heart). Confidence 0.7.
+10. GUESS: 2 (wave at about 43-45 s, then non-wave about 46-47 s, then wave again at about 48-49 s; 50 s shows a ship/dog icon). Confidence 0.35.
+11. GUESS order: (d) GET READY, (c) ball mode, (b) grayscale section (starts about 21.5-22.5 s), (a) red horned skull (about 37.5-38.5 s). Only (b) and (a) are supported by the timeline; (d) and (c) are not visible in it, placed early by guess. Confidence 0.3.
+12. Not shown exactly at 60 s. Readings: 57.50% at 45 s, 72.86% at 53 s, 90.20% at 61.5 s; interpolated GUESS about 88%. Confidence 0.4.
+13. Cube mode (white cube icon rotated on red platform at 63.5 s, cube on red floor at 64.5 s). Confidence 0.8.
+14. GUESS about 72 s (98.93% at 70.5 s, no later reading). Confidence 0.4.
+15. Not in the timeline (no results screen text, no attempts/jumps/time values). GUESS: unknown. Confidence 0.0.
