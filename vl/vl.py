@@ -431,7 +431,7 @@ class Parser:
                 if (len(pts) - 1) % 3 != 0 or len(pts) < 4:
                     raise VLError("bezier needs 4 points, then 3 more per segment", ln)
                 args = ["along", pts]
-            elif mode in ("to", "from"):
+            elif mode in ("to", "from", "by"):          # by = relative and ADDITIVE, so 'with' composes axes (x run + y hop)
                 args = [mode, self.point()]
             else:
                 raise VLError(f"move {mode}?", ln)
@@ -549,7 +549,8 @@ def ease_fn(scene, name):
     if not np.all(np.isfinite(ys)):
         raise VLError(f"ease {name}: f is infinite on [{A}, {B}]")
     fA, fB = ys[0], ys[-1]
-    if abs(fB - fA) > 1e-12:
+    swing = np.max(np.abs(ys - fA)) or 1.0
+    if abs(fB - fA) > 1e-3 * swing:                     # a net change; a near-zero end (e.g. |sin| to ~3pi) is out-and-back
         return lambda t: (f(A + (B - A) * t) - fA) / (fB - fA)
     m = np.max(np.abs(ys - fA)) or 1.0                   # out-and-back
     return lambda t: (f(A + (B - A) * t) - fA) / m
@@ -615,6 +616,10 @@ def _apply(cur, step, e):
             by = (1 - u) ** 3 * p0[1] + 3 * (1 - u) ** 2 * u * p1[1] + 3 * (1 - u) * u * u * p2[1] + u ** 3 * p3[1]
             if e > 0:
                 cur["x"], cur["y"] = bx, by
+            return
+        if step.args[0] == "by":                       # additive: progress since last frame of this step only
+            dx, dy = step.args[1]; prev = cur.setdefault("_by_done", {}).get(id(step), 0.0)
+            cur["x"] += dx * (e - prev); cur["y"] += dy * (e - prev); cur["_by_done"][id(step)] = e
             return
         tgt = step.args[1]
         if isinstance(tgt, str):

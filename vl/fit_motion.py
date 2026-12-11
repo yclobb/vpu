@@ -70,3 +70,49 @@ if __name__ == "__main__":
     print(f"anim size {len(old)} -> {len(block)} chars ({len(block) / len(old):.0%});  error mean {np.mean(errs):.1f} px, max {np.max(errs):.1f} px")
     print(block[:600])
     np.save(sys.argv[1] + ".track.npy", tr)
+
+
+# ---- hops (Lucas 12-11: "x linear, y like |sin x|"): x and y as separate, ADDITIVE moves (VL 'move by ... with ...')
+def _hop_fit(seg):
+    """x(t), base y(t) linear; arcs = -h*|sin(k*pi*f)|. Best k in 1..8 by least squares. Returns (err, k, dx, dy, h)."""
+    t = seg[:, 0]; f = (t - t[0]) / max(t[-1] - t[0], 1e-6)
+    ex = seg[:, 1] - (seg[0, 1] + (seg[-1, 1] - seg[0, 1]) * f)
+    best = None
+    for k in range(1, 9):
+        if (t[-1] - t[0]) / k < 0.3: break                             # an arc shorter than 0.3 s is noise, not a hop
+        s = np.abs(np.sin(k * np.pi * f)); base = seg[0, 2] + (seg[-1, 2] - seg[0, 2]) * f
+        h = float(np.dot(base - seg[:, 2], s) / max(np.dot(s, s), 1e-9))
+        if h < 8: continue                                              # not a real hop
+        ey = seg[:, 2] - (base - h * s); err = float(np.max(np.hypot(ex, ey)))
+        if best is None or err < best[0]: best = (err, k, seg[-1, 1] - seg[0, 1], seg[-1, 2] - seg[0, 2], h)
+    return best
+
+def fit_mixed(track, eps=8.0, min_dur=0.6):
+    """Greedy: from each point take the LONGEST window that a hop run fits within eps; else bezier up to the next hop."""
+    out, i, n, pending = [], 0, len(track), None
+    while i < n - 1:
+        best_j, best = None, None
+        for j in range(n - 1, i + 3, -1):
+            if track[j, 0] - track[i, 0] < min_dur: break
+            r = _hop_fit(track[i:j + 1])
+            if r and r[0] <= eps: best_j, best = j, r; break
+        if best is None:
+            pending = i if pending is None else pending; i += 1; continue
+        if pending is not None and i - pending >= 1:
+            out += [("bez",) + s for s in fit(track[pending:i + 1], eps)]
+        out.append(("hop", track[i, 0], track[best_j, 0]) + best[1:]); pending = None; i = best_j
+    if pending is not None: out += [("bez",) + s for s in fit(track[pending:], eps)]
+    return out
+
+def mixed_to_vl(name, parts):
+    eases = sorted({p[3] for p in parts if p[0] == "hop"})
+    head = [f"ease hop{k} = abs(sin(x)) from 0 to {k * np.pi:.5f}" for k in eases]
+    steps = []
+    for p in parts:
+        if p[0] == "hop":
+            _, t0, t1, k, dx, dy, h = p; d = t1 - t0
+            steps.append(f"move by ({dx:.0f}, {dy:.0f}) {d:.2f}s linear with move by (0, {-h:.0f}) {d:.2f}s hop{k}")
+        else:
+            _, t0, t1, P, e = p; pts = " ".join(f"({q[0]:.0f}, {q[1]:.0f})" for q in P)
+            steps.append(f"move along bezier {pts} {t1 - t0:.2f}s {e}")
+    return "\n".join(head), f"anim {name} at {parts[0][1]:.2f}s {{\n  " + "\n  then ".join(steps) + "\n}"
