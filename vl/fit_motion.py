@@ -20,7 +20,9 @@ def fit_bezier(pts):
     A1 = 3 * (1 - u) ** 2 * u; A2 = 3 * (1 - u) * u * u
     R = pts - ((1 - u) ** 3)[:, None] * P0 - (u ** 3)[:, None] * P3
     M = np.c_[A1, A2]; sol, *_ = np.linalg.lstsq(M, R, rcond=None)
-    P = np.array([P0, sol[0], sol[1], P3]); err = np.hypot(*(bez(P, u) - pts).T)
+    lo, hi = pts.min(0), pts.max(0); pad = 0.25 * (hi - lo) + 2
+    P = np.array([P0, np.clip(sol[0], lo - pad, hi + pad), np.clip(sol[1], lo - pad, hi + pad), P3])
+    err = np.hypot(*(bez(P, u) - pts).T)   # (inner control points clipped: no fly-away loops)
     return P, u, err
 
 def fit(track, eps=6.0, min_pts=4):
@@ -106,9 +108,13 @@ def fit_mixed(track, eps=8.0, min_dur=0.6):
 
 def mixed_to_vl(name, parts):
     eases = sorted({p[3] for p in parts if p[0] == "hop"})
+    parts = [p for k, p in enumerate(parts) if not (p[0] == "tp" and k == 0)] or parts
     head = [f"ease hop{k} = abs(sin(x)) from 0 to {k * np.pi:.5f}" for k in eases]
     steps = []
     for p in parts:
+        if p[0] == "tp":
+            gap = max(p[2] - p[1], 0.02)       # stay put for the gap, then appear at the new place (no drawn curve)
+            steps.append(f"wait {gap - 0.01:.2f}s then move to ({p[3]:.0f}, {p[4]:.0f}) 0.01s linear"); continue
         if p[0] == "hop":
             _, t0, t1, k, dx, dy, h = p; d = t1 - t0
             steps.append(f"move by ({dx:.0f}, {dy:.0f}) {d:.2f}s linear with move by (0, {-h:.0f}) {d:.2f}s hop{k}")
@@ -116,3 +122,17 @@ def mixed_to_vl(name, parts):
             _, t0, t1, P, e = p; pts = " ".join(f"({q[0]:.0f}, {q[1]:.0f})" for q in P)
             steps.append(f"move along bezier {pts} {t1 - t0:.2f}s {e}")
     return "\n".join(head), f"anim {name} at {parts[0][1]:.2f}s {{\n  " + "\n  then ".join(steps) + "\n}"
+
+
+def fit_pieces(track, eps=8.0, leap=60.0):
+    """Cut the track where it LEAPS (> leap px between samples = the tracker switched objects / the thing vanished):
+    never draw a curve between two different things. Each piece is fitted on its own; joins are instant teleports."""
+    jumps = np.where(np.hypot(*np.diff(track[:, 1:], axis=0).T) > leap)[0]
+    cuts = [0] + list(jumps + 1) + [len(track)]
+    parts = []
+    for a, b in zip(cuts, cuts[1:]):
+        piece = track[a:b]
+        if len(piece) < 2: parts.append(("tp", piece[0, 0], piece[0, 0], piece[0, 1], piece[0, 2])); continue
+        if parts: parts.append(("tp", track[a - 1, 0], piece[0, 0], piece[0, 1], piece[0, 2]))   # spans the real time gap
+        parts += fit_mixed(piece, eps)
+    return parts, len(jumps)

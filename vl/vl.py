@@ -454,6 +454,7 @@ class Parser:
         else:
             raise VLError(f"unknown action {act!r}", ln)
         st = Step(act, args)
+        if act == "wait": st.duration = args[0]          # 'wait 0.09s' lasts 0.09 s (it used to default to 0.5 s)
         while self.peek()[1] not in ("then", "with", "}"):
             k, v, l2 = self.peek()
             if k == "time":
