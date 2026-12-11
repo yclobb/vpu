@@ -1,0 +1,15 @@
+1. Start: SuperTux icy world map (Tux on map, snowy islands, sea) at 0-2s; then a level intro/title card (level name) before gameplay. conf 0.4 (GUESS on second screen)
+2. 4 levels finished (consistent with "fourth level" and ~473s ending on world map). conf 0.5 (GUESS)
+3. A goal: igloo/end-of-level goal on a raised ice hill, around 100-125s. conf 0.35 (GUESS; frame at 128s shows an igloo atop a ledge)
+4. A level results/stats screen (coins, badguys, secrets) and the world map. conf 0.6
+5. About 125-135s (frame at 128s looks like early level 2 or end of level 1). conf 0.25 (GUESS)
+6. Both are icy/snowy with blue sky and ice-block terrain with distant snowy hills; level 2 appears similar, perhaps slightly lighter/paler or with different backdrop. conf 0.3 (GUESS)
+7. One death, roughly around 280-300s (GUESS). conf 0.2
+8. Restarts from the last checkpoint if reached, otherwise the level start. conf 0.4 (GUESS)
+9. A penguin (Tux). Early in level 1 it gets bigger (picks up an egg powerup, grows from small to big Tux). conf 0.55
+10. Roughly the end of level 1 (~100s) and the end of level 3 (~330-345s). conf 0.2 (GUESS)
+11. Sign tutorial pop-ups at about 24s and about 363s ("tutorial" new at 363s). conf 0.45
+12. Climbs an ice tower/pillar or wall of ice blocks around 350-390s (frame at 355s shows Tux on a tall ice tower). conf 0.3 (GUESS)
+13. Rides a moving/lift platform or sled; view moves right (maybe up-right at 387s). conf 0.2 (GUESS)
+14. Turns dark: underground/black cave setting (timeline shows "black" new at 426s). conf 0.35 (GUESS)
+15. Ends back on the world map (473s frame) with the player's marker on the cleared path, after the last level finishes. conf 0.55

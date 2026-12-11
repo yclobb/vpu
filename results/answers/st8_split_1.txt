@@ -1,0 +1,15 @@
+1. Start: a SuperTux-style snowy overworld map (ocean on left, Tux the penguin on a path of dots); a second or two later a level-intro/title card then the level loads. conf 0.4 (GUESS for the follow-up screen)
+2. 4 levels finished (question 12 mentions a fourth level; map frame at end shows path progressed). GUESS conf 0.35
+3. End of level 1: a goal/end-of-level marker (likely a goal flag/igloo-like end sign) reached at roughly 100-125 s; the 128 s frame shows a large ice wall/igloo-topped ledge. GUESS conf 0.2
+4. A results/stats screen (coins, badguys, secrets) and the world map screen. GUESS conf 0.45
+5. Second level begins around 130-140 s (timeline gives a pace change/new area near 125-139 s). GUESS conf 0.25
+6. Level 1: bright blue sky, light ice-brick hills/snowy skyline; level 2: appears paler/whiter with a hazier icy backdrop (frame 258 s is lighter). GUESS conf 0.25
+7. One death/send-back, roughly mid-video (maybe around 230-300 s, where the view jumps left at 236-240 s). GUESS conf 0.15
+8. Continues from a checkpoint/respawn earlier in the same level (or the level start). GUESS conf 0.25
+9. A penguin (Tux). Early change: probably grows/powers up (e.g., gets bigger or gets a powerup such as a hat/fire/ice flower) after picking up an item. GUESS conf 0.3
+10. Roughly 60-65 s (end of level 1, near "billboard" at 63 s) and around 330-345 s (end of level 3/ before level 4). GUESS conf 0.15
+11. Tutorial pop-ups at about 24 s (sign) and about 363 s ("tutorial" first seen). conf 0.4
+12. The player climbs an ice/glass tower-like structure (the ice pillar seen in the 365 s frame), around 365-400 s. GUESS conf 0.3
+13. Rides a moving platform/vehicle (e.g. a snowball/sled or lift); view moves right (slow/medium). GUESS conf 0.2
+14. Setting turns darker/underground: black/cave area (timeline "black" at 426 s) then brown/rocky stuff at ~440 s. GUESS conf 0.25
+15. Ends on the overworld map (473 s frame shows the map with the path progressed), possibly with snow/winter scenery lingering and a still view at 467 s. conf 0.45

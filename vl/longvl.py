@@ -35,12 +35,33 @@ def build(chunks, budget):
         p, l = chunk_lines(open(path, encoding="utf-8").read(), off); pace += p; lines += l
     head = ["Text timeline of a video, one line per second (seconds from the start).",
             "'view' = which way the camera travels through the scene and how fast; 'new' = things seen for the first time that second.",
-            "Pace lines give scroll speed per stretch."] + [p[2:] for p in pace]
-    body = list(lines)
-    while sum(len(x) + 1 for x in head + body) / 4 > budget:                  # over budget: trim the longest 'new' lists
+            "Pace lines give scroll speed per stretch."]
+    merged = []                                                                # neighbouring stretches with the same word -> one
+    for p in pace:
+        m = re.match(r"# pace (\d+)-(\d+)s: ([a-z ]+)", p)
+        pm = re.match(r"pace (\d+)-(\d+)s: ([a-z ]+)", merged[-1]) if merged else None
+        if m and pm and pm[3].strip() == m[3].strip(): merged[-1] = f"pace {pm[1]}-{m[2]}s: {m[3].strip()}"
+        else: merged.append(p[2:])
+    while merged and sum(len(x) + 1 for x in merged) / 4 > budget / 4: merged.pop()   # pace gets at most a quarter of the budget
+    head += merged
+    # merge runs of seconds with the same view and nothing new into one range line (long videos: most seconds are quiet)
+    body = []
+    for l in lines:
+        m = re.match(r"([\d.]+)s: (view [^|]*?|-)\s*$", l)
+        pm = re.match(r"([\d.]+)(?:-([\d.]+))?s: (view [^|]*?|-)\s*$", body[-1]) if body else None
+        if m and pm and pm[3] == m[2]:
+            body[-1] = f"{pm[1]}-{m[1]}s: {m[2]}"
+        else: body.append(l)
+    body = [l for l in body if not l.endswith(": -")]
+    quiet = [k for k, l in enumerate(body) if "new:" not in l]                  # drop content-free lines first, latest first
+    while quiet and sum(len(x) + 1 for x in head + body) / 4 > budget: body.pop(quiet.pop())
+    for _ in range(20000):
+        if not body: break                                                    # over budget: trim the longest lines (bounded)
+        if sum(len(x) + 1 for x in head + body) / 4 <= budget: break
         i = max(range(len(body)), key=lambda k: len(body[k]))
-        if ";" not in body[i]: body[i] = body[i][:max(20, len(body[i]) - 20)]
-        else: body[i] = body[i].rsplit(";", 1)[0]
+        if ";" in body[i]: body[i] = body[i].rsplit(";", 1)[0]
+        elif len(body[i]) > 40: body[i] = body[i][:len(body[i]) - 15]
+        else: body.pop(i)                                                     # nothing left to shorten: drop the line
     return "\n".join(head + body) + "\n"
 
 if __name__ == "__main__":

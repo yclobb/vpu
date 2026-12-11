@@ -226,3 +226,9 @@
 - 12-11 FIX add_subject: bare 'with state sN' defaulted to 0.5 s -> subject path lagged, drifted off screen in every VL.
   Explicit duration now; fix_state_steps.py repairs old files.
 - 12-11 SPLIT BUDGET (Slaughter 82 s, ~1.9k tok: 5 even frames + 1k-tok longvl timeline): 10.5, 10 = 10.25 vs 10 frames alone 9.25, VL alone 8.75. FIRST config where VL adds value over frames at equal cost (+1.0). Remaining misses: start % (needs a frame at 0 s), final form (ball), end stats.
+- 12-11 8-MIN TEST (SuperTux 475 s, 240p Commons; quiz by separate agent; ~2k tok): 10 even frames 10, 11.5 = 10.75;
+  5 frames + 1k longvl timeline 7, 8 = 7.5. VL LOSES on the long clip (opposite of Slaughterhouse 82 s).
+  Why (from lost questions): the timeline lists object labels ("new: ..."), but the questions are about STRUCTURE:
+  title screen, map screens, level starts, the death/restart, ladder/lift sections. At 240p the labels are coarse.
+  Pace words still per-chunk median (inconsistent). longvl had an infinite trim loop at small budgets (fixed).
+  Lesson: for long video the timeline must carry SEGMENTS (scene changes, restarts, area changes) not objects.

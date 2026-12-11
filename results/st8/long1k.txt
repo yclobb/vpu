@@ -1,0 +1,130 @@
+Text timeline of a video, one line per second (seconds from the start).
+'view' = which way the camera travels through the scene and how fast; 'new' = things seen for the first time that second.
+Pace lines give scroll speed per stretch.
+pace 0-9s: camera nearly still
+pace 9-11s: fast (~73 px/s)
+pace 11-18s: very fast
+pace 18-32s: medium
+pace 32-40s: slow (~47 px/s)
+pace 40-46s: fast
+pace 46-64s: medium
+pace 64-69s: fast (~111 px/s)
+pace 69-72s: medium (~71 px/s)
+pace 72-74s: camera nearly still (~7 px/s)
+pace 74-100s: medium
+pace 100-110s: camera nearly still
+pace 110-120s: very fast
+pace 120-126s: medium
+pace 126-131s: fast (~108 px/s)
+pace 131-137s: medium (~64 px/s)
+pace 137-140s: fast (~111 px/s)
+pace 140-160s: medium
+pace 160-164s: fast (~130 px/s)
+pace 164-166s: camera nearly still (~1 px/s)
+pace 166-177s: medium
+pace 177-180s: fast (~109 px/s)
+pace 180-181s: very fast (~111 px/s)
+pace 181-196s: camera nearly still
+pace 196-200s: very fast (~66 px/s)
+pace 200-204s: fast (~105 px/s)
+pace 204-209s: medium (~89 px/s)
+pace 209-213s: slow (~15 px/s)
+pace 213-215s: medium (~70 px/s)
+pace 215-217s: camera nearly still (~0 px/s)
+pace 217-220s: medium (~54 px/s)
+pace 220-227s: fast
+0s: view up (fast) | new: ice
+9s: view right (slow) | new: 
+10s: view left (slow) | new: 
+19s: view right (slow) | new: 
+23s: view right (medium) | 
+24s: view still | new: sign 
+32s: view right (slow) | new:
+33s: view right (slow) | ne
+34s: view right (slow) | new
+39s: view left (medium) | n
+40s: view right (medium) | ne
+42s: view right (slow) | new:
+49s: view right (slow) | new: 
+61s: view right (medium) | new
+62s: view right (slow) | new: 
+63s: view still | new: billboa
+64s: view right (medium) | 
+65s: view right (slow) | new:
+68s: view right (medium) | ne
+82s: view right (slow) | new: 
+86s: view left (medium) | n
+89s: view right (medium) |
+91s: view right (slow) | ne
+92s: view right (slow) | new:
+94s: view right (slow) | new:
+95s: view left (medium) | new:
+98s: view right (slow) | ne
+99s: view right (slow) | new
+102s: view still | new: grey
+117s: view right (slow) | new
+125s: view right (slow) | new:
+126s: view left (medium) | 
+132s: view right (slow) | new
+139s: view right (slow) | n
+148s: view right (medium) | ne
+155s: view left (slow) | new: 
+157s: view right (medium) | ne
+161s: view left (medium) | 
+163s: view right (medium) | 
+166s: view right (slow) | 
+167s: view left (slow) | new:
+181s: view right (slow) | ne
+193s: view right (slow) | 
+196s: view right (slow) | 
+207s: view right (slow) | new
+208s: view right (medium) |
+213s: view right (slow) | new:
+215s: view still | new: ice 
+221s: view right (slow) | new
+223s: view right (medium) | 
+233s: view right (slow) | 
+236s: view left (slow) | new: 
+239s: view right (slow) | 
+240s: view left (slow) | new: 
+241s: view right (slow) | new:
+244s: view right (slow) | n
+254s: view right (slow) | 
+255s: view right (slow) | ne
+265s: view right (slow) | new
+275s: view right (medium) | 
+286s: view right (medium) |
+291s: view right (slow) | ne
+339s: view right (slow) | new: 
+340s: view right (slow) | new: 
+342s: view left (slow) | new: 
+343s: view right (slow) | new:
+345s: view right (slow) | new
+347s: view right (medium) | ne
+354s: view up-left (medium)
+362s: view right (slow) | new: 
+363s: view still | new: tutoria
+364s: view right (slow) | new:
+370s: view still | new: pengu
+374s: view left (slow) | new: 
+382s: view right (slow) | new: 
+383s: view left (slow) | new
+387s: view up-right (slow) | ne
+390s: view down-right (med
+391s: view right (slow) | new:
+392s: view right (slow) | new
+393s: view left (slow) | new: 
+398s: view left (slow) | new: 
+399s: view left (slow) | n
+401s: view right (medium) | 
+404s: view left (slow) | new: p
+410s: view still | new: ice
+412s: view still | new: ice 
+420s: view left (medium) |
+422s: view right (medium) 
+426s: view still | new: black 
+431s: view still | new: sma
+440s: view still | new: bro
+449s: view right (medium) 
+450s: view right (medium) |
+467s: view still | new: sno
