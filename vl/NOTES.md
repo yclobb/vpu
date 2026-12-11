@@ -239,3 +239,16 @@
   Verified by eye: 41.7 s white flash at orb (100 ms), 50.0 s portal flash (133 ms), 43.3 s red beat pulse (567 ms).
   Slaughter drop 41-60 s = run of change/return pairs (the pulses); SuperTux = real transitions, almost no returns.
 - scenes.py final 12-11: return = back within 1 s to the settled pre-jump view (0.4 s before), within 4x the scene's own 0.4-s drift; open change doesn't block new ones. Verified by eye: all Slaughter returns <=1 s are flashes/pulses; SuperTux 0 false returns (3 fade->map false returns fixed).
+- 12-11 LUCAS'S VL STRUCTURE (his pseudocode, step by step; the target format):
+    set layer BG:                      # a layer moves CONSISTENTLY (one speed); parallax = its own layer
+        set obj tree[group]            # objects grouped, not listed one by one
+        col 1, col 2, col 3 - palette  # a palette per layer
+    set parent layer INANIMATE         # (+ palette)
+    set POS INANIMATE LAYER:           # VL does NOT decide player vs HUD (can't tell from pixels); it describes
+        set sprite animate
+        set sprite inanimate
+  DEFINITION (Lucas): animate/inanimate RELATIVE TO THE OBJECTS AROUND IT, not the camera -> GD background = inanimate,
+  GD player = animate. Measured per-pixel (Farneback, 0.1 s; animate.py) 4 ways: camera-subtract (multi-layer breaks),
+  neighbourhood blur (flat sky dilutes), speed clusters (player ~0 fits a 'still' cluster), textured-only neighbourhood
+  (tile aliasing + layer edges). Definition right, measurement level wrong -> next: track OBJECTS over >=1 s and compare
+  each path with nearby objects' paths. Band speeds/palette probe: SuperTux FG 125 px/s, mountain parallax ~40-65 px/s.
