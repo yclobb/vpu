@@ -10,7 +10,7 @@ def fresh():
 
 m = fresh(); ok = 0; R = mdtree._rows
 # 1 root = lessons / video / genre; only video/<id> has short-term + long-term
-assert [r["name"] for r in R(m.root)] == ["lessons/", "video/", "genre/"]; ok += 1
+assert [r["name"] for r in R(m.root)][:3] == ["lessons/", "video/", "genre/"]; ok += 1
 v = m.video("clip-a", "test clip")
 assert [r["name"] for r in R(v.dir)] == ["short-term/", "long-term/"]
 assert not any("term" in r["name"] for f in ("lessons", "genre", "genre/gd") for r in R(os.path.join(m.root, f))); ok += 1
@@ -47,4 +47,8 @@ ok += 1
 # 9 seeded content survived the move: gd example reachable from root, lesson findable
 assert any("side-scrolling" in os.path.basename(h[0]) for h in m.recall("corridor scroll gd example")), m.recall("corridor scroll gd example")
 assert any(h[0].endswith("learned.md") for h in m.recall("lesson overlay hud")); ok += 1
-print(f"{ok}/9 pass")
+# 10 a session keeps its videos out of video/ and has its own short-term for what the viewer saw
+n_vid = len(R(os.path.join(m.root, "video"))); S = m.session("live test", "test")
+x = S.video("some short"); x.note_event(1.0, "flash")
+assert len(R(os.path.join(m.root, "video"))) == n_vid and os.path.isdir(S.st) and x.dir.startswith(S.root); ok += 1
+print(f"{ok}/10 pass")

@@ -5,3 +5,17 @@ footage/
 __pycache__/
 *.mp4
 *.webm
+models/
+# live watching: per-video folders are named after what Lucas watches (private)
+memory/session/
+
+bench/daily-omni/download/
+footage/
+*.mp4
+*.tar
+*.npy
+
+bench/daily-omni/extracted/
+gd/levels/
+*.wav
+*.raw

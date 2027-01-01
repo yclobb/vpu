@@ -1,0 +1,3 @@
+S="C:/Users/liu98/AppData/Local/Temp/claude/a45578751037dd45/70865277-74f1-4e6b-9ff3-e9ff8c1a35a2/scratchpad/doom"
+("/c/Program Files/Google/Chrome/Application/chrome.exe" --user-data-dir="$S/profile" --remote-debugging-port=9412 --no-first-run --no-default-browser-check --mute-audio --autoplay-policy=no-user-gesture-required --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-background-timer-throttling --disable-features=CalculateNativeWinOcclusion --window-size=760,960 --window-position=20,10 "about:blank" >/dev/null 2>&1 &)
+sleep 5; (nohup node cdp.mjs 9412 9413 > "$S/cdp.log" 2>&1 &); sleep 2; (nohup python watch.py "$S/out" > "$S/watch.log" 2>&1 &); sleep 6

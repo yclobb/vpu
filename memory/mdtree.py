@@ -49,7 +49,7 @@ def _add_row(folder, name, when, keys, title=None):
     i = next((k for k, r in enumerate(rows) if r["name"] == name), None)
     if i is None: rows.append(new)
     else: rows[i] = new                                  # update in place: row order is part of the index
-    head = open(p, encoding="utf-8").read().splitlines()[:2]
+    head = [l for l in open(p, encoding="utf-8").read().splitlines() if l.startswith("#") or l == HEAD]    # never assume two header lines: a file without them had its first rows copied on every save
     open(p, "w", encoding="utf-8").write("\n".join(head + [f"{r['name']} | {r['when']} | {r['keys']}" for r in rows]) + "\n")
 
 
@@ -145,6 +145,18 @@ class Memory:
     def video(self, vid, about=""):
         return Video(self, vid, about)
 
+    def session(self, name, about=""):
+        """A live-watching session (private, not in git): its own short-term (what the VIEWER has seen, which belongs to
+        no single video) and video/ for each thing watched in it, so scrolling 40 Shorts makes 40 folders HERE, not in video/."""
+        d = os.path.join(self.root, "session", _slug(name))
+        _add_row(self.root, "session/", "live watching sessions: what was seen and when (private, not in git)", "session, live, watching, seen, now")
+        if not os.path.exists(os.path.join(d, "index.md")):
+            _add_row(os.path.join(self.root, "session"), _slug(name) + "/", f"live session {name}: {about}", about or name, "sessions")
+            _add_row(d, "short-term/", "what the viewer has seen (seen.txt) and recent events across videos", "seen, now, recent", f"session {name}")
+            _add_row(d, "video/", "each video or window watched in this session", "video, watched")
+        m = Memory(d); m.st = os.path.join(d, "short-term"); os.makedirs(m.st, exist_ok=True)
+        return m
+
     def genre_dir(self, name):
         d = os.path.join(self.root, "genre", _slug(name))
         if not os.path.exists(os.path.join(d, "index.md")):
@@ -172,14 +184,17 @@ class Memory:
     def recall(self, words, k=3, under=None):
         """Best-matching leaves for `words`, walking index rows from the root (or a subfolder)."""
         q = _words(words); hits = []
-        def walk(folder, depth):
+        def walk(folder, up):
+            # Every branch is entered: a parent row's keywords are capped (KEY_CAP), so a leaf filed after the cap is NOT
+            # listed above it; gating the descent on the parent row made such leaves unreachable (recall got worse as memory grew).
+            # The leaf's own row decides; parent matches only break ties.
             for r in _rows(folder):
                 s = len(q & _words(r["when"] + " " + r["keys"]))
                 path = os.path.join(folder, r["name"].rstrip("/"))
                 if os.path.isdir(path):
-                    if s: walk(path, depth + 1)
+                    walk(path, up + s)
                 elif s and os.path.exists(path):
-                    hits.append((s, path))
+                    hits.append((s + 0.01 * up, path))
         walk(os.path.join(self.root, under) if under else self.root, 0)
         hits.sort(key=lambda h: -h[0])
         return [(p, open(p, encoding="utf-8").read()) for _, p in hits[:k]]

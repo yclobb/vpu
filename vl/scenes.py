@@ -30,7 +30,7 @@ def markers(frames_iter, fps, jump=3.0, floor=0.12, same=0.6, window=1.0, settle
             # back = the same scene, moved on only as much as it normally drifts in that time (a fade to a different screen
             # is 25-500x the drift; a flash in a scrolling level 3-6x), and clearly closer than the jump was
             if back < min(same * dist(pre[2], pre[1]), max(floor / 4, 4 * pre[3] * (1 + (t - t_change) / 0.4))):
-                out.append((t, f"!scene return [{(t - t_change) * 1000:.0f} ms from change]")); pre = None
+                out.append((t, f"!scene returns [{(t - t_change) * 1000:.0f} ms from change]")); pre = None
                 last_jump = t; prev = s; continue                        # the jump back is part of the return, not a new change
             elif t - t_change > window: pre = None                       # it stayed changed: a real scene change
         if d > max(floor, jump * base):

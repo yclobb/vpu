@@ -494,6 +494,10 @@ Two tiers: GD tests the pipeline where answers are known, and general sets (UI s
 | Seconds per video second | Both | Speed, offline-first |
 | Peak RAM | Both | Stays under 8 GB |
 
+**Latest result (2026-12-14, test 22: a second set of 15 held-out clips, 90 questions, blind grader).** The VPU5 pack scored 79/90 against plain frames 76 and full video 73, at the same ~3k tokens per clip. A second reader on identical VPU5 files scored 78.5, so reader noise is about one question. The whole lead is on sound (10 of 15 vs 7); on the other 75 questions every pack scored 68-69. On test 21, VPU3 scored 83 vs plain 75.5, but VPU4, tuned on those clips (86 there), only tied plain on test 22.
+
+**Pack rule (VPU5, `vl/vpu3_packs.py` with `BIGSHARE=0 DELTA=1 KEYS=short`).** Small tiles (240×135, about 43 tokens) spread evenly over the clip, skipping frames that look the same as the one before (mean difference under 3 at 64×36), until the ~3k token budget is full: about 60 pictures. VL text runs alongside with a short key. Repeated 2-s sound lines merge into ranges; bpm and DROP/build lines appear only when the beat is clear (tempo autocorrelation at least 0.25 above its background). Key lines were never beat-gated; since 2026-12-15 they appear only where YAMNet hears music (Music above 0.5 on at least 30% of the audio the key was measured on; `MUSICGATE=0` turns this off). The test 21/22 packs predate that gate. A control showed that placing big tiles after events adds nothing over even small tiles. Known gap: loudness steps inside a merged range are hidden.
+
 ## Build plan
 
 Seven milestones, each useful on its own. M0–M5 run on GD; M6 opens general input.

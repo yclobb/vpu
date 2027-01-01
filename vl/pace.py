@@ -55,7 +55,7 @@ def add_pace(prog, frames, times, min_len=1.5):
     if not merged: return prog + "\n# pace: unclear (no measurable view motion)\n"
     allm = np.nanmedian(np.concatenate([np.array(m, float) for *_, m in merged]))
     def word(x):
-        if x < 15: return "camera nearly still"
+        if x < 15: return "camera still"
         r = x / max(allm, 1e-6)
         return "very fast" if r > 2 else "fast" if r > 1.3 else "slow" if r < 0.5 else "medium"
     lines = ["# pace (how fast the view scrolls; relative to this video's median %.0f px/s):" % allm]

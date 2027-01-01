@@ -255,3 +255,312 @@
 - 12-11 MOTION FIT (fit_motion.py = design doc 'Motion compression', which I had never built; subject was raw 0.1-s 'move to' lines): penguin 36.6 s, 363 pts -> eps 3: 90 bezier segs, 48% size, mean 5.6 px; eps 6: 71 segs, 38%, mean 6.5; eps 12: 43 segs, 23%, mean 9.6. Max 79-88 px = tracker jitter points. Plot 10-18 s: curve follows jumps (arcs) closely. Easing picked = linear everywhere so far (library shapes / |sin| arcs not yet tried).
 - 12-11 HOPS (Lucas 'x linear, y |sin|'): VL extension 'move by (dx,dy)' = relative + ADDITIVE so 'with' composes axes; ease out-and-back fix (|sin| to ~k*pi ends ~1e-6, was divided by it). fit_mixed: hop runs where x-linear + k equal arcs fit within eps, bezier elsewhere. Penguin eps 8: 11 hop runs (10.1 s; k=1 x10, k=2 x1; 19-63 px high) + 50 bezier, 32% of raw size, rendered err mean 6.0 px (95% 16.8). Arcs <0.3 s forbidden (k=8 fitted jitter). Size ~= bezier-only; gain is MEANING (hop count/height/distance readable).
 - 12-11 PLAYBACK CHECK of fitted motion (judge: 'render and look'): v1 averages hid streaks/loops/96-px seams in 18-36 s = fitter drawing curves BETWEEN objects at tracker leaps + bezier overshoot. Fixes: fit_pieces cuts at leaps (>60 px/sample) and teleports (wait gap, then move); inner control points clipped to the segment box (+25%); VL ENGINE BUG FIXED: 'wait Ns' ignored N (defaulted 0.5 s). Final: 10 leaps cut, 11 hops, 37% size, playback mean 7.6 px / 95% 19.4, largest within-piece frame move 33.8 px (a real fall). Remaining: 2nd half fragmented because the TRACK is (identity switches near goal) -> tracker problem, not fitting.
+
+## 2026-12-12 Tracker on 4 kinds of footage (GD 1120, SuperTux L1, anime x3 shots, GTA 6 drive); eval_general.py
+Same code + settings everywhere; target size comes from the start box; hit = centre inside the target box.
+| clip | parked box (control) | VitTrack | + look-alike rules | + bg rule | + relock on anything moving |
+|---|---|---|---|---|---|
+| GD | 40/122 | 71 | 92 | 92 | 6 |
+| SuperTux | 0/17 | 1 | 14 | 14 | 15 |
+| anime (3 shots) | 14/14 | 13 | 13 | 13 | 14 |
+| GTA 6 | 15/15 | 5 | 5 | 5 | 2 |
+- The 12-11 drop 95 -> 10 on GD came from "relock on anything moving", NOT from Lucas's background rule.
+- Anime + GTA marks can't rank trackers by this score: a box that never moves gets 100%. They still expose failures (GTA 5/15).
+- GTA failure: car spins at 3 s, template only knows its front. camera_offsets read 0 px during the swing (one flat shift).
+- The 12-11 four-tracker video was invalid for 3 panels: started on an orb burst (finder's first pick), no player in the box.
+- motion_premise.py (LK flow + RANSAC camera, no tracker): leftover motion target vs background, AUC: SuperTux 1.00,
+  anime girl .98, GD .72 (only 5 usable marks), GTA .72, still dragon .64, face close-up .26 (target fills the frame).
+
+## 2026-12-13 HYBRID LOOP (Lucas: "too much independent system instead of hybridization"); lookloop.py
+Claude labels a few frames (name + box); stock VitTrack carries each box between looks and gives start/end times; asks for
+another look when lost (its box grows/shrinks 2x, or it reports lost). Two looks = carry forward + backward, meet in the
+middle. No per-game rules. fuse.py's hand rules are not used. My real looks: looks/*.txt. All development clips.
+| clip | looks | tokens (image + labels) | hold last look | loop |
+|---|---|---|---|---|
+| SuperTux 33.5 s | 17 | 3366 + 189 | 7/18 | 18/18 |
+| GTA 6 22.5 s | 17 | 3366 + 205 | 16/16 | 13/16 |
+Straight line between the same looks, no tracker (marks between two looks): SuperTux 10/16 vs loop 16/16; GTA 14/14 vs 13/14.
+- Cost ~6-9k tokens per minute, 2-3x my earlier 3k guess. Thinking not counted.
+- GTA: box slides off before the 2x alarm fires; car sits near the centre, so doing nothing wins. 1 ask left unanswered: car
+  end says 18.8 s, really the cut at 21.3 s.
+- Start times checked by eye: red truck ~0.3 s late, igloo ~0.2 s late, results panel ~0.7 s EARLY (backward carry stuck to the scenery).
+- scenes.py false cut at 15.5 s in SuperTux (fast camera drop); same label on both sides joins the interval.
+- Ready-made carriers (>=1 s after a fresh look): MIL 43-77 ms/frame and 4/16 on GD; Vit 4-7 ms, 13/16. Vit alarm fired on 9/10
+  SuperTux misses but also on 12/13 GD hits (over-asks there).
+- NOT tested: whether the loop's timeline gives better ANSWERS than the same tokens of plain frames; held-out clips.
+- 12-13 END-TO-END (blind: separate quiz writer, 2 readers per pack, shuffled grader; equal tokens ~3.5k: 17 loop looks + timeline
+  vs 18 even frames): SuperTux loop 14,14 vs even 14.5,14.5; GTA loop 13.5,13.5 vs even 13.5,13.5 (of 15). NO BENEFIT.
+  Both near the ceiling (a frame every ~1.2-1.9 s), so the test can't show much. GTA wins/losses cancel: loop better on the
+  late camera cut / police cars / a sign (Q8, Q12, Q13); even better on bright pedestrians and a shop sign (Q2, Q6), likely
+  because its frames went to following the car. 18/18 tracking did not turn into better answers.
+  Next useful test: far fewer tokens, or a long video, where even frames leave big gaps.
+
+## 2026-12-13 WHEN TO LOOK (when_to_look.py), 8-min SuperTux, one blind run (2 readers per pack, shuffled grader, Sonnet)
+New stretches get a look first, rest by facility location; 20 looks = 0.04/s, scan 5 s. Pack = 20 small frames (320x180) + labelled
+timeline ~1754 tok, vs 25 even small frames ~1914 tok. (A/C = even, B/D = loop, see map8.json)
+- LOOP 12.5, 12 vs EVEN 12.5, 13 (of 15): NO BENEFIT, second time.
+- Loop better: time of the death (227 s; both loop readers right, both even readers wrong by 30-100 s). Even better: levels
+  finished (4) and the igloo at the end of level 1. My timeline named 1 of 4 results screens and no igloo: the cut finder
+  misses screens that fade in, and the looks skipped level ends.
+- 25 SMALL even frames = 12.75 vs the old 10 bigger even frames = 10.75 at similar tokens (different readers/grader, so only a
+  hint): smaller pictures, more of them, may matter more than clever picking.
+- Hypothesis, untested: even small frames + only the measured jump times as text (what frames can't show).
+- This quiz is now used up as a blind test for this idea.
+
+## 2026-12-13 HYBRID v3 (even_plus.py): even small frames + measured times only (jumps, flashes, view standing still)
+- The 4 missed SuperTux results screens did NOT fade in (my first claim was wrong): a panel pops up and the camera stops ~5 s.
+  "View stands still" (movement < 1/3 of the video's usual, within a shot, >= 2 s) finds all 4: 100-105, 182-188, 303-309, 459-465.
+  The 1/3 and 2 s were picked by hand on this video, checked on GTA, anime, SuperTux L1, GD.
+- By eye: 4 other SuperTux stills are real camera stops. Anime stills were false until usual movement was measured inside shots only.
+  GD "jumps" at 7 and 16 s = dropped frames in the recording, not the game.
+- Costs ~100 tokens of text; scan 475 s in ~2.5 s. Effect on ANSWERS: untested (needs an unused video + quiz).
+- 12-13 even_plus blind test on FEZ + (OO) short film: code frozen before choosing videos. PREDICTION before scores: tie (times without meaning in busy video).
+
+## 2026-12-13 ONE FRAME EVERY 1.5 s (Lucas) vs every 20 s; PRIORITY NOW: SPEED, THEN TOKENS (Lucas)
+Two unused videos, 15 questions each, 1 reader per pack, same VPU times in both packs. Data: blindtests/2026-12-13/.
+| video | 1.5 s (~20k tok) | 20 s (~1.7-1.9k tok) |
+|---|---|---|
+| FEZ 390 s | 15/15 | 11/15 |
+| (OO) film 369 s | 15/15 | 8/15 |
+- Graded by me (the one who set it up) on shuffled sheets, before opening the map; the 1.5 s sheets were guessable from detail. Lenient on a few.
+- Quiz was written from 2 s frames = favours 1.5 s. Does NOT test whether the VPU's times help (both had them).
+- Reader wall time, start to finish: 24-26 s vs 19 s. So 10x tokens cost only ~6 s more.
+- Scan speed: 12.6 -> 2.4 s (FEZ), 10.1 -> 1.7 s (OO) by reading 8 parts of the video side by side; output identical on 6 videos.
+  My first speed-up (shrinking to 128x72) was UNDONE: it lost 6 of ~30 still moments, 5 in FEZ, real ones (characters stop and talk).
+- The 8-min SuperTux "0.05 fps scores 85%" did NOT carry over to these videos (53-73%).
+
+## 2026-12-13 SAFE OPTIMISATIONS of even_plus.py (edge_cases.py = 12 odd videos, run on every change)
+- Whole command, 6 min of video: ~4.6 -> 3.6 s (FEZ), ~4.4 -> 3.6 s (OO): pictures and scan at once, sheets read/saved side by side.
+- Tiles 319x179 (-4.7% tokens) tried and REVERTED: answers were never re-tested at that size. Tokens unchanged.
+- Same times on 7 videos; pictures pixel-identical at the old size on the six 16:9 ones (GD is 16:10: no longer squashed, on purpose).
+- Bugs fixed: crash under 1 s; frozen/black video said "never still"; portrait squashed (now black bars, but only ~100 px wide);
+  old sheets left in the folder; asking past the end.
+- NOT added: skipping repeated frames. Measured: 4 of ~900 real frames are repeats (~0.5%), and a looser cutoff risks small text.
+- Known gaps: slow fade reported as jumps at its dark end; up to 1.5 s at the very end has no picture.
+
+## 2026-12-13 20 fps vs 1 fps + VPU, watched by me (no helpers), Xonotic 7-22 s, 1 fps account written first (blindtests/fps/)
+- Tokens: 22,968 vs ~1,213 (19x). Prep 1.5 vs 0.7 s. Reading time not measured.
+- 1 fps got: place, route, both damage drops (106->92, 92->67), that a fight happened at 9-11 s.
+- 1 fps missed: 3 weapon switches (wrote ~6; 9 by 20 s, 10 in all), what hit me (shot 9.2 s, explosion 10.5 s), shot count (16, from ammo drops).
+- 1 fps WRONG: read slow health drain/regen as damage/pickups; said armour shards were picked up (armour never rose).
+- The kill (15.85 s, "TRIPLE FRAG") was unreadable at 320x180 at BOTH rates; needed full-size pixels. More fps does not fix small text.
+- VPU added nothing here (no jumps, no stills): its signals are whole-picture changes, not shots/hits/switches.
+- Limits: one clip, one viewer, fast shooter = the case most favourable to 20 fps.
+
+## 2026-12-13 VL layer `says` (says.py + ocr.ps1): on-screen text and WHEN it changes (Lucas: "the vpu is supposed to give VL")
+- Cause of the 1 fps miss: even_plus hands over only jump/still. The doc's state-change events, `says` and `look` had been dropped.
+- Windows' built-in OCR (no download). Words found twice in one place = screen text; those spots re-read 5x/s; changes listed.
+- Xonotic 7-22 s, ~275 tokens: both hits (106->92 at 9.4, ->67 at 10.8; true 9.2, 10.5), 12 of 16 shots, kill message at 16.0 (true 15.9;
+  only the victim's name read, "TRIPLE FRAG" in dark blue not). Not caught: weapon switches, what hit me. NOT a blind result: I knew the answers.
+- Other videos, no changes made for them: FEZ dialogue with times (rough spelling); GTA, anime, OO nothing; SuperTux coin counter missed (tiny, outlined);
+  GD timer misread -> guard added (numbers that don't read consistently are dropped and counted, not shown).
+- SLOW: 47 s for FEZ's 390 s (pictures + scan = 3.6 s). Re-reading is 37 s of it. overlay.py finds nothing here (needs sideways camera).
+- `says` now runs in even_plus.py AFTER pictures + times are out (those stay byte-identical, ~3 s); writes OUT/text.txt; --no-text skips it.
+  FEZ 47 -> ~34 s (12 readers at once, 63/63 text events kept). ~11-18x faster than real time on the long videos, but a one-off wait of 24-34 s.
+  REJECTED: re-read only near words found in the first pass (18 s, lost 110-121 s of dialogue); x2 zoom (22 of 63 lost); 3 reads/s (28 lost);
+  reuse when pixels unchanged (safe, only ~5%). Can still skip a value it can't read (tiny x3 in a 1-2-3-4 counter).
+
+## 2026-12-13 VL layer `flashes` (sudden.py) + `look` (look.py); both per the design doc, on in even_plus.py after pictures + times
+- Law: brighter than what was there just before AND 0.27 s after, with motion undone by OpenCV's DIS flow; moment = spike over the 2 s around it.
+- Xonotic 7-22 s (tuned here, NOT held out): 18/23 real flashes, 18 of 22 listed are real (random times: ~6/23). 0.8 s for 29 s of video.
+- Elsewhere by eye, not scored: GTA 11 and FEZ ~14 listed, mostly bright things passing / world rotating; OO ~100 (hand-drawn, ~1000 tokens); SuperTux 0.
+  So worded "bright flash, or something bright passing fast". Clean output needs a still-ish or smooth camera.
+- Cost: +1 s (short clips) to +8 s (6-8 min). Pictures and times byte-identical; 12 odd videos no crash.
+- Tried: plain "outside nearby colours" (found camera turns; chance level), merging by place (wrong times), "new and stays" (all camera reveals).
+- STILL MISSING: objects/icons that appear and STAY (weapon switch): can't be told from a wall coming into view. Dark events (blood splash 9.2 s).
+- look: 420x240 px of the original at a VL place, ~135 tokens each.
+
+## 2026-12-13 DOES VL HELP? Two unseen clips, me only, answers locked before each step (blindtests/vltest/): pictures -> +VL and 8 looks -> dense frames
+- XONOTIC 0-6 s (same game as tuning, unseen part). Timed shots: pictures 0/6, +VL 5/6 and 1 false time; weapon switches ~5 -> 6/6.
+- SLAUGHTERHOUSE 40-50 s (never tuned on; truth at 10 fps). Vehicle changes 3/3 both (VL only sharper times). Grey screen flashes (40.1, 41.7, 48.0,
+  48.7): 0/4 -> 1/4; VL also LISTED 48.73 and I dismissed it. Percent unread by VL, pictures had it. Little gain.
+- Tokens: ~800 pictures only, ~1,500 with VL + 4 looks per clip; 20 fps would be 9,164 (6 s) and ~15,000 (10 s).
+- Two VL falsehoods found and fixed AFTER the test: a number hidden for a while got its reappearance time (now "between A and B"); "none change"
+  when nothing was readable (now says so). Scores above are from before the fix.
+- Missed by both: enemy rockets exploding beside the player (4.1-4.4, 5.8-6.0). Limits: two clips, one viewer who built VL and graded.
+
+## 2026-12-13 ONE DETECTOR for small flashes, whole-screen flashes and scene changes (sudden.py; Lucas: "using the same tech", "dont mkae game specific")
+- Cause of the missed Slaughterhouse flashes (41.7, 48.0): found, then deleted by my "skip near a picture jump" rule between two detectors.
+- Rule: new picture (motion undone) over/under half the screen x gone/stays; looks as far back as ahead (.27 s). Fades: same rule at .4 s.
+- synth_test.py: cuts and flashes injected at known times into 7 videos (2 not games). Named right, mean (worst video): scene 81 (60) -> 89 (73)%,
+  screen flash 0 -> 83 (71)%, small flash 45 (21) -> 64 (43)%. Five clips not used for any choice: 90 (85), 90 (82), 49 (33)%. Scored before the fade step.
+- Real changes by eye: FEZ camera turns 74 -> 1 (8 with fades: 3 real, 5 world turns). 8 of 8 sampled new-only film entries are real cuts.
+- Slaughterhouse 40-50 s now: flashes 40.07, 41.67, 48.00 found; 48.7 and the section changes at 42 and 48 not listed.
+- 5-6 s for 6-8 min. Pictures unchanged, 12 odd videos no crash. Gaps: small flashes, anime cross-fades, similar-coloured cuts, dark slow fades.
+
+## 2026-12-13 LIVE (live.py), first real use: Lucas's screen, YouTube GD "Codependence"
+- Works live, no video saved. Usually told .5-1 s late, but some events ~3 s late (3 of 11 lines at 13:13:51-13:14:09). Cause not looked at yet.
+- Gaps seen: no "colours changed, same place" label (two halves swapped colours; some colour changes are called scene changes);
+  in a window, the page around the video is watched too; brief loss of the front window restarts "NOW WATCHING".
+- Detail (Lucas: "cant grasp fully detailed artowkrs"): cause = picture size, not motion tracking. I saw 320x180 of a 2240x1400 screen. live.py now keeps the same
+  1-a-second pictures at full size for 30 s; `python live.py look TIME OUT [X Y]` opens one (1120x700, 1000 tokens). "Defeated Circles": thorn roots, carved stone,
+  cracked rock and glitched edges visible big, not small. My own look, 3 pictures, no blind test. Vector: Claude still has to choose which moment to open.
+
+## 2026-12-13 ART CHANGED (art.py, art_test.py): tried, NOT in live.py or even_plus.py. Lucas: "vpu good enough ... imrpovemnt always there"
+- Idea: 2 s before vs 2 s after (colour histograms whole/top/middle/bottom + line directions, OpenCV). Changes put in at known times, 7 videos, 3 seeds.
+- Least .65 / times 1.5: found 93% (worst video 76%), but a random moment would count as found 35% of the time, so it lists a lot. Not tuned on separate videos.
+- Known weak spot (Lucas): GD levels change art fast and in detail; a 2 s average blurs quick changes together. Next idea, if asked: shorter windows, and open a big picture per new look.
+- Bug: a nearly black picture gives a divide warning (empty histogram).
+
+## 2026-12-13 SOUND (hear.py offline, live_hear.py + loopback.py live; Lucas: "accurate music interepreter and sound")
+- hear.py: tempo (flux autocorrelation, 120-BPM prior), beats (Ellis DP), key (Krumhansl, bins >150 Hz, per-note mean), sections (bar checkerboard;
+  a rise that levels off = build, drop starts at the plateau), hits (1.5x anything in the last 4 s). 12 synth songs: tempo 12/12, key 11/12, drops 12/12,
+  0 extra, beats in drops 93%. Blast Processing: 135 BPM F#m, drop 14.5 s (Lucas: 0:14). Intercept 2: 132 BPM (133 earlier), E minor. 5 min song in 4.5 s.
+- loopback.py: WASAPI loopback by ctypes, nothing installed; 48 kHz works. live_hear.py: only while YouTube/GD is in front, in memory only.
+  Replayed BP as if live: drop told at 14 s (true 14.5). Open: extra build/drop pairs mid-drop (16-17, 30-31, 44-45 s), IC drop 15 s vs 12.7 offline, a 66 BPM
+  flicker on IC. NOT yet run on the real screen. Next: stop re-firing build/drop inside a drop; sync sound events with sudden.py's flashes.
+- 12-13 later: Gemini's "universal drop score" (Lucas pasted it) built as written (drop_univ.py) vs mine (drop_compare.py: 4 drop kinds x 6 synth songs
+  + BP + IC). Gemini: 0% found, ~30 false per kind, BP 14.5 missed (fires at build STARTS: a riser is as big a change as a drop). Mine: loud/half-time/
+  silence-first 67% -> 100% within 0.03 s after (a) local-max window 3 -> 2 bars (a 4-bar build hid the drop edge), (b) edges refined beat by beat with the
+  same before/after test, (c) a bigger change in a drop's first 3 bars splits a build off. Sub-only drops 0 -> 33% (its point was right: weight ignores lead).
+  IC drop 12.7 -> 14.9 s (bar 8 after a 1-beat gap; my notes say bar 8). BP 14.5 kept; BP gained drops at 189.6 / 244.9 inside long drops: unchecked.
+  Live (live_hear.py): no more build/drop pairs inside a drop (a drop ends only 4 dB under its usual level, after 2 bars); half-tempo readings ignored.
+  Live on the real screen: only gated so far (nothing in front = nothing heard). Rejected: snapping edges to the strongest onset (BP -1.5 s, IC +1 s).
+- QUIZ 2 (blindtests: ../footage/quiz2, map.json): RE2 E3 trailer 335 s + cooking 231 s, equal tokens (RE2 4234 plain vs 4290 VL; cook 4234 vs 4229).
+  VL pack = fewer pictures + vl.txt (stills, scene changes/flashes, screen text, sound). Code changed after the freeze: says.py skips frames past the end
+  (it crashed on RE2), sound layer added (Lucas asked for sound). PREDICTION before any answer: VL wins on on-screen text questions (subtitles, ingredient
+  list) in both; plain wins or ties on "what is shown" (more pictures). Overall: VL +1 on cooking, tie on RE2.
+- QUIZ 2 RESULT (writer graded X/Y-shuffled answers; 1 reader per cell): RE2 plain 11 vs VL 11 /12; cooking plain 11 vs VL 11.5 /12. Total 22 vs 22.5.
+  Different answers: VL won V1-Q7 (a time: 175 s vs 159 s), V1-Q12 (end-screen text), V2-Q10 (an on-screen cooking tip read by the text layer);
+  plain won V1-Q4 (VL reader guessed what was shown: fewer pictures) and V2-Q4 (a glass bowl: detail). As predicted: text/times help, fewer pictures
+  cost "what is shown". Not proof: near the ceiling again (11/12), quiz written from pictures, n=1 per cell; the sound layer was never asked about.
+  Helper tokens ~235k by the per-agent counts (writer 87k + 2 readers 73k each; grading reported 90k, likely the writer's running total).
+- 12-13 VPU live delay (Lucas: "optimize worst case, get average VPU to ~.5s"): the 3.0 s worst cases were FAKES: an event in the window's first
+  frames has no history, so the old picture looks new (livesim.py: every >2 s event was absent from the whole-video run, every on-time one present).
+  Fix: ignore the window's first 1 s; hold-back .35 -> .3 s; pass every .25 -> .1 s; window 3 -> 2.5 s. 4 clips, 70 whole-video events:
+  before found 69 fake 10, delay mean .76 p90 1.03 max 2.96 -> after found 68 fake 6, mean .43 p90 .44 max .99. Real-time replay (slaughter 60 s):
+  mean .46 p90 .50 max .60. Pass costs ~20 ms. Floor now = the .3 s "after" needed to tell a flash (gone again) from a scene change.
+- 12-13 live: tempo announcements unstable on Tunnel of Despair (88 -> 105 -> 141 in 30 s); ratio filter only blocks x2/x1.5. TODO: median over 30 s + lock once stable.
+- QUIZ 3 (HARD, blindtests/2026-12-13c, packs ../footage/blind3, map.json; built by a fork 12-13): SuperTux st8.webm 475 s + oo.webm 369 s (both with
+  audio), ~1.6k tokens per video (was ~4.2k): st8 plain 21 pics 1592 vs VL 15 pics + text ~452 = 1612; oo plain 21 pics 1592 vs VL 6 pics + text ~1141
+  = 1631. Key from 1-s dense frames (160x90) + audio_raw.py (independent per-second dB / 3 bands, not hear.py); VPU text not read by the writer.
+  PREDICTION (written before any frame or answer was seen): VL wins WHEN, COUNT, TEXT and SOUND (plain can't hear at all: plain ~0 on sound unless
+  guessable); plain wins WHAT on oo (6 pics vs 21). Overall VL +3 or more of 24 on st8; oo closer, VL +1..+2. If VL doesn't beat plain at this
+  budget, the text layers aren't earning their tokens.
+  QUIZ 3 status: packs + questions (../footage/blind3/questions.txt) + key (blindtests/2026-12-13c/key.txt: 24 q = what 4, when 6, count/order 5,
+  text 4, sound 6 [incl. B12 opening loudness]) done by the fork; readers NOT run (a fork may not start subagents). To run: 2 Sonnet agents with
+  blindtests/2026-12-13c/reader_P1.txt and reader_P2.txt as prompts -> python blindtests/2026-12-13c/shuffle.py -> grader (fresh agent or the parent,
+  with key.txt + to_grade.txt) writes grades.txt -> python blindtests/2026-12-13c/shuffle.py score. Media read with python -P -E where possible.
+- 12-13 live gate: Roblox added (Lucas: 'u can watch me play fps game'); live.py + live_hear.py title == 'roblox'. Seen: first-person weapon swaps fire 'scene change' (viewmodel fills the screen) = the missing weapon-switch signal, mislabelled.
+- 12-13 live.py new (Lucas: use the short-term video memory): events -> memory/video/live-<title>/short-term/events.md (note_event); seen.txt = what Claude saw, read as max over all live-* (a title change made a new folder and re-sent everything: seen belongs to the viewer). Frames after seen, drop if 80x45 grey change < 3.0 unless an event within .5 s. 1 min busy YouTube: 14-15 new/call, 12-15 kept, ~1160 tok vs 1508 (-23%); talking short: 6/15 kept, 754 tok (-50%). Lag effect untested.
+  FINAL: the watcher keeps new.png/new.txt fresh (only after seen; 80x45 grey change < 3.0 dropped unless event within .5 s; cap 20, events kept); sh look.sh freezes it -> look.png, prints events, writes seen.txt into the video's short-term (exactly what was read). Read cost 0.5 s (was 1.8-2.35 s as a python command). Gap seen: in a browser window ~75% of each tile is page, not video.
+  LAG (3 real cycles with look.sh, simple reactions): 6, 5, 5 s vs 6, 6, 6 s with now.png just before. ~0.7 s better on average, n=3, within noise: the time is my writing, not reading the image. Tokens 754-1508 vs 1508 (the first look after a gap is still 1508: 60 new -> cap 20).
+- 12-13 MEMORY FIXES (Lucas: "fix those"): (1) recall bug CAUSE was not ratio scoring (score is a plain count): _propagate stops at
+  KEY_CAP=40 keywords, video/ row was full, and recall only descended into branches whose row matched -> leaves filed after the cap
+  were unreachable. Fix: walk every branch, leaf row decides, parent matches break ties. test_mdtree 8/9 -> 10/10.
+  (2) Memory.session(name): memory/session/<name>/{short-term (seen.txt), video/<each watched>} for live watching; live.py uses
+  session 'live <date>'; 43 live-* folders moved out of video/ into session/live-2026-12-13/video. (3) memory/session/ gitignored;
+  memory/video/index.md restored (its 40 added rows were watch-history titles). Old 'live.py new' deleted (look.sh replaces it).
+
+## 2026-12-13 TEST20 (Lucas: "20 clips totally different things each 1 minute+, compare VPU against raw frame reading"; "just watch on yt")
+Live, no downloads: my Chrome tab plays 20 different YouTube videos ~75 s each, fullscreen; live.py + live_hear.py (frozen, md5 in
+footage/test20/frozen.md5) + rec.py (2 fps 320x180 frames + per-second dB bands). Packs at equal tokens per clip: PLAIN = even frames;
+VPU = live vl.txt + al.txt lines + fewer frames (some at events). Blind: separate quiz writer (dense frames + dB), readers see one
+condition, shuffled grader.
+PREDICTION (before any clip): VPU wins sound questions clearly (plain can only guess); VPU wins exact-WHEN questions; plain wins
+WHAT-is-shown. Live VPU has no on-screen-text layer, so text questions tie or favour plain. Overall: VPU ahead by 1-2 points per
+clip on clips with music/events; behind on slow talking clips. If VPU is not ahead overall, its live text isn't earning its tokens.
+TEST20 update (Lucas mid-run: "make the questions hard and test full video reading"): quiz writer told HARD only (counts, order,
+exact when, what was said/heard, small details, cause); third condition FULL = all 2 fps frames of the clip, no token cap (upper
+bound + its token cost). Recording moved into my own Chrome tab (Lucas: "u dont need control of my screen"), muted playback still
+records sound; clips in footage/test20/rec, list in footage/test20/clips.tsv. Probe c01: 80 s, 36 VL lines, 69 AL lines.
+TEST20 RESULT (15 clips, 90 hard questions, blind readers per condition, shuffled blind grader; 2026-12-13 23:xx):
+  FULL (80 frames, ~6.0k tok) 82.0/90 = 91% | PLAIN (40 frames, ~3.0k) 74.5 = 83% | VPU (26-32 frames + live text, ~3.0-3.2k) 73.0 = 81%
+  by type VPU vs PLAIN: SOUND 8 vs 6, COUNT 14 vs 11.5 (VPU better); WHEN 14 vs 18, CHANGE 9 vs 10, DETAIL 14 vs 14, ORDER 14 vs 15.
+  Prediction check: sound win = yes (small); WHEN win = NO (lost by 4); overall ahead = NO (tie, -1.5/90 = noise, n=1 reader each).
+  Why VPU lost (10 questions, read one by one): 5 'at what second does X FIRST appear' -> VPU's text cost ~1/3 of the budget, so
+  it had 26-32 frames vs 40 and missed first appearances; sound 'when does music begin' -> live listener says nothing before ~6 s
+  (warm-up) and reports when TOLD on a 2 s grid. Not clip-specific: both causes are in the pack design / listener, every genre.
+  MEASURED after: dropping exact-repeat '~' sound lines saves only 853 -> 785 text tok/clip (-8%), 28.3 -> 29.2 frames (plain 40):
+  the lines mostly differ (hits/s, rising/falling), so 'repeats' was wrong. Frame gap needs much shorter text or a bigger budget.
+  Other fix (untested): listener timestamps = when it happened, first sound line at onset. Full reading wins at 2x tokens (+8 pts).
+  Cost: writers ~360k, 9 readers ~790k, grader 79k = ~1.23M helper tokens (estimate was 350k, then 500k: wrong by 2.5x).
+
+## TEST20 fixes, rerun (2026-12-13)
+Fixes: sound lines stamped at the start of what they describe, relative silence/onset, compact words (cut, flash x,y colour,
+no "told Xs later"), one-line legend. Text 853 -> ~544 tok/clip (-36%); frames 28.3 -> 32.6 at the same ~3k budget.
+Blind 4-way grade (same questions, new reader for VPU2, old answers regraded): FULL 82, PLAIN 74.5, VPU 73, VPU2 76.5 /90.
+Old three identical to the first grading (no grader drift). Gains: SOUND 8 -> 9.5, CHANGE 9 -> 11, DETAIL 14 -> 15,
+Chaplin 3 -> 6, skate 3.5 -> 5. Losses: COUNT 14 -> 13, c12 minecraft 5 -> 3. WHEN unchanged 14/18 (the timing fix did
+not reach WHEN questions). +3.5 points with one reader each = within noise; tokens are the measured win.
+Why Minecraft (c12) went 5 -> 3 (two flipped questions, checked frame by frame):
+1. ORDER (inventory before tree): inventory open 29.5-32.0 s. Old pack had frame 29.5 (event frame of the 29.05 cut);
+   new pack had 29.0 and 32.5, both outside it. Cause: shorter text raised kv 25 -> 31, and when events (33) exceed
+   kv//2 the event frames are thinned by EVEN INDEX, so a budget change re-draws which events keep a frame (a lottery).
+   General fix: thin by coverage/importance (keep events whose new state lasts and isn't already covered), not index.
+2. COUNT photos in 0-16 s (key 4): BOTH packs missed photo 1 (8.5-9.5 s) and photo 4 (14.0-14.5 s). Photo 1 has NO
+   event: a centred overlay ~40% of the screen that stays = neither `cut` (>half, stays) nor `flash` (soon gone).
+   Old's "4" was luck (it counted the 4 cuts). Vocabulary hole: a partial-screen change that persists (overlays,
+   picture-in-picture, pop-ups, captions) -> needs an `appear x,y WxH` event. General, not game-specific.
+Q1 (first photo time) wrong in both packs for the same reason as 2.
+
+## TEST21 (2026-12-14): 15 NEW held-out clips, recorded in my Chrome tab (80 s each)
+cats, tennis rally, painting timelapse, card tricks, chalkboard lecture, car interior, CGI short "Quack", dunks, street
+interviews, cello (Bach), fireworks sim (jellyfish swapped: unskippable ad), weather forecast, Biles floor, LEGO stop motion,
+origami crane. footage/test21/{rec,cNN,packs}. Clip 12 re-recorded (first take stalled: video reached 53 s in 80 s).
+All 15 processed with BOTH fixes: (1) event frames kept by how long the new state lasts (not even index);
+(2) sudden.py `appear` (partial, stays, interior, view still) + missed cuts via outside-change > 32.
+appear counts per clip: 2,0,6,4,8,4,1,0,0,1,4,0,0,0,3. Packs: VPU ~3.0k tok (text 445-786), PLAIN 2990, FULL ~6k.
+Chrome traps found: navigating a tab does NOT reset the one-auto-download limit (rescued via BroadcastChannel to a fresh
+robots.txt tab); closing ANY tab can dissolve the MCP group -> keep all tabs until the end; check video currentTime at stop.
+TEST21 RESULT (held-out, blind, 1 reader/cond, both fixes in VPU): FULL 77 (86%), PLAIN 76 (84%), VPU 74.5 (83%) /90.
+By type F/P/V: SOUND 8.5/11/15 (of 17: VPU 88%), WHEN 16/16/14, DETAIL 14.5/15/12, COUNT 13/11/10, ORDER 14/13/14,
+CHANGE 11/10/9.5. Picture-only questions (73): F 68.5, P 65, V 59.5 -> VPU still loses on picture, wins sound by far.
+Gap to FULL 2.5 points (test20 first run 9, rerun 5.5) at half FULL's tokens; still within one-reader noise.
+Worst VPU clip c03 painting 3/6: 'cut' said nothing about WHAT it cut to; two black screens unreadable. Fix (untested):
+cuts to a blank screen now print `cut black` / `cut white` (live.py); on c03 gives exactly the key's 6.5 and 14.3 s.
+Easy fixes from TEST21 (2026-12-14), each checked on the clip that exposed it, not blind-tested yet:
+- cut black/white (live.py): c03 -> 6.47 and 14.27 s = the key's two black screens.
+- `~ ...; high down` / `bass up` (live_hear.py): ONE band moves >= 12 dB and >= 8 dB more than the total. c03 -> 6.0 s
+  `high down` = key "hiss stops ~6 s". (8/6 dB fired 13x on sparse LEGO foley; 12/8 -> 6.)
+- `silence Ns` anywhere (live_hear.py): >= 1 s at 50 dB under the loud part, run carried across steps. c14 -> 28.0, 41.1,
+  61.6 = key's 28/41/62 exactly. (0.25 s min gave 13-19: pauses between stop-motion clicks are just as deep; LENGTH separates.)
+- event colour from the most-changed 25% of the region (sudden.py): 33/66 colours changed; chalk grey->white, fireworks
+  grey->white (correct). WRONG DIAGNOSIS corrected: c06 notes were not mis-coloured (headlights really cyan-white at
+  36.4/39.2); the miss is NO event at 37.5 s when the head-on headlights turn amber (< 5% of screen). Not an easy fix.
+Whole-output check (footage/test21/check_listener.py, all 30 clips incl. 15 test20 clips never tuned on): silences found
+9/9 vs a per-second reference (whole seconds 50 dB under the clip median; same depth idea, different data path, so not fully
+independent), 1 extra (t21 c01 6.5 s). Added text: mean ~39 tok/clip (~7% of VPU text); band moves mean 4.3/clip, but
+t20 c01 wildlife 18 lines (+158 tok ~ 2 frames). Untuned clips silence hits: t20 c05 49/52.4 vs 49/53, t20 c15 5.0 vs 4.
+VPU3 BLIND RESULT (test21, 4-way regrade; old three 77.5/75.5/74.5 vs first grading 77/76/74.5 = no drift):
+FULL 77.5, PLAIN 75.5, VPU 74.5, VPU3 83.0 /90 (92%) at ~2860 tok vs PLAIN 2990, FULL ~6000.
+VPU3 = T1 merged sound ranges + big tiles on new-thing frames (8.8) + small tiles between (37) = 45.8 frames, + easy fixes.
+By type F/P/V/V3: COUNT 13/10.5/10/14, DETAIL 15/15/12/14, WHEN 16/16/14/16, SOUND 8.5/11/15/15, ORDER 14/13/14/14, CHANGE 11/10/9.5/10.
+Leakage check: excluding the 4 questions the fixes were tuned on (c03 x3, c14 x1): F 75.5, P 72.5, V 74.5, V3 79 /86.
+VPU->VPU3: 11 questions up, 2 down. Both losses = "when does sound start" on clips that START silent (c10, c12): silence is
+relative to the loudest-so-far, so a silent opening reads `soft` and T1 merges it into "6-28 ~ soft". Next fix: an absolute
+floor for silent (not done). Still 1 reader per condition.
+Fix after VPU3 grading: live_hear `silent` also when the 2-s level < 10 (absolute floor; relative-to-loudest fails at clip
+start). 30 clips: real sound never below 21.3, silence <= -2.2. Now silent openings read `~ silent` (t21 c05, c10, c12, t20
+c15) and t21 c13's 15-35 s digital silence (-120 dB per audio.tsv) reads silent; 23/30 clips unchanged (0 silent lines). Not blind-tested.
+6-WAY (test21, 2026-12-14; old four regraded 77/76/75/83 vs 77.5/75.5/74.5/83 = no drift): FULL 77, PLAIN 76, VPU 75,
+VPU3 83, EVEN 84.5, VPU4 86 /90. Excl. the 4 tuned Qs (/86): 75/73/75/79/80.5/82.
+EVEN = 56 small even tiles + VPU3's exact text (BIGSHARE=0): big tiles after events did NOT help (Lucas right: wide basin).
+VPU4 = VPU3 + silence floor + frame delta (near-dup frames 64 -> 1) + sound delta (-6 tok): +1.5 over EVEN, within noise.
+Noise: VPU3 and EVEN have IDENTICAL text, yet differ on the c10/c12 "when does sound start" Qs (EVEN right) -> reader
+variance is ~1-2 Qs per pack; the silence floor can't be credited. 9 of 90 Qs differ among VPU3/EVEN/VPU4.
+Default going forward: even small tiles (simpler) + delta + floor; next optimum lever is frame count/size, not placement.
+
+## 2026-12-14 test22: held-out blind check (15 new clips, 90 questions, 5 packs)
+Scores /90: FULL 73, PLAIN 76, VPU4 76, VPU5 79, VPU5b 78.5. VPU5 and VPU5b are the same files, read by two separate readers; they agree within 0.5.
+Non-sound questions (75): FULL 68, PLAIN 69, VPU4 68, VPU5 69, VPU5b 68. On held-out clips the pictures tie.
+SOUND (15): FULL 5, PLAIN 7, VPU4 8, VPU5 10, VPU5b 10.5. VPU's whole gain is sound.
+VPU4 only tied plain here, while on test21 (where it was tuned) it was +10. Part of the test21 lead was fit to those clips.
+The beat gate + short key + even tiles (VPU5) are +3 over VPU4/PLAIN, and VPU5 is the new default.
+Misses where every VPU reader lost and the picture-only readers won:
+- c15: a +4 dB step at 43 s is hidden inside "34-76 ~ loud full".
+- c11: a 7-10 dB dip at 59 s reads "mid", the same word as 34 s.
+Three level words are too coarse, and merged ranges hide steps inside one word. A step marker is needed.
+
+## 2026-12-15 music gate on key lines (Lucas: key on speech is a true measurement under a blanket label)
+- live_hear.py (live AND offline al.txt, vpu_clip uses it): a `key` line only if YAMNet Music > 0.5 on >= 30% of the 0.48 s patches inside the audio the key was measured on (Ear buffer, up to 30 s). MUSICGATE=0 = old behaviour; no onnxruntime/model -> one warning, old behaviour.
+- yam.py MusicTrack: incremental, av's streaming resampler to 16 kHz (identical scores to decoding at 16 kHz; a plain np.interp aliased 8-11 kHz into the mel bands and flipped 13% of patches on test22-12).
+- 45 clips (al_gate.txt vs al_nogate.txt, beside al.txt, which is untouched): non-key lines identical everywhere. Music clips: 38 kept, 3 delayed (same key printed 4-24 s later), 2 dropped (21-c03 A minor at 19, 21-c13 E major at 47). Music-free clips: 13 dropped (interview 21-c09 x3, engine/alarm 22-c04 x4, 21-c12 x2, 22-c13 x2, 20-c09, 20-c11), 2 kept.
+- Cost: live tick 59 -> 67 ms per 1 s (5.9% -> 6.7% of real time); peak RAM 164 -> 214 MB.
+
+## 2026-12-15 sound code cleanup + kind-of-sound label (Lucas: "when it doesn't know or gets multiple say: unsure: possibly []")
+- Cleanup of hear.py, live_hear.py, yam.py: no behaviour change. Old vs new returned values identical at full precision on 45 clips, MUSICGATE 0 and 1; screen mode identical with fake speakers at 48 and 44.1 kHz.
+- New lines in live_hear.py (`Ear._kind`, `yam.kind`): `speech` / `music` / ... when ONE family of classes is > 0.5 over the last 4 s; `unsure: possibly [speech, music]` when several are, or when none is (then everything >= 0.2, strongest 3); bare `unsure` when nothing reaches 0.2. Families = branches of the AudioSet class map, so music + cello is one answer. Said only on change, twice running. SOUNDKIND=0 = off.
+- 45 clips: other lines unchanged; 4.3 new lines a clip (max 11), half of them unsure; merged pack text 608 -> 723 chars a clip. No measurable extra time or RAM (about 6.6% of real time, 215 MB).
+- Not blind-tested. Labels not checked by ear. Doubtful confident ones: t20 c15 `skateboard`, t22 c04 `vacuum cleaner`, t21 c01 `animal`.
+- 2026-12-15 later: Lucas dropped the kind-of-sound label; removed from yam.py and live_hear.py (45 clips identical to SOUNDKIND=0). The music gate stays.

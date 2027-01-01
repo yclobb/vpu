@@ -1,0 +1,17 @@
+# catalogue quick reference (tile # -> what it is; footage/gdcat/cat.tsv has exact names). Sheets 7-9 (~1680+) are menu UI, not level objects.
+- saws: 0-2 black cogwheels, 3-5 blade traps, 6-8 blade_01-03 (8-pt star saw = 7, shuriken = 8), 792-794 outline saws, 540-542 gears, 528-530 wheels
+- block sets: 12-29 ornate tiles, 30-99 rock/zigzag fills + slopes, 100-139 grey stepped blocks, 143-159 block007 striped metal frames, 160-200 bricks, 212-229 rainbow
+- rock/cracks/edges: 230-399; textures (stone, wood, cracked) 382-405; thin outline bars 406-436; brick outline 437; chains 441-447; hazard stripes 448-460
+- water/ground waves: 469-488; arrows: 489 arrow, 490 chevron, 491 triangle, 1119-1123 coloured chevrons (1120 blue, 1121 green, 1122 pink, 1123 red)
+- shapes: 492-495 clouds, 496-497 diamond chains, 498-499 circle/ring, 500 heart, 501 diamond, 502 star, 503 note, 505 triangle, 506 hexagon
+- 512-524 bevelled panels; 525-527 skyline steps; 532-539 ring/circle + clouds; 543 X, 544 !, 623 ?, 545-547 light rays, 548 leaf
+- glow/gradients: 552-568; bushes/grass/flames 569-580; keys/locks 583-584; node-and-bar pieces (circuit network) 587-607; 631-634 lollipop pins
+- skulls 650, 660-664; 655 ?, 654 !; 672-674 crosses; 676-677 terrain; 678-680 drill spikes; 681-684 grass spikes; 688-691 swirls
+- outline geometry: 751-761 outline spikes/rects/triangles (glowing outline spikes); 762-763 slopes; 764-791 dashed/wavy lines; 795-817 outline squares + connectors
+- 820-959 isometric (diagonal) tile sets; 942-959 silhouettes (spiky grass, hills, castle tops)
+- orbs/pads: 742 green orb, 744 pad, 745 blue orb, 994 yellow orb, 995 red orb, 997 pink orb, 1012 pink pad, 728-729 dash-orb arrows, 726-727 spiked circles
+- 1005-1007 spiky glow bursts; 1014-1017 gradient spikes; 1018-1019 hooks; 1022-1029 grid tiles; 1030-1035 drips; 1070-1076 sparkles; 1077 rotating diamond
+- 1105-1114 zigzag textures; 1124-1126 big clouds; 1127-1130 crystals/shards; 1131 clock
+- triggers (editor only, never visible): 1140-1290
+- 1291+ wavy edges; 1404-1439 bevel gradients; 1440-1499 outline pieces; 1500-1513 outline/gradient spikes (glow spikes); 1514 arrow circle
+- portals (halves): 1515-1563; coins 1564-1579
